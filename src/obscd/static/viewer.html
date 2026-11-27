@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OBSCD Visor de Verificación ETL</title>
+  <style>
+    :root {
+      --bg: #f4f7f6;
+      --surface: #ffffff;
+      --surface-alt: #f8faf9;
+      --border: #dce4e1;
+      --text: #1c2b27;
+      --muted: #5d6f6a;
+      --primary: #136f5a;
+      --primary-soft: #e6f4ef;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --err: #b91c1c;
+      --err-bg: #fee2e2;
+      --meta-bg: #eef2ff;
+      --header-bg: #e0f2fe;
+      --label-bg: #f1f5f9;
+      --extracted-bg: #dcfce7;
+      --outside-bg: #ffedd5;
+      --footer-bg: #f3f4f6;
+      --highlight: #fde047;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      background: #102a25;
+      color: #fff;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+      border-bottom: 2px solid var(--primary);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand h1 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.2px; }
+    .brand span { font-size: 12px; color: #a7c9c0; }
+    .kpi-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #eefbf7;
+      font-weight: 600;
+    }
+    .pill.ok { background: #14532d; color: #bbf7d0; }
+    .pill.err { background: #7f1d1d; color: #fecaca; }
+    button.btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.btn:hover { background: var(--surface-alt); }
+    button.btn.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    button.btn.active { background: var(--primary-soft); color: var(--primary); border-color: var(--primary); }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 330px minmax(0, 1fr);
+      flex: 1;
+      min-height: 0;
+    }
+    aside {
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .sidebar-controls {
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sidebar-controls input,
+    .sidebar-controls select {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      background: #fff;
+      color: var(--text);
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+    .chip {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--muted);
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .list-count {
+      padding: 6px 12px;
+      font-size: 11px;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+    .item-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px;
+    }
+    .nav-item {
+      padding: 8px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      margin-bottom: 4px;
+    }
+    .nav-item:hover { background: var(--surface-alt); border-color: var(--border); }
+    .nav-item.selected { background: var(--primary-soft); border-color: var(--primary); }
+    .nav-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .nav-item-title {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-right: 5px;
+    }
+    .dot.ok { background: var(--ok); }
+    .dot.err { background: var(--err); }
+    .badge-mini {
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: #e2e8f0;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    main {
+      overflow-y: auto;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+    }
+    .kpi-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .kpi-label { font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+    .kpi-val { font-size: 22px; font-weight: 800; margin-top: 4px; color: var(--primary); }
+    .charts-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 14px;
+    }
+    .quick-jumps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+    .detail-header {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .detail-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .detail-title { margin: 0; font-size: 16px; font-weight: 700; }
+    .detail-meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .status-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .status-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .status-badge.ok { background: var(--ok-bg); color: var(--ok); }
+    .status-badge.warn { background: var(--warn-bg); color: var(--warn); }
+    .status-badge.err { background: var(--err-bg); color: var(--err); }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .mode-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; align-items: center; }
+    .legend-item { display: flex; align-items: center; gap: 4px; }
+    .swatch { width: 12px; height: 12px; border-radius: 3px; border: 1px solid #cbd5e1; }
+
+    .split-view {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 14px;
+      min-height: 520px;
+    }
+    .split-view.single { grid-template-columns: 1fr; }
+    .pane {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      max-height: 70vh;
+    }
+    .pane-head {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-alt);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      flex-wrap: wrap;
+    }
+    .pane-body {
+      overflow: auto;
+      flex: 1;
+      padding: 0;
+    }
+
+    table.excel-grid {
+      border-collapse: collapse;
+      font-size: 12px;
+      width: max-content;
+      min-width: 100%;
+    }
+    table.excel-grid th,
+    table.excel-grid td {
+      border: 1px solid #e2e8f0;
+      padding: 4px 7px;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+    table.excel-grid thead th {
+      position: sticky;
+      top: 0;
+      background: #e2e8f0;
+      color: #334155;
+      z-index: 3;
+      text-align: center;
+      font-weight: 700;
+      font-size: 11px;
+    }
+    table.excel-grid tbody th.row-num {
+      position: sticky;
+      left: 0;
+      background: #f1f5f9;
+      color: #475569;
+      z-index: 2;
+      text-align: right;
+      font-size: 11px;
+      min-width: 34px;
+    }
+    table.excel-grid thead th.corner { left: 0; z-index: 4; }
+    td.zone-meta { background: var(--meta-bg); color: #312e81; }
+    td.zone-header { background: var(--header-bg); color: #0c4a6e; font-weight: 700; }
+    td.zone-label { background: var(--label-bg); color: #0f172a; max-width: 320px; overflow: hidden; text-overflow: ellipsis; }
+    td.zone-data_extracted { background: var(--extracted-bg); color: #14532d; text-align: right; cursor: pointer; font-variant-numeric: tabular-nums; }
+    td.zone-data_empty { background: #fafafa; color: #94a3b8; text-align: center; }
+    td.zone-outside_numeric { background: var(--outside-bg); color: #9a3412; text-align: right; font-weight: 700; }
+    td.zone-outside_text { background: #fff7ed; color: #9a3412; }
+    td.zone-footer { background: var(--footer-bg); color: #475569; font-style: italic; }
+    td.bold-cell { font-weight: 700; }
+    td.active-cell { outline: 2px solid #eab308; background: var(--highlight) !important; color: #000 !important; }
+
+    table.tidy-table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 12px;
+    }
+    table.tidy-table th,
+    table.tidy-table td {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 6px 8px;
+      text-align: left;
+    }
+    table.tidy-table thead th {
+      position: sticky;
+      top: 0;
+      background: #f1f5f9;
+      font-size: 11px;
+      font-weight: 700;
+      color: #334155;
+      z-index: 2;
+    }
+    table.tidy-table tbody tr { cursor: pointer; }
+    table.tidy-table tbody tr:hover { background: #f8fafc; }
+    table.tidy-table tbody tr.active-row { background: #fef08a !important; }
+    table.tidy-table td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+    table.simple-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    table.simple-table th,
+    table.simple-table td {
+      border-bottom: 1px solid var(--border);
+      padding: 7px 9px;
+      text-align: left;
+    }
+    table.simple-table th { background: var(--surface-alt); font-size: 11px; text-transform: uppercase; color: var(--muted); }
+    table.simple-table tr.clickable:hover { background: var(--primary-soft); cursor: pointer; }
+    .hidden { display: none !important; }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .split-view { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>OBSCD Visor de Verificación ETL</h1>
+      <span>E-Dossier de Seguridad Ciudadana · unpivotr</span>
+    </div>
+    <div class="kpi-pills" id="top-kpis"></div>
+    <button class="btn primary" id="btn-overview">Resumen Global</button>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <div class="sidebar-controls">
+        <input type="search" id="search-input" placeholder="Buscar cuadro, título, ámbito, archivo..." />
+        <select id="apartado-select">
+          <option value="">Todos los apartados</option>
+        </select>
+        <div class="chips" id="filter-chips">
+          <span class="chip active" data-filter="all">Todos</span>
+          <span class="chip" data-filter="hierarchy">Jerárquicos</span>
+          <span class="chip" data-filter="preliminar">Preliminares (p)</span>
+          <span class="chip" data-filter="rates">Tasas / %</span>
+          <span class="chip" data-filter="failed">Fallidos</span>
+        </div>
+      </div>
+      <div class="list-count" id="list-count">Cargando catálogo...</div>
+      <div class="item-list" id="item-list"></div>
+    </aside>
+
+    <main id="main-content">
+      <div id="overview-view"></div>
+      <div id="detail-view" class="hidden"></div>
+    </main>
+  </div>
+
+  <script>
+    const state = {
+      overview: null,
+      filteredItems: [],
+      selectedIdx: null,
+      activeFilter: "all",
+      mode: "split", // split | excel | tidy | audit
+      detail: null,
+      highlightedCoord: null,
+    };
+
+    function el(tag, attrs = {}, children = []) {
+      const node = document.createElement(tag);
+      for (const [k, v] of Object.entries(attrs)) {
+        if (k === "class") node.className = v;
+        else if (k === "text") node.textContent = v;
+        else if (k.startsWith("on") && typeof v === "function") node.addEventListener(k.slice(2), v);
+        else node.setAttribute(k, v);
+      }
+      for (const child of children) {
+        if (typeof child === "string") node.appendChild(document.createTextNode(child));
+        else if (child) node.appendChild(child);
+      }
+      return node;
+    }
+
+    function fmtNum(val) {
+      if (val === null || val === undefined || val === "") return "";
+      if (typeof val === "number") {
+        return Number.isInteger(val) ? val.toLocaleString("es-BO") : val.toLocaleString("es-BO", { maximumFractionDigits: 4 });
+      }
+      return String(val);
+    }
+
+    async function loadOverview() {
+      const resp = await fetch("/api/overview");
+      state.overview = await resp.json();
+      populateControls();
+      renderTopKpis();
+      applyFilters();
+      renderOverview();
+    }
+
+    function renderTopKpis() {
+      const s = state.overview.summary;
+      const box = document.getElementById("top-kpis");
+      box.replaceChildren(
+        el("span", { class: s.failed_sheets_count === 0 ? "pill ok" : "pill err", text: `${s.invertible_sheets}/${s.total_sheets} invertibles` }),
+        el("span", { class: "pill", text: `${fmtNum(s.total_observations)} observaciones` }),
+        el("span", { class: "pill", text: `${s.min_anio ?? "?"}–${s.max_anio ?? "?"}` }),
+        el("span", { class: s.failed_sheets_count === 0 ? "pill ok" : "pill err", text: `${s.failed_sheets_count} errores` })
+      );
+    }
+
+    function populateControls() {
+      const sel = document.getElementById("apartado-select");
+      const apartados = [...new Set(state.overview.items.map(i => i.apartado).filter(Boolean))].sort();
+      for (const ap of apartados) {
+        sel.appendChild(el("option", { value: ap, text: ap }));
+      }
+      sel.addEventListener("change", applyFilters);
+      document.getElementById("search-input").addEventListener("input", applyFilters);
+      document.getElementById("btn-overview").addEventListener("click", () => {
+        state.selectedIdx = null;
+        renderSidebarList();
+        document.getElementById("detail-view").classList.add("hidden");
+        document.getElementById("overview-view").classList.remove("hidden");
+      });
+      document.querySelectorAll("#filter-chips .chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll("#filter-chips .chip").forEach(c => c.classList.remove("active"));
+          chip.classList.add("active");
+          state.activeFilter = chip.dataset.filter;
+          applyFilters();
+        });
+      });
+    }
+
+    function applyFilters() {
+      const q = document.getElementById("search-input").value.trim().toLowerCase();
+      const ap = document.getElementById("apartado-select").value;
+      const f = state.activeFilter;
+
+      state.filteredItems = state.overview.items.filter(item => {
+        if (ap && item.apartado !== ap) return false;
+        if (f === "hierarchy" && !item.has_hierarchy) return false;
+        if (f === "preliminar" && !item.has_preliminar) return false;
+        if (f === "rates" && (!item.unidad || item.unidad.toLowerCase() === "en número")) return false;
+        if (f === "failed" && item.is_valid) return false;
+        if (q) {
+          const hay = `${item.cuadro} ${item.titulo} ${item.apartado} ${item.subapartado} ${item.ambito} ${item.archivo}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      renderSidebarList();
+    }
+
+    function renderSidebarList() {
+      document.getElementById("list-count").textContent = `Mostrando ${state.filteredItems.length} de ${state.overview.items.length} cuadros`;
+      const container = document.getElementById("item-list");
+      const frag = document.createDocumentFragment();
+      for (const item of state.filteredItems) {
+        const node = el("div", {
+          class: `nav-item${state.selectedIdx === item.idx ? " selected" : ""}`,
+          onclick: () => selectSheet(item.idx),
+        }, [
+          el("div", { class: "nav-item-top" }, [
+            el("span", {}, [
+              el("span", { class: `dot ${item.is_valid ? "ok" : "err"}` }),
+              item.cuadro ? `Cuadro ${item.cuadro}` : item.archivo,
+            ]),
+            el("span", { class: "badge-mini", text: `${item.observations} obs` }),
+          ]),
+          el("div", { class: "nav-item-title", text: item.titulo || item.archivo }),
+        ]);
+        frag.appendChild(node);
+      }
+      container.replaceChildren(frag);
+    }
+
+    function buildSvgBarChart(rows, labelKey, valueKey, title) {
+      const card = el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 10px; font-size:14px;", text: title }),
+      ]);
+      if (!rows.length) {
+        card.appendChild(el("div", { text: "Sin datos" }));
+        return card;
+      }
+      const maxVal = Math.max(...rows.map(r => Number(r[valueKey]) || 0), 1);
+      const barH = 22;
+      const gap = 8;
+      const labelW = 165;
+      const chartW = 240;
+      const totalH = rows.length * (barH + gap) + 10;
+      const svgNS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(svgNS, "svg");
+      svg.setAttribute("viewBox", `0 0 ${labelW + chartW + 70} ${totalH}`);
+      svg.setAttribute("width", "100%");
+
+      rows.forEach((r, i) => {
+        const y = i * (barH + gap) + 4;
+        const val = Number(r[valueKey]) || 0;
+        const w = Math.max(2, (val / maxVal) * chartW);
+
+        const lbl = document.createElementNS(svgNS, "text");
+        lbl.setAttribute("x", String(labelW - 6));
+        lbl.setAttribute("y", String(y + 15));
+        lbl.setAttribute("text-anchor", "end");
+        lbl.setAttribute("font-size", "11");
+        lbl.setAttribute("fill", "#334155");
+        lbl.textContent = String(r[labelKey] || "N/D").slice(0, 24);
+        svg.appendChild(lbl);
+
+        const rect = document.createElementNS(svgNS, "rect");
+        rect.setAttribute("x", String(labelW));
+        rect.setAttribute("y", String(y));
+        rect.setAttribute("width", String(w));
+        rect.setAttribute("height", String(barH));
+        rect.setAttribute("rx", "4");
+        rect.setAttribute("fill", "#136f5a");
+        svg.appendChild(rect);
+
+        const valTxt = document.createElementNS(svgNS, "text");
+        valTxt.setAttribute("x", String(labelW + w + 6));
+        valTxt.setAttribute("y", String(y + 15));
+        valTxt.setAttribute("font-size", "11");
+        valTxt.setAttribute("font-weight", "700");
+        valTxt.setAttribute("fill", "#1c2b27");
+        valTxt.textContent = fmtNum(val);
+        svg.appendChild(valTxt);
+      });
+
+      card.appendChild(svg);
+      return card;
+    }
+
+    function renderOverview() {
+      const ov = state.overview;
+      const s = ov.summary;
+      const root = document.getElementById("overview-view");
+
+      const kpis = el("div", { class: "kpi-grid" }, [
+        el("div", { class: "kpi-box" }, [el("div", { class: "kpi-label", text: "Archivos Excel" }), el("div", { class: "kpi-val", text: fmtNum(s.total_files) })]),
+        el("div", { class: "kpi-box" }, [el("div", { class: "kpi-label", text: "Hojas Invertibles" }), el("div", { class: "kpi-val", text: `${s.invertible_sheets} / ${s.total_sheets}` })]),
+        el("div", { class: "kpi-box" }, [el("div", { class: "kpi-label", text: "Observaciones Tidy" }), el("div", { class: "kpi-val", text: fmtNum(s.total_observations) })]),
+        el("div", { class: "kpi-box" }, [el("div", { class: "kpi-label", text: "Apartados / Años" }), el("div", { class: "kpi-val", text: `${s.apartados_count} / ${s.min_anio}–${s.max_anio}` })]),
+      ]);
+
+      const sampleIds = ["1.1.1", "2.1.1", "3.1.1.5", "3.1.2.2", "4.3.1.1", "13.4.1.1"];
+      const jumps = el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 6px; font-size:14px;", text: "Accesos rápidos a patrones representativos" }),
+        el("div", { style: "font-size:12px; color:var(--muted);", text: "Prueba un cuadro de cada estructura (corte transversal, serie amplia con col. extra, jerarquía vacía, jerarquía con subtotales, indicador gráfico):" }),
+        el("div", { class: "quick-jumps" }, sampleIds.map(cid => {
+          const found = ov.items.find(it => it.cuadro === cid);
+          return el("button", {
+            class: "btn",
+            text: found ? `${found.cuadro} · ${found.dimension || found.ambito}` : cid,
+            onclick: () => { if (found) selectSheet(found.idx); },
+          });
+        })),
+      ]);
+
+      const charts = el("div", { class: "charts-row" }, [
+        buildSvgBarChart(ov.by_anio, "anio", "observations", "Observaciones por año"),
+        buildSvgBarChart(ov.by_unidad, "unidad", "observations", "Observaciones por unidad"),
+      ]);
+
+      const apTable = el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 10px; font-size:14px;", text: "Resumen por apartado (clic para filtrar)" }),
+        el("table", { class: "simple-table" }, [
+          el("thead", {}, [el("tr", {}, [
+            el("th", { text: "Apartado" }),
+            el("th", { text: "Cuadros", style: "text-align:right;" }),
+            el("th", { text: "Observaciones", style: "text-align:right;" }),
+          ])]),
+          el("tbody", {}, ov.by_apartado.map(row => el("tr", {
+            class: "clickable",
+            onclick: () => {
+              document.getElementById("apartado-select").value = row.apartado;
+              applyFilters();
+            },
+          }, [
+            el("td", { text: row.apartado }),
+            el("td", { text: fmtNum(row.cuadros), style: "text-align:right;" }),
+            el("td", { text: fmtNum(row.observations), style: "text-align:right; font-weight:700;" }),
+          ]))),
+        ]),
+      ]);
+
+      root.replaceChildren(kpis, jumps, charts, apTable);
+    }
+
+    async function selectSheet(idx) {
+      state.selectedIdx = idx;
+      state.highlightedCoord = null;
+      renderSidebarList();
+
+      document.getElementById("overview-view").classList.add("hidden");
+      const dv = document.getElementById("detail-view");
+      dv.classList.remove("hidden");
+      dv.replaceChildren(el("div", { class: "card", text: "Cargando hoja y verificando invertibilidad..." }));
+
+      const resp = await fetch(`/api/sheet/${idx}`);
+      state.detail = await resp.json();
+      renderDetail();
+    }
+
+    function renderDetail() {
+      const d = state.detail;
+      const item = d.item;
+      const meta = d.metadata || {};
+      const inv = d.invertibility || {};
+      const pq = d.parquet_match || {};
+      const checks = d.total_checks || [];
+      const outside = d.outside_numeric_cells || [];
+      const dv = document.getElementById("detail-view");
+
+      const allTotalsOk = checks.length > 0 && checks.every(c => c.ok);
+      const totalBadge = checks.length === 0
+        ? el("span", { class: "status-badge warn", text: "Suma TOTAL: N/A" })
+        : el("span", {
+            class: `status-badge ${allTotalsOk ? "ok" : "err"}`,
+            text: allTotalsOk ? `Suma vs TOTAL OK (${checks.length} cols)` : "Suma vs TOTAL con diferencias",
+          });
+
+      const headerCard = el("div", { class: "card detail-header" }, [
+        el("div", { class: "detail-top-row" }, [
+          el("div", {}, [
+            el("h2", { class: "detail-title", text: `${item.cuadro ? "Cuadro " + item.cuadro + " — " : ""}${meta.titulo || item.titulo}` }),
+            el("div", { class: "detail-meta-grid", style: "margin-top:6px;" }, [
+              el("span", { text: `Apartado: ${item.apartado}` }),
+              item.subapartado ? el("span", { text: `Subapartado: ${item.subapartado}` }) : null,
+              meta.unidad ? el("span", { text: `Unidad: ${meta.unidad}` }) : null,
+              meta.fuente ? el("span", { text: `Fuente: ${meta.fuente}` }) : null,
+              el("span", { text: `Archivo: ${item.archivo}` }),
+              item.url ? el("a", { href: item.url, target: "_blank", rel: "noopener", text: "Descargar .xlsx original" }) : null,
+            ]),
+          ]),
+          el("div", { class: "status-badges" }, [
+            el("span", {
+              class: `status-badge ${inv.is_invertible ? "ok" : "err"}`,
+              text: inv.is_invertible ? `Invertible 100% (${fmtNum(inv.total_extracted_observations)} celdas)` : "Error de invertibilidad",
+            }),
+            el("span", {
+              class: `status-badge ${pq.ok ? "ok" : "err"}`,
+              text: pq.ok ? `Parquet sync (${pq.parquet_count} == ${pq.live_count})` : `Parquet desincronizado (${pq.diff_count} diffs)`,
+            }),
+            totalBadge,
+            el("span", {
+              class: `status-badge ${outside.length === 0 ? "ok" : "warn"}`,
+              text: outside.length === 0 ? "0 celdas numéricas fuera" : `${outside.length} celda(s) fuera de tabla`,
+            }),
+          ]),
+        ]),
+        el("div", { class: "toolbar" }, [
+          el("div", { class: "mode-tabs" }, [
+            ["split", "Lado a lado"],
+            ["excel", "Solo Excel Original"],
+            ["tidy", "Solo Tabla Tidy"],
+            ["audit", "Gráfico y Auditoría"],
+          ].map(([m, label]) => el("button", {
+            class: `btn${state.mode === m ? " active" : ""}`,
+            text: label,
+            onclick: () => { state.mode = m; renderDetail(); },
+          }))),
+          el("div", { class: "legend" }, [
+            ["var(--meta-bg)", "Metadatos"],
+            ["var(--header-bg)", "Encabezados"],
+            ["var(--label-bg)", "Etiquetas"],
+            ["var(--extracted-bg)", "Extraído"],
+            ["var(--outside-bg)", "Fuera de rango"],
+          ].map(([col, txt]) => el("span", { class: "legend-item" }, [
+            el("span", { class: "swatch", style: `background:${col};` }),
+            txt,
+          ]))),
+        ]),
+      ]);
+
+      if (state.mode === "audit") {
+        dv.replaceChildren(headerCard, renderAuditView(d));
+        return;
+      }
+
+      const splitClass = state.mode === "split" ? "split-view" : "split-view single";
+      const split = el("div", { class: splitClass });
+      if (state.mode === "split" || state.mode === "excel") {
+        split.appendChild(renderExcelPane(d));
+      }
+      if (state.mode === "split" || state.mode === "tidy") {
+        split.appendChild(renderTidyPane(d));
+      }
+      dv.replaceChildren(headerCard, split);
+    }
+
+    function highlightCoordinate(r, c, obsIdx) {
+      state.highlightedCoord = `${r}:${c}`;
+      document.querySelectorAll("td.active-cell").forEach(n => n.classList.remove("active-cell"));
+      document.querySelectorAll("tr.active-row").forEach(n => n.classList.remove("active-row"));
+
+      const cellEl = document.getElementById(`excel-cell-${r}-${c}`);
+      if (cellEl) {
+        cellEl.classList.add("active-cell");
+        cellEl.scrollIntoView({ block: "nearest", inline: "nearest" });
+      }
+      if (obsIdx !== undefined && obsIdx !== null) {
+        const rowEl = document.getElementById(`tidy-row-${obsIdx}`);
+        if (rowEl) {
+          rowEl.classList.add("active-row");
+          rowEl.scrollIntoView({ block: "nearest" });
+        }
+      }
+    }
+
+    function renderExcelPane(d) {
+      const grid = d.grid;
+      const table = el("table", { class: "excel-grid" });
+
+      const theadRow = el("tr", {}, [
+        el("th", { class: "corner", text: "#" }),
+        ...grid.col_letters.map(letter => el("th", { text: letter })),
+      ]);
+      table.appendChild(el("thead", {}, [theadRow]));
+
+      const tbody = el("tbody");
+      grid.rows.forEach((rowCells, rowIdx) => {
+        const tr = el("tr", {}, [el("th", { class: "row-num", text: String(rowIdx + 1) })]);
+        for (const cell of rowCells) {
+          const tdAttrs = {
+            id: `excel-cell-${cell.row}-${cell.col}`,
+            class: `zone-${cell.zone}${cell.bold ? " bold-cell" : ""}`,
+            title: `${cell.address} (${cell.zone})`,
+          };
+          if (cell.zone === "label" && cell.indent > 0) {
+            tdAttrs.style = `padding-left: ${7 + cell.indent * 16}px;`;
+          }
+          if (cell.obs_index !== undefined) {
+            tdAttrs.onclick = () => highlightCoordinate(cell.row, cell.col, cell.obs_index);
+          }
+          const display = typeof cell.val === "number" ? fmtNum(cell.val) : (cell.val ?? "");
+          tdAttrs.text = String(display);
+          tr.appendChild(el("td", tdAttrs));
+        }
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+
+      return el("div", { class: "pane" }, [
+        el("div", { class: "pane-head" }, [
+          el("span", { text: `Excel Original (${grid.max_row} × ${grid.max_col})` }),
+          el("span", { style: "font-weight:400; font-size:11px; color:var(--muted);", text: "Clic en celda verde para ubicar fila tidy" }),
+        ]),
+        el("div", { class: "pane-body" }, [table]),
+      ]);
+    }
+
+    function renderTidyPane(d) {
+      const searchInput = el("input", {
+        type: "search",
+        placeholder: "Filtrar categoría o año...",
+        style: "padding:4px 8px; font-size:12px; border:1px solid var(--border); border-radius:4px;",
+      });
+      const hideTotalChk = el("input", { type: "checkbox" });
+      const tbody = el("tbody");
+
+      function updateRows() {
+        const q = searchInput.value.trim().toLowerCase();
+        const hideTotal = hideTotalChk.checked;
+        const frag = document.createDocumentFragment();
+
+        d.records.forEach((rec, obsIdx) => {
+          if (hideTotal && rec.es_total) return;
+          if (q && !`${rec.categoria} ${rec.columna_header} ${rec.anio}`.toLowerCase().includes(q)) return;
+
+          const tr = el("tr", {
+            id: `tidy-row-${obsIdx}`,
+            onclick: () => highlightCoordinate(rec.excel_row, rec.excel_col, obsIdx),
+          }, [
+            el("td", { text: `${rec.categoria}`, title: rec.id }),
+            el("td", { text: String(rec.columna_header) }),
+            el("td", { class: "num", text: fmtNum(rec.valor) }),
+            el("td", { text: String(rec.nivel) }),
+            el("td", { text: rec.es_total ? "Sí" : "" }),
+            el("td", { text: `R${rec.excel_row}C${rec.excel_col}`, style: "color:var(--muted); font-size:11px;" }),
+          ]);
+          frag.appendChild(tr);
+        });
+        tbody.replaceChildren(frag);
+      }
+
+      searchInput.addEventListener("input", updateRows);
+      hideTotalChk.addEventListener("change", updateRows);
+      updateRows();
+
+      const table = el("table", { class: "tidy-table" }, [
+        el("thead", {}, [el("tr", {}, [
+          el("th", { text: "Categoría (Jerarquía)" }),
+          el("th", { text: "Columna / Año" }),
+          el("th", { text: "Valor", style: "text-align:right;" }),
+          el("th", { text: "Niv." }),
+          el("th", { text: "Total" }),
+          el("th", { text: "Celda" }),
+        ])]),
+        tbody,
+      ]);
+
+      return el("div", { class: "pane" }, [
+        el("div", { class: "pane-head" }, [
+          el("span", { text: `Tabla Tidy Extraída (${d.records.length} obs.)` }),
+          el("div", { style: "display:flex; gap:8px; align-items:center;" }, [
+            el("label", { style: "font-size:11px; font-weight:500; display:flex; align-items:center; gap:4px;" }, [
+              hideTotalChk, "Ocultar TOTAL",
+            ]),
+            searchInput,
+          ]),
+        ]),
+        el("div", { class: "pane-body" }, [table]),
+      ]);
+    }
+
+    function renderAuditView(d) {
+      const container = el("div", { style: "display:flex; flex-direction:column; gap:14px;" });
+
+      // Visual verification chart (line chart for multi-year, bar chart for single year)
+      const nonTotal = d.records.filter(r => !r.es_total);
+      const seriesSource = nonTotal.length ? nonTotal : d.records;
+      const years = [...new Set(seriesSource.map(r => r.anio))].sort((a, b) => a - b);
+
+      if (years.length > 1) {
+        container.appendChild(buildMultiYearChart(seriesSource, years));
+      } else {
+        const topBars = [...seriesSource]
+          .sort((a, b) => Number(b.valor) - Number(a.valor))
+          .slice(0, 15);
+        container.appendChild(buildSvgBarChart(topBars, "categoria_hoja", "valor", `Top categorías (${years[0] || ""})`));
+      }
+
+      // Total reconciliation
+      const checksCard = el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 8px; font-size:14px;", text: "Reconciliación fila TOTAL vs suma de componentes" }),
+      ]);
+      if (!d.total_checks.length) {
+        checksCard.appendChild(el("div", { style: "font-size:12px; color:var(--muted);", text: "No aplica (cuadro de tasas/porcentajes o sin fila TOTAL única)." }));
+      } else {
+        checksCard.appendChild(el("table", { class: "simple-table" }, [
+          el("thead", {}, [el("tr", {}, [
+            el("th", { text: "Columna" }),
+            el("th", { text: "TOTAL en Excel", style: "text-align:right;" }),
+            el("th", { text: "Suma componentes", style: "text-align:right;" }),
+            el("th", { text: "Diferencia", style: "text-align:right;" }),
+            el("th", { text: "Estado" }),
+          ])]),
+          el("tbody", {}, d.total_checks.map(c => el("tr", {}, [
+            el("td", { text: c.columna_header }),
+            el("td", { text: fmtNum(c.total_value), style: "text-align:right;" }),
+            el("td", { text: fmtNum(c.sum_components), style: "text-align:right;" }),
+            el("td", { text: fmtNum(c.diff), style: "text-align:right;" }),
+            el("td", {}, [el("span", { class: `status-badge ${c.ok ? "ok" : "err"}`, text: c.ok ? "OK" : "Discrepancia" })]),
+          ]))),
+        ]));
+      }
+      container.appendChild(checksCard);
+
+      // Outside numeric cells + invertibility report
+      const outCard = el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 8px; font-size:14px;", text: "Celdas numéricas fuera de límites detectados" }),
+        d.outside_numeric_cells.length === 0
+          ? el("div", { style: "font-size:12px; color:var(--ok); font-weight:600;", text: "Ninguna celda numérica quedó fuera de la tabla." })
+          : el("ul", { style: "margin:0; padding-left:18px; font-size:12px;" },
+              d.outside_numeric_cells.map(o => el("li", { text: `${o.address} (fila ${o.row}, col ${o.col}): valor bruto = ${o.raw_value}` }))
+            ),
+      ]);
+      container.appendChild(outCard);
+
+      const inv = d.invertibility || {};
+      container.appendChild(el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 8px; font-size:14px;", text: "Auditoría matemática unpivotr (verify_invertibility)" }),
+        el("pre", {
+          style: "margin:0; font-size:12px; background:var(--surface-alt); padding:10px; border-radius:6px; overflow:auto;",
+          text: JSON.stringify(inv, null, 2),
+        }),
+      ]));
+
+      return container;
+    }
+
+    function buildMultiYearChart(records, years) {
+      const byCat = new Map();
+      for (const r of records) {
+        if (!byCat.has(r.categoria)) byCat.set(r.categoria, new Map());
+        byCat.get(r.categoria).set(r.anio, Number(r.valor));
+      }
+      const ranked = [...byCat.entries()]
+        .map(([cat, m]) => ({ cat, m, total: [...m.values()].reduce((a, b) => a + b, 0) }))
+        .sort((a, b) => b.total - a.total)
+        .slice(0, 6);
+
+      const card = el("div", { class: "card" }, [
+        el("h3", { style: "margin:0 0 8px; font-size:14px;", text: "Tendencia temporal (top 6 series)" }),
+      ]);
+      const svgNS = "http://www.w3.org/2000/svg";
+      const W = 720, H = 230, padL = 62, padR = 20, padT = 16, padB = 34;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const allVals = ranked.flatMap(s => [...s.m.values()]);
+      const minV = 0;
+      const maxV = Math.max(...allVals, 1);
+      const colors = ["#136f5a", "#2563eb", "#d97706", "#dc2626", "#7c3aed", "#0891b2"];
+
+      const svg = document.createElementNS(svgNS, "svg");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.setAttribute("width", "100%");
+
+      years.forEach((y, i) => {
+        const x = padL + (years.length === 1 ? plotW / 2 : (i / (years.length - 1)) * plotW);
+        const txt = document.createElementNS(svgNS, "text");
+        txt.setAttribute("x", String(x));
+        txt.setAttribute("y", String(H - 10));
+        txt.setAttribute("text-anchor", "middle");
+        txt.setAttribute("font-size", "11");
+        txt.setAttribute("fill", "#475569");
+        txt.textContent = String(y);
+        svg.appendChild(txt);
+      });
+
+      [0, 0.5, 1].forEach(frac => {
+        const y = padT + plotH * (1 - frac);
+        const line = document.createElementNS(svgNS, "line");
+        line.setAttribute("x1", String(padL));
+        line.setAttribute("x2", String(W - padR));
+        line.setAttribute("y1", String(y));
+        line.setAttribute("y2", String(y));
+        line.setAttribute("stroke", "#e2e8f0");
+        svg.appendChild(line);
+
+        const lbl = document.createElementNS(svgNS, "text");
+        lbl.setAttribute("x", String(padL - 6));
+        lbl.setAttribute("y", String(y + 4));
+        lbl.setAttribute("text-anchor", "end");
+        lbl.setAttribute("font-size", "10");
+        lbl.setAttribute("fill", "#64748b");
+        lbl.textContent = fmtNum(Math.round(minV + (maxV - minV) * frac));
+        svg.appendChild(lbl);
+      });
+
+      ranked.forEach((s, idx) => {
+        const color = colors[idx % colors.length];
+        const pts = [];
+        years.forEach((yr, i) => {
+          if (!s.m.has(yr)) return;
+          const x = padL + (years.length === 1 ? plotW / 2 : (i / (years.length - 1)) * plotW);
+          const y = padT + plotH * (1 - (s.m.get(yr) - minV) / (maxV - minV));
+          pts.push(`${x},${y}`);
+          const dot = document.createElementNS(svgNS, "circle");
+          dot.setAttribute("cx", String(x));
+          dot.setAttribute("cy", String(y));
+          dot.setAttribute("r", "3.5");
+          dot.setAttribute("fill", color);
+          svg.appendChild(dot);
+        });
+        if (pts.length > 1) {
+          const poly = document.createElementNS(svgNS, "polyline");
+          poly.setAttribute("fill", "none");
+          poly.setAttribute("stroke", color);
+          poly.setAttribute("stroke-width", "2.2");
+          poly.setAttribute("points", pts.join(" "));
+          svg.appendChild(poly);
+        }
+      });
+
+      card.appendChild(svg);
+      card.appendChild(el("div", { class: "legend", style: "margin-top:6px;" }, ranked.map((s, idx) =>
+        el("span", { class: "legend-item" }, [
+          el("span", { class: "swatch", style: `background:${colors[idx % colors.length]};` }),
+          s.cat,
+        ])
+      )));
+      return card;
+    }
+
+    loadOverview();
+  </script>
+</body>
+</html>
