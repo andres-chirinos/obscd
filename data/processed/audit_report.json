@@ -1,0 +1,47 @@
+{
+  "total_files": 556,
+  "file_errors_count": 0,
+  "file_errors": [],
+  "total_sheets": 556,
+  "invertible_sheets": 556,
+  "failed_sheets_count": 0,
+  "total_observations": 56434,
+  "outputs": {
+    "parquet": "data/processed/obscd_dossier.parquet",
+    "csv": "data/processed/obscd_dossier.csv",
+    "por_apartado_dir": "data/processed/por_apartado",
+    "dimensiones": {
+      "dim_cuadros": {
+        "rows": 556,
+        "parquet": "data/processed/dimensiones/dim_cuadros.parquet",
+        "csv": "data/processed/dimensiones/dim_cuadros.csv"
+      },
+      "dim_territorios": {
+        "rows": 155,
+        "parquet": "data/processed/dimensiones/dim_territorios.parquet",
+        "csv": "data/processed/dimensiones/dim_territorios.csv"
+      },
+      "dim_delitos": {
+        "rows": 103,
+        "parquet": "data/processed/dimensiones/dim_delitos.parquet",
+        "csv": "data/processed/dimensiones/dim_delitos.csv"
+      },
+      "dim_demografia": {
+        "rows": 50,
+        "parquet": "data/processed/dimensiones/dim_demografia.parquet",
+        "csv": "data/processed/dimensiones/dim_demografia.csv"
+      },
+      "dim_tiempo": {
+        "rows": 52,
+        "parquet": "data/processed/dimensiones/dim_tiempo.parquet",
+        "csv": "data/processed/dimensiones/dim_tiempo.csv"
+      },
+      "dim_unidades": {
+        "rows": 8,
+        "parquet": "data/processed/dimensiones/dim_unidades.parquet",
+        "csv": "data/processed/dimensiones/dim_unidades.csv"
+      }
+    }
+  },
+  "failed_sheets": []
+}

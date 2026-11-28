@@ -1,0 +1,9 @@
+unidad_id,unidad,unidad_uri,cuadros,observaciones,descripcion
+km2,En km2,http://qudt.org/vocab/unit/KiloM2,1,10,Superficie en kilómetros cuadrados por infraestructura policial.
+numero,En número,http://qudt.org/vocab/unit/NUM,503,52954,Conteo absoluto de eventos o unidades.
+porcentaje,En porcentaje,http://qudt.org/vocab/unit/PERCENT,1,161,Proporción expresada en porcentaje (%).
+promedio_diario_anual,Por 365 días,https://datosbolivia.org/concept/obscd/unit/promedio_diario_anual,7,497,Promedio diario anualizado (total anual dividido entre 365 días).
+tasa_1000_hab,Por 1000 habitantes,https://datosbolivia.org/concept/obscd/unit/tasa_1000_hab,1,10,Tasa por cada 1.000 habitantes.
+tasa_1000_km2,Por 1000 Km2,https://datosbolivia.org/concept/obscd/unit/tasa_1000_km2,5,350,Densidad territorial por cada 1.000 kilómetros cuadrados.
+tasa_100_km2,Por 100 Km2,https://datosbolivia.org/concept/obscd/unit/tasa_100_km2,16,1123,Densidad territorial por cada 100 kilómetros cuadrados.
+tasa_100k_hab,Por 100 mil habitantes,https://datosbolivia.org/concept/obscd/unit/tasa_100k_hab,22,1329,Tasa por cada 100.000 habitantes.
