@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 
 from .crawler import DEFAULT_START_URL
+from .okf_builder import build_okf_bundle
+from .okf_validator import validate_okf_bundle
 from .pipeline import run_crawl, run_download, run_extract
 from .viewer import run_viewer
 
@@ -45,6 +47,23 @@ def build_parser() -> argparse.ArgumentParser:
     p_view.add_argument("--port", type=int, default=8080, help="Bind port (default: 8080).")
     p_view.add_argument("--open", action="store_true", help="Open browser automatically.")
 
+    p_bokf = subparsers.add_parser(
+        "build-okf", help="Generate datapackage.json, llms.txt, and OKF v0.2 bundle."
+    )
+    p_bokf.add_argument(
+        "--project-root", type=Path, default=Path("."), help="Project root directory."
+    )
+
+    p_vokf = subparsers.add_parser(
+        "validate-okf", help="Validate OKF v0.2 bundle and datapackage.json."
+    )
+    p_vokf.add_argument(
+        "--project-root", type=Path, default=Path("."), help="Project root directory."
+    )
+    p_vokf.add_argument(
+        "--strict", action="store_true", help="Treat warnings as non-zero exit status."
+    )
+
     return parser
 
 
@@ -76,11 +95,25 @@ def main(argv: list[str] | None = None) -> int:
         entries = run_crawl(data_dir=data_dir, start_url=args.url, max_workers=min(args.workers, 6))
         manifest = run_download(data_dir=data_dir, force=args.force, max_workers=args.workers)
         summary = run_extract(data_dir=data_dir)
+        okf_info = build_okf_bundle(project_root=Path("."), data_dir=data_dir)
         compact = {k: v for k, v in summary.items() if k != "failed_sheets"}
         compact["discovered_files"] = len(entries)
         compact["download_errors"] = sum(1 for m in manifest if m["status"] == "error")
+        compact["okf"] = okf_info
         print(json.dumps(compact, ensure_ascii=False, indent=2))
         return 0
+
+    if args.command == "build-okf":
+        okf_info = build_okf_bundle(project_root=args.project_root, data_dir=data_dir)
+        print(json.dumps(okf_info, ensure_ascii=False, indent=2))
+        return 0
+
+    if args.command == "validate-okf":
+        root = args.project_root
+        report = validate_okf_bundle(root / "okf", datapackage_path=root / "datapackage.json")
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+        has_fail = not report["valid"] or (args.strict and report["total_warnings"] > 0)
+        return 1 if has_fail else 0
 
     if args.command == "viewer":
         run_viewer(data_dir=data_dir, host=args.host, port=args.port, open_browser=args.open)

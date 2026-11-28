@@ -18,6 +18,7 @@ from .crawler import (
     save_catalog,
 )
 from .extractor import ExtractionResult, extract_workbook
+from .semantics import build_dimension_tables, enrich_dataframe
 
 
 def run_crawl(
@@ -90,6 +91,7 @@ def run_extract(data_dir: Path) -> dict[str, Any]:
     all_frames: list[pd.DataFrame] = []
     sheet_audits: list[dict[str, Any]] = []
     file_errors: list[dict[str, str]] = []
+    cuadro_notes: dict[str, str] = {}
 
     for path, meta in inputs:
         try:
@@ -101,6 +103,9 @@ def run_extract(data_dir: Path) -> dict[str, Any]:
         for res in results:
             if not res.df.empty:
                 all_frames.append(res.df)
+                if res.metadata and res.metadata.notas:
+                    cuadro_id = str(res.df["cuadro"].iloc[0])
+                    cuadro_notes[cuadro_id] = res.metadata.notas
             sheet_audits.append(
                 {
                     "file": res.file_path,
@@ -113,7 +118,7 @@ def run_extract(data_dir: Path) -> dict[str, Any]:
             )
 
     if all_frames:
-        combined = pd.concat(all_frames, ignore_index=True)
+        combined = enrich_dataframe(pd.concat(all_frames, ignore_index=True))
     else:
         combined = pd.DataFrame()
 
@@ -126,6 +131,23 @@ def run_extract(data_dir: Path) -> dict[str, Any]:
         for apartado_val, group in combined.groupby("apartado", dropna=False):
             slug = to_slug(str(apartado_val or "sin_apartado")).lower() or "sin_apartado"
             group.to_csv(by_apartado_dir / f"{slug}.csv", index=False)
+
+    catalog_path = data_dir / "catalog.json"
+    catalog_entries = (
+        [e.to_dict() for e in load_catalog(catalog_path)] if catalog_path.exists() else []
+    )
+    dim_tables = build_dimension_tables(
+        combined, catalog_entries=catalog_entries, cuadro_notes=cuadro_notes
+    )
+    dim_dir = processed_dir / "dimensiones"
+    dim_dir.mkdir(parents=True, exist_ok=True)
+    dim_outputs: dict[str, dict[str, Any]] = {}
+    for name, dim_df in dim_tables.items():
+        dim_pq = dim_dir / f"{name}.parquet"
+        dim_csv = dim_dir / f"{name}.csv"
+        dim_df.to_parquet(dim_pq, index=False)
+        dim_df.to_csv(dim_csv, index=False)
+        dim_outputs[name] = {"rows": len(dim_df), "parquet": str(dim_pq), "csv": str(dim_csv)}
 
     invertible_count = sum(1 for s in sheet_audits if s["is_valid"])
     failed_sheets = [s for s in sheet_audits if not s["is_valid"]]
@@ -142,6 +164,7 @@ def run_extract(data_dir: Path) -> dict[str, Any]:
             "parquet": str(parquet_path),
             "csv": str(csv_path),
             "por_apartado_dir": str(by_apartado_dir),
+            "dimensiones": dim_outputs,
         },
         "failed_sheets": failed_sheets,
     }

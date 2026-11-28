@@ -18,6 +18,7 @@ from unpivotr import clean_number, clean_text, col_to_letter
 
 from .crawler import DossierFile, load_catalog
 from .extractor import extract_sheet
+from .okf_validator import validate_okf_bundle
 
 STATIC_HTML_PATH = Path(__file__).resolve().parent / "static" / "viewer.html"
 
@@ -187,6 +188,10 @@ class ViewerDataStore:
             "local_path": local_path,
             "url": url,
             "hoja": hoja,
+            "dimension_id": str(first.get("dimension_id", "")),
+            "sujeto_estadistico": str(first.get("sujeto_estadistico", "")),
+            "ambito_iso": str(first.get("ambito_iso", "")),
+            "unidad_id": str(first.get("unidad_id", "")),
             "observations": int(len(sub_df)),
             "min_anio": int(sub_df["anio"].min()) if "anio" in sub_df else None,
             "max_anio": int(sub_df["anio"].max()) if "anio" in sub_df else None,
@@ -249,6 +254,31 @@ class ViewerDataStore:
             "by_unidad": by_unidad,
             "by_anio": by_anio,
             "items": self.items,
+        }
+
+    def get_okf_summary(self) -> dict[str, Any]:
+        """Return OKF v0.2 bundle validation status and dimension table counts."""
+        root = self.data_dir.parent
+        okf_dir = root / "okf"
+        dp_path = root / "datapackage.json"
+        if not okf_dir.is_dir():
+            return {"available": False}
+
+        report = validate_okf_bundle(
+            okf_dir, datapackage_path=dp_path if dp_path.exists() else None
+        )
+        dim_dir = self.data_dir / "processed" / "dimensiones"
+        dim_counts: dict[str, int] = {}
+        if dim_dir.is_dir():
+            for pq in sorted(dim_dir.glob("*.parquet")):
+                dim_counts[pq.stem] = len(pd.read_parquet(pq))
+
+        return {
+            "available": True,
+            "validation": report,
+            "datapackage": dp_path.exists(),
+            "llms_txt": (root / "llms.txt").exists(),
+            "dimensions": dim_counts,
         }
 
     def get_sheet_detail(self, idx: int) -> dict[str, Any]:
@@ -536,6 +566,14 @@ def create_server(
                     HTTPStatus.OK,
                     "application/json; charset=utf-8",
                     _json_bytes(store.get_overview()),
+                )
+                return
+
+            if path == "/api/okf":
+                self._send(
+                    HTTPStatus.OK,
+                    "application/json; charset=utf-8",
+                    _json_bytes(store.get_okf_summary()),
                 )
                 return
 

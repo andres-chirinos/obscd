@@ -17,15 +17,30 @@ uv run obscd-etl crawl
 # 2. Descargar las hojas de cálculo en data/raw/<apartado>/
 uv run obscd-etl download
 
-# 3. Extraer, normalizar y verificar invertibilidad con unpivotr
+# 3. Extraer, normalizar, enriquecer y generar dimensiones estrella con unpivotr
 uv run obscd-etl extract
 
-# 4. Abrir visor web local de verificación lado a lado
+# 4. Generar datapackage.json, llms.txt y bundle documental OKF v0.2
+uv run obscd-etl build-okf
+
+# 5. Validar conformidad OKF v0.2 (strict)
+uv run obscd-etl validate-okf --strict
+
+# 6. Abrir visor web local de verificación lado a lado
 uv run obscd-etl viewer --host 127.0.0.1 --port 8080
 
-# O ejecutar todo el flujo completo:
+# O ejecutar todo el flujo completo (crawl -> download -> extract -> build-okf):
 uv run obscd-etl run
 ```
+
+## Paquete de Datos OKF v0.2 y Tablas Cruzables
+
+El paquete cumple la especificación **Open Knowledge Format (OKF / ODKF v0.2)** (`datosbolivia/open-knowledge-format`):
+
+- [`okf/index.md`](okf/index.md): Punto de entrada al grafo de conocimiento (datasets, tablas, columnas, taxonomías cruzables, cruces SQL y metodología).
+- [`datapackage.json`](datapackage.json): Contrato Frictionless Data Package con esquemas tipados, claves foráneas, tamaños y hashes `sha256` de la tabla de hechos y las 6 dimensiones (`dim_cuadros`, `dim_territorios`, `dim_delitos`, `dim_demografia`, `dim_tiempo`, `dim_unidades`).
+- [`llms.txt`](llms.txt): Catálogo ligero legible por humanos, máquinas y agentes LLM.
+- `data/processed/dimensiones/`: Tablas dimensionales en Parquet y CSV para esquemas estrella y cruces con estándares externos (`ISO 3166-2:BO`, `ISO 3166-1 alpha-3`, códigos INE `01–09`, `ISO 5218` y URIs Wikidata).
 
 También puede ejecutarse como módulo: `uv run python -m obscd --help`.
 

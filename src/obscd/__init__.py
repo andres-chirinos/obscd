@@ -2,6 +2,9 @@
 
 from .crawler import DossierFile, crawl_dossier, download_catalog
 from .extractor import ExtractionResult, SheetMetadata, extract_sheet, extract_workbook
+from .okf_builder import build_okf_bundle
+from .okf_validator import validate_okf_bundle
+from .semantics import build_dimension_tables, enrich_dataframe
 from .viewer import ViewerDataStore, create_server
 
 __all__ = [
@@ -9,9 +12,13 @@ __all__ = [
     "ExtractionResult",
     "SheetMetadata",
     "ViewerDataStore",
+    "build_dimension_tables",
+    "build_okf_bundle",
     "crawl_dossier",
     "create_server",
     "download_catalog",
+    "enrich_dataframe",
     "extract_sheet",
     "extract_workbook",
+    "validate_okf_bundle",
 ]

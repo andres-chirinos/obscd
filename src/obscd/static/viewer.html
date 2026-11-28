@@ -420,6 +420,7 @@
   <script>
     const state = {
       overview: null,
+      okf: null,
       filteredItems: [],
       selectedIdx: null,
       activeFilter: "all",
@@ -452,8 +453,9 @@
     }
 
     async function loadOverview() {
-      const resp = await fetch("/api/overview");
+      const [resp, okfResp] = await Promise.all([fetch("/api/overview"), fetch("/api/okf")]);
       state.overview = await resp.json();
+      state.okf = await okfResp.json();
       populateControls();
       renderTopKpis();
       applyFilters();
@@ -463,12 +465,20 @@
     function renderTopKpis() {
       const s = state.overview.summary;
       const box = document.getElementById("top-kpis");
-      box.replaceChildren(
+      const pills = [
         el("span", { class: s.failed_sheets_count === 0 ? "pill ok" : "pill err", text: `${s.invertible_sheets}/${s.total_sheets} invertibles` }),
         el("span", { class: "pill", text: `${fmtNum(s.total_observations)} observaciones` }),
         el("span", { class: "pill", text: `${s.min_anio ?? "?"}–${s.max_anio ?? "?"}` }),
-        el("span", { class: s.failed_sheets_count === 0 ? "pill ok" : "pill err", text: `${s.failed_sheets_count} errores` })
-      );
+        el("span", { class: s.failed_sheets_count === 0 ? "pill ok" : "pill err", text: `${s.failed_sheets_count} errores` }),
+      ];
+      if (state.okf && state.okf.available && state.okf.validation) {
+        const v = state.okf.validation;
+        pills.push(el("span", {
+          class: v.valid ? "pill ok" : "pill err",
+          text: v.valid ? `OKF v0.2 (${v.concept_count} conceptos)` : `OKF errores: ${v.total_errors}`,
+        }));
+      }
+      box.replaceChildren(...pills);
     }
 
     function populateControls() {
@@ -690,6 +700,10 @@
             el("div", { class: "detail-meta-grid", style: "margin-top:6px;" }, [
               el("span", { text: `Apartado: ${item.apartado}` }),
               item.subapartado ? el("span", { text: `Subapartado: ${item.subapartado}` }) : null,
+              item.dimension_id ? el("span", { text: `Dimensión OKF: ${item.dimension_id}` }) : null,
+              item.sujeto_estadistico ? el("span", { text: `Sujeto: ${item.sujeto_estadistico}` }) : null,
+              item.ambito_iso ? el("span", { text: `Ámbito ISO: ${item.ambito_iso}` }) : null,
+              item.unidad_id ? el("span", { text: `Unidad ID: ${item.unidad_id}` }) : null,
               meta.unidad ? el("span", { text: `Unidad: ${meta.unidad}` }) : null,
               meta.fuente ? el("span", { text: `Fuente: ${meta.fuente}` }) : null,
               el("span", { text: `Archivo: ${item.archivo}` }),
@@ -829,13 +843,16 @@
 
         d.records.forEach((rec, obsIdx) => {
           if (hideTotal && rec.es_total) return;
-          if (q && !`${rec.categoria} ${rec.columna_header} ${rec.anio}`.toLowerCase().includes(q)) return;
+          const hay = `${rec.categoria_normalizada || rec.categoria} ${rec.categoria_concepto_id || ""} ${rec.categoria_codigo_estandar || ""} ${rec.columna_header} ${rec.anio}`.toLowerCase();
+          if (q && !hay.includes(q)) return;
 
           const tr = el("tr", {
             id: `tidy-row-${obsIdx}`,
             onclick: () => highlightCoordinate(rec.excel_row, rec.excel_col, obsIdx),
           }, [
-            el("td", { text: `${rec.categoria}`, title: rec.id }),
+            el("td", { text: `${rec.categoria_normalizada || rec.categoria}`, title: rec.id }),
+            el("td", { text: `${rec.categoria_concepto_id || ""}`, style: "font-family:monospace; font-size:11px;", title: rec.categoria_concepto_uri || "" }),
+            el("td", { text: `${rec.categoria_codigo_estandar || ""}`, style: "font-family:monospace; font-size:11px;" }),
             el("td", { text: String(rec.columna_header) }),
             el("td", { class: "num", text: fmtNum(rec.valor) }),
             el("td", { text: String(rec.nivel) }),
@@ -853,7 +870,9 @@
 
       const table = el("table", { class: "tidy-table" }, [
         el("thead", {}, [el("tr", {}, [
-          el("th", { text: "Categoría (Jerarquía)" }),
+          el("th", { text: "Categoría Normalizada" }),
+          el("th", { text: "Concepto ID (OKF)" }),
+          el("th", { text: "Cód. Est." }),
           el("th", { text: "Columna / Año" }),
           el("th", { text: "Valor", style: "text-align:right;" }),
           el("th", { text: "Niv." }),

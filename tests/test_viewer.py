@@ -137,6 +137,12 @@ def test_viewer_http_server_endpoints(tmp_path: Path) -> None:
         assert r.status == 200
         assert d0["item"]["cuadro"] == "2.1.1"
 
+        conn.request("GET", "/api/okf")
+        r = conn.getresponse()
+        okf_res = json.loads(r.read().decode("utf-8"))
+        assert r.status == 200
+        assert "available" in okf_res
+
         conn.request("GET", "/api/sheet/999")
         r = conn.getresponse()
         r.read()

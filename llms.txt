@@ -1,0 +1,28 @@
+# OBSCD E-Dossier de Seguridad Ciudadana (Bolivia)
+> Catálogo documental y semántico Open Knowledge Format (OKF v0.2) del E-Dossier Estadístico del Observatorio Boliviano de Seguridad Ciudadana y Lucha Contra las Drogas (556 cuadros, 56,434 observaciones, 2019–2025).
+
+Este archivo expone el catálogo de conocimiento y contratos tabulares conforme al perfil ligero `llms.txt` y OKF v0.2.
+
+## Información y Documentación del Proyecto
+- [Índice del Bundle OKF](okf/index.md): Punto de entrada jerárquico con mapa del grafo de conocimiento y contratos de datos.
+- [Registro de Cambios](okf/log.md): Historial cronológico de generación, armonización semántica y validación.
+- [Contrato Frictionless Data Package](datapackage.json): Esquema tipado, claves foráneas, tamaños y sumas SHA-256 de todos los archivos Parquet y CSV.
+- [Metodología y Notas al Pie](okf/references/metodologia_fuentes.md): Reglas anti-doble-conteo, alcance UNODC y notas de las 556 fuentes originales.
+
+## Catálogo de Datasets y Tablas (Open Knowledge Format v0.2)
+- [Dataset OBSCD E-Dossier](okf/datasets/obscd_dossier.md): Conjunto unificado de denuncias, tasas e indicadores de seguridad ciudadana en Bolivia y América Latina (56,434 filas, 2019–2025). (Dominio: Seguridad Ciudadana. Recursos: obscd_dossier_parquet, obscd_dossier_csv)
+- [Tabla de Hechos obscd_dossier](okf/tables/obscd_dossier.md): Tabla central normalizada con columnas crudas + claves canónicas cruzables (`categoria_concepto_id`, `ambito_iso`, `unidad_id`, `sujeto_estadistico`). (Dominio: Seguridad Ciudadana. Recursos: obscd_dossier_parquet)
+- [Dimensión dim_cuadros](okf/tables/dim_cuadros.md): Catálogo maestro de los 556 cuadros/gráficos con títulos, notas al pie y URLs oficiales. (Dominio: Metadatos. Recursos: dim_cuadros_parquet)
+- [Dimensión dim_territorios](okf/tables/dim_territorios.md): Maestro geográfico armonizado (155 territorios: países ISO 3166-1, departamentos ISO 3166-2:BO/INE y municipios). (Dominio: Territorio. Recursos: dim_territorios_parquet)
+- [Dimensión dim_delitos](okf/tables/dim_delitos.md): Taxonomía normalizada de delitos, grupos penales y tipos de violencia (103 conceptos). (Dominio: Justicia y Criminalidad. Recursos: dim_delitos_parquet)
+- [Dimensión dim_demografia](okf/tables/dim_demografia.md): Catálogo armonizado de sexo, grupos etarios, temperancia y relación víctima-agresor (50 conceptos). (Dominio: Demografía. Recursos: dim_demografia_parquet)
+- [Dimensión dim_tiempo](okf/tables/dim_tiempo.md): Calendario de meses y franjas horarias por día de la semana (52 conceptos). (Dominio: Tiempo. Recursos: dim_tiempo_parquet)
+- [Dimensión dim_unidades](okf/tables/dim_unidades.md): Unidades de medida, tasas y densidades con anclajes QUDT (8 unidades). (Dominio: Metrología. Recursos: dim_unidades_parquet)
+
+## Conceptos Semánticos y Guías de Cruce
+- [Vocabulario Territorial](okf/concepts/dimensions/territorio.md): Mapeo ISO 3166-2:BO, códigos INE y desambiguación de municipios homónimos y capitales.
+- [Vocabulario Delictivo](okf/concepts/dimensions/delito.md): Unificación de variantes tipográficas, notas y grupos penales.
+- [Vocabulario Demográfico](okf/concepts/dimensions/demografia.md): Armonización de sexo, edad, temperancia y relación con el agresor.
+- [Cruce Nacional vs Departamental](okf/references/joins/cruce_nacional_departamental.md): Cómo cruzar cuadros nacionales de capitales (`2.1.3`) con cuadros departamentales municipales.
+- [Cruce Víctima vs Sindicado](okf/references/joins/cruce_victima_sindicado.md): Cómo cruzar características de víctimas y sindicados sin duplicar denuncias.
+- [Cruce Externo (INE / Censo / Otros Catálogos)](okf/references/joins/cruce_externo_bolivia.md): Cruce mediante `ambito_iso`, `ambito_ine_depto` y `categoria_codigo_estandar`.
