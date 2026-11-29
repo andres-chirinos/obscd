@@ -1,0 +1,95 @@
+---
+import InstitutionalLayout from '../layouts/InstitutionalLayout.astro';
+import KpiGrid from '../components/KpiGrid.astro';
+import AlertBanner from '../components/AlertBanner.astro';
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+const kpis = [
+  {
+    label: 'Acumulado ACS (2019–2025p)',
+    value: '515,561',
+    note: 'Serie armonizada de 9 apartados',
+  },
+  {
+    label: '2024 definitivo → 2025(p)',
+    value: '79,380 → 76,999',
+    note: '+6.50% (19–24) · -3.00% YoY',
+    tone: 'ok',
+  },
+  {
+    label: 'Peso 9 capitales + El Alto',
+    value: '67.88%',
+    note: '52,268 denuncias en 2025(p)',
+  },
+  {
+    label: 'Homicidio UNODC 2024',
+    value: '3.65 / 100k',
+    note: '28/29 ALC · Alerta +112.8% Vida 25p',
+    tone: 'warn',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Resumen Nacional y Contexto Regional"
+  activeRoute="/"
+>
+  <div class="page-intro">
+    <h2>Panorama Nacional (2019–2025p)</h2>
+    <p>
+      Evolución de los nueve grupos de Alta Connotación Social, distribución departamental y comparativo regional UNODC.
+    </p>
+  </div>
+
+  <KpiGrid items={kpis} />
+
+  <AlertBanner title="Notas sobre cifras preliminares 2025(p) y quiebre poblacional INE REV 2025" tone="warn" collapsible={true}>
+    <p>
+      <strong>2025(p):</strong> armonizado con la suma de los 9 apartados revisados (<code>76,999</code> nacional; <code>52,268</code> en 10 ciudades) frente a <code>77,063</code>/<code>52,301</code> sin actualizar en <code>2.1.2</code>/<code>2.1.3</code>.{' '}
+      <strong>2023→2024:</strong> las tasas adoptan proyecciones INE REV 2025 (<code>-2.08%</code> nacional; <code>-16.17%</code> en 10 ciudades).{' '}
+      <a href={`${base}metodologia/`}>Ver detalle técnico →</a>
+    </p>
+  </AlertBanner>
+
+  <div id="ojs-overview-root">
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Evolución nacional por grupo de delitos</h3>
+      </div>
+      <div class="ojs-controls">
+        <div id="ctrl-overview-window" class="ojs-control-slot wide"></div>
+      </div>
+      <div id="status-overview-national"></div>
+      <div id="chart-overview-national" class="ojs-chart"></div>
+    </section>
+
+    <div class="grid-2">
+      <section class="panel">
+        <div class="panel-header">
+          <h3>Ranking departamental (ACS)</h3>
+        </div>
+        <div class="ojs-controls">
+          <div id="ctrl-overview-metric" class="ojs-control-slot"></div>
+        </div>
+        <div id="chart-overview-deptbar" class="ojs-chart"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h3>Contexto regional UNODC (ALC)</h3>
+        </div>
+        <div class="ojs-controls">
+          <div id="ctrl-overview-unodc" class="ojs-control-slot"></div>
+        </div>
+        <div id="chart-overview-unodc" class="ojs-chart"></div>
+      </section>
+    </div>
+  </div>
+</InstitutionalLayout>
+
+<script>
+  import { mountOverviewOjs } from '../ojs/overview.ojs.js';
+  mountOverviewOjs();
+</script>

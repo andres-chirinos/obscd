@@ -1,0 +1,66 @@
+---
+import '../styles/institutional.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  activeRoute: '/' | '/departamentos/' | '/municipios/' | '/metodologia/';
+}
+
+const {
+  title,
+  description = 'Tablero analítico OBSCD (Bolivia, 2019–2025p) con Observable JS.',
+  activeRoute,
+} = Astro.props;
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+const navItems = [
+  { route: '/', href: `${base}`, label: 'Resumen' },
+  { route: '/departamentos/', href: `${base}departamentos/`, label: 'Departamentos' },
+  { route: '/municipios/', href: `${base}municipios/`, label: 'Municipios' },
+  { route: '/metodologia/', href: `${base}metodologia/`, label: 'Metodología y Datos' },
+] as const;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title} · OBSCD Bolivia</title>
+  </head>
+  <body data-base={base}>
+    <header class="g-header">
+      <div class="g-header-top">
+        <div class="g-brand">
+          <span class="g-brand-mark" aria-hidden="true"></span>
+          <h1 class="g-title">OBSCD · Seguridad Ciudadana Bolivia</h1>
+        </div>
+        <div class="g-meta">
+          <span class="g-chip">Serie 2019–2025(p)</span>
+        </div>
+      </div>
+      <nav class="g-nav" aria-label="Navegación principal">
+        {navItems.map((item) => (
+          <a href={item.href} class={activeRoute === item.route ? 'active' : ''}>
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </header>
+
+    <main class="container">
+      <slot />
+    </main>
+
+    <footer class="g-footer">
+      <div class="g-footer-inner">
+        <span>Fuente: E-Dossier OBSCD (Policía Boliviana y UNODC, 2019–2025p) · Serie 2025(p) armonizada por suma de 9 apartados.</span>
+        <a href={`${base}metodologia/`}>Notas metodológicas y descargas CSV</a>
+      </div>
+    </footer>
+  </body>
+</html>

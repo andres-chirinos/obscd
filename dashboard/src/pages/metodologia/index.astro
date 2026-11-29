@@ -1,0 +1,421 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
+import AlertBanner from '../../components/AlertBanner.astro';
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const repoBlob = 'https://github.com/andres-chirinos/obscd/blob/main';
+
+function parseCsv(text: string): Record<string, string>[] {
+  const clean = text.replace(/^\uFEFF/, '');
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let field = '';
+  let inQuotes = false;
+
+  for (let i = 0; i < clean.length; i += 1) {
+    const ch = clean[i];
+    if (inQuotes) {
+      if (ch === '"') {
+        if (clean[i + 1] === '"') {
+          field += '"';
+          i += 1;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        field += ch;
+      }
+    } else if (ch === '"') {
+      inQuotes = true;
+    } else if (ch === ',') {
+      row.push(field);
+      field = '';
+    } else if (ch === '\r') {
+      if (clean[i + 1] === '\n') i += 1;
+      row.push(field);
+      rows.push(row);
+      row = [];
+      field = '';
+    } else if (ch === '\n') {
+      row.push(field);
+      rows.push(row);
+      row = [];
+      field = '';
+    } else {
+      field += ch;
+    }
+  }
+  if (field.length > 0 || row.length > 0) {
+    row.push(field);
+    rows.push(row);
+  }
+  if (rows.length === 0) return [];
+  const headers = rows[0].map((h) => h.trim());
+  return rows
+    .slice(1)
+    .filter((r) => r.some((cell) => cell.trim() !== ''))
+    .map((r) => {
+      const obj: Record<string, string> = {};
+      headers.forEach((h, idx) => {
+        obj[h] = (r[idx] ?? '').trim();
+      });
+      return obj;
+    });
+}
+
+function loadCsvTable(filename: string): Record<string, string>[] {
+  const candidates = [
+    path.resolve(process.cwd(), 'public/data', filename),
+    path.resolve(process.cwd(), '../reports/tables', filename),
+  ];
+  const target = candidates.find((p) => fs.existsSync(p));
+  if (!target) {
+    throw new Error(`No se encontró tabla documental CSV: ${filename}`);
+  }
+  return parseCsv(fs.readFileSync(target, 'utf-8'));
+}
+
+const obsRows = loadCsvTable('matriz_observatorios_comparados.csv');
+const refRows = loadCsvTable('bibliografia_academica_verificada.csv');
+
+if (obsRows.length !== 38) {
+  throw new Error(`Se esperaban 38 observatorios, se leyeron ${obsRows.length}`);
+}
+if (refRows.length !== 28) {
+  throw new Error(`Se esperaban 28 referencias académicas, se leyeron ${refRows.length}`);
+}
+
+const regionOrder = [
+  'Bolivia (Ecosistema nacional)',
+  'Multilateral / ALC',
+  'Multilateral / Hemisférico',
+  'Multilateral / Global',
+  'América Latina',
+  'Extrarregional (EE.UU.)',
+  'Extrarregional (Reino Unido)',
+  'Extrarregional (Unión Europea)',
+];
+
+const obsByRegionMap = new Map<string, Record<string, string>[]>();
+for (const row of obsRows) {
+  const key = row.region || 'Otros';
+  if (!obsByRegionMap.has(key)) obsByRegionMap.set(key, []);
+  obsByRegionMap.get(key)!.push(row);
+}
+
+const obsGroups = [
+  ...regionOrder.filter((r) => obsByRegionMap.has(r)),
+  ...Array.from(obsByRegionMap.keys()).filter((r) => !regionOrder.includes(r)),
+].map((region) => ({
+  region,
+  items: obsByRegionMap.get(region)!,
+}));
+
+const datasets = [
+  {
+    file: 'metricas_departamentales_resumen.csv',
+    dims: '110 × 37',
+    scope: 'Bolivia + 9 departamentos × 11 series',
+    desc: 'Series 2019–2025(p), shares, variaciones 19–24 y 19–25p, CAGR, Theil-Sen, Mann-Kendall, LQ, tasas y densidades.',
+  },
+  {
+    file: 'capacidad_policial_departamental_2024.csv',
+    dims: '10 × 26',
+    scope: 'Bolivia + 9 departamentos (2024)',
+    desc: 'Efectivos (31,468) e infraestructuras (1,106) recuperados desde área, brecha INE REV 2025 vs Censo 2024 y carga operativa.',
+  },
+  {
+    file: 'anomalias_y_perfiles_departamentales.csv',
+    dims: '712 × 11',
+    scope: '8 bloques analíticos estructurados',
+    desc: 'Desglose mensual y penal de Vida 2025(p), capital vs resto, ranking UNODC ALC, perfil demográfico/temporal y reconciliación *_0.xlsx.',
+  },
+  {
+    file: 'metricas_capitales_y_el_alto.csv',
+    dims: '110 × 47',
+    scope: '10 ciudades + agregado × 10 series',
+    desc: '9 capitales y El Alto: series, shares depto/país, tendencias, LQ, tasas oficiales/derivadas, densidad y quiebre poblacional 23→24.',
+  },
+  {
+    file: 'metricas_municipales_completas.csv',
+    dims: '500 × 30',
+    scope: '80 cuadros *.2.<depto>.1.1 + Sucre 9.1.1.3',
+    desc: 'Series municipales desagregadas y NA explícitos en Chuquisaca (BO-H) Propiedad no capital.',
+  },
+  {
+    file: 'resumen_municipios_cobertura.csv',
+    dims: '114 × 20',
+    scope: '114 entradas de dim_territorios.csv',
+    desc: '10 capitales+El Alto, 95 municipios nominales no capitales y 9 agregados Resto de municipios con apartados_reportados_de_9.',
+  },
+  {
+    file: 'concentracion_espacial_municipal.csv',
+    dims: '243 × 16',
+    scope: '9 departamentos × 9 apartados × 3 años',
+    desc: 'Indicadores CR1, CR3, % Resto, HHI nominal y cotas inferior/superior de concentración intradepartamental (2019, 2024, 2025p).',
+  },
+  {
+    file: 'matriz_observatorios_comparados.csv',
+    dims: '38 × 12',
+    scope: 'Multilateral, ALC, Bolivia, EE.UU., RU y UE',
+    desc: 'Matriz documental de sistemas estadísticos subnacionales, formatos abiertos, taxonomía ICCS y URLs verificadas.',
+  },
+  {
+    file: 'bibliografia_academica_verificada.csv',
+    dims: '28 × 11',
+    scope: '5 ejes temáticos (27 DOIs + 1 capítulo PERF)',
+    desc: 'Literatura peer-reviewed y working papers sobre criminología espacial, cifra negra, áreas pequeñas, COVID-19 y policía.',
+  },
+];
+
+const docReports = [
+  {
+    path: 'reports/INFORME_INTEGRADO_OBSCD.md',
+    label: 'Informe integrado OBSCD (síntesis ejecutiva)',
+  },
+  {
+    path: 'reports/01_metricas_departamentales.md',
+    label: 'Reporte 01: Métricas y anomalías departamentales',
+  },
+  {
+    path: 'reports/02_metricas_municipales.md',
+    label: 'Reporte 02: Métricas municipales y concentración espacial',
+  },
+  {
+    path: 'reports/03_estudios_y_observatorios_comparados.md',
+    label: 'Reporte 03: Revisión de observatorios y sistemas comparados',
+  },
+  {
+    path: 'reports/04_revision_bibliografica_academica.md',
+    label: 'Reporte 04: Revisión bibliográfica académica (APA 7)',
+  },
+];
+
+const docScripts = [
+  {
+    path: 'analysis/compute_dept_metrics.py',
+    label: 'Script reproducible: métricas departamentales y capacidad policial',
+  },
+  {
+    path: 'analysis/compute_muni_metrics.py',
+    label: 'Script reproducible: métricas municipales y cobertura territorial',
+  },
+  {
+    path: 'datapackage.json',
+    label: 'Descriptor Frictionless Data Package (okf/ OBSCD v0.2)',
+  },
+  {
+    path: 'llms.txt',
+    label: 'Índice estructurado de esquemas y convenciones (llms.txt)',
+  },
+];
+
+function isHttpUrl(val: string): boolean {
+  return val.startsWith('http://') || val.startsWith('https://');
+}
+---
+
+<InstitutionalLayout
+  title="Metodología, Datos y Fuentes"
+  activeRoute="/metodologia/"
+>
+  <div class="page-intro">
+    <h2>Metodología, Datos Abiertos y Fuentes</h2>
+    <p>
+      Fuentes primarias, notas metodológicas sobre las series del E-Dossier OBSCD, descargas CSV y catálogo documental de observatorios y literatura de referencia.
+    </p>
+  </div>
+
+  <AlertBanner title="Notas metodológicas sobre las series del E-Dossier OBSCD" tone="warn">
+    <ul>
+      <li>
+        <strong>1. Preliminar 2025(p) y revisión parcial <code>*_0.xlsx</code>:</strong> Los cuadros maestros <code>2.1.1</code>/<code>2.1.2</code>
+        suman <code>77,063</code> y <code>2.1.3</code> suma <code>52,301</code>, frente a <code>76,999</code> (<code>Δ = 64</code>) y <code>52,268</code> (<code>Δ = 33</code>) en la suma de los 9 apartados revisados (<code>5.1.1.1_0.xlsx</code> y <code>5.1.1.3_0.xlsx</code>). Se aplica la <strong>Opción A</strong> (armonización a <code>sum9</code>) y doble ventana <strong>2019–2024</strong> vs. <strong>2019–2025(p)</strong>.
+      </li>
+      <li>
+        <strong>2. Anomalía 2025(p) en Delitos contra la vida (+112.80% YoY):</strong> El salto (<code>453 → 964</code>) se explica en <strong>91.98%</strong> por <em>Homicidio</em> (<code>269 → 739</code>) entre enero y agosto en Santa Cruz (<code>34 → 262</code>) y Oruro (<code>21 → 120</code>), con retorno al nivel base en noviembre–diciembre y alza de sexo indeterminado (<code>23 → 105</code>).
+      </li>
+      <li>
+        <strong>3. Quiebre poblacional INE REV 2025 vs. Censo 2024:</strong> El ajuste 2023→2024 redujo la población implícita nacional en <code>-2.08%</code> (Pando <code>-14.00%</code>, 10 ciudades <code>-16.17%</code>, Cobija <code>-35.44%</code>) y en 2024 conviven <code>11,916,453</code> hab. (<code>13.1.1.2</code>) frente a <code>11,312,620</code> hab. (<code>13.4.1.1</code>/<code>13.6.1.1</code>).
+      </li>
+      <li>
+        <strong>4. Cobertura municipal parcial y vacío Chuquisaca (<code>BO-H</code>):</strong> Solo 10 ciudades tienen total exacto de ACS (<code>2.1.3</code>). Los 95 municipios nominales no capitales son sumas parciales, y Chuquisaca carece de cuadros <code>9.2.1.*</code> de propiedad fuera de Sucre (<code>9.1.1.3</code>), quedando marcados explícitamente como <code>NA</code>.
+      </li>
+    </ul>
+  </AlertBanner>
+
+  <section class="panel">
+    <div class="panel-header">
+      <h3>Fuentes primarias y criterios de serie</h3>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h4>Fuentes primarias</h4>
+        <ul>
+          <li><strong>E-Dossier OBSCD:</strong> Compendio estadístico del Ministerio de Gobierno de Bolivia.</li>
+          <li><strong>Policía Boliviana:</strong> Registros administrativos departamentales y municipales (<code>551</code> cuadros, <code>2019–2025p</code>).</li>
+          <li><strong>UNODC:</strong> Cuadros comparativos regionales incluidos en el dossier (<code>5</code> cuadros).</li>
+          <li><strong>Denominadores demográficos:</strong> Proyecciones <code>INE REV 2025</code> y datos del <code>Censo 2024</code>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Criterios de construcción</h4>
+        <ul>
+          <li><strong>Desagregación sin doble conteo:</strong> Filtro <code>es_total == 'False'</code>, <code>unidad_id == 'numero'</code> y separación de <code>sujeto_estadistico</code>.</li>
+          <li><strong>Doble ventana temporal:</strong> Lectura definitiva <code>2019–2024</code> diferenciada de la serie preliminar <code>2019–2025(p)</code> armonizada a <code>sum9</code>.</li>
+          <li><strong>Tasas oficiales y derivadas:</strong> Distinción explícita entre tasas publicadas en el Apartado 13 y tasas derivadas con población implícita (<code>derivada_pob_implicita</code>).</li>
+          <li><strong>Vacíos explícitos:</strong> Los apartados municipales sin cobertura (como Chuquisaca <code>BO-H</code> Propiedad fuera de Sucre) se registran como <code>NA</code>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-header">
+      <h3>Descarga directa de tablas CSV</h3>
+    </div>
+    <p class="panel-desc">
+      Las nueve tablas CSV utilizadas en el tablero, disponibles para descarga directa y reutilización.
+    </p>
+    <div class="ojs-table-wrap">
+      <table class="inst-table">
+        <thead>
+          <tr>
+            <th>Archivo CSV</th>
+            <th>Dimensión</th>
+            <th>Cobertura</th>
+            <th>Contenido analítico</th>
+            <th>Descarga</th>
+          </tr>
+        </thead>
+        <tbody>
+          {datasets.map((d) => (
+            <tr>
+              <td><code>{d.file}</code></td>
+              <td class="num">{d.dims}</td>
+              <td>{d.scope}</td>
+              <td>{d.desc}</td>
+              <td>
+                <a class="btn-download" href={`${base}data/${d.file}`} download={d.file}>
+                  CSV
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-header">
+      <h3>Informes, scripts y descriptor de datos</h3>
+    </div>
+    <p class="panel-desc">
+      Enlaces directos a los documentos fuente, scripts reproducibles y descriptores Frictionless Data alojados en <code>andres-chirinos/obscd</code>.
+    </p>
+    <div class="doc-grid">
+      <div>
+        <h4>Informes técnicos (Markdown)</h4>
+        <ul class="doc-list">
+          {docReports.map((doc) => (
+            <li class="doc-item">
+              <div class="doc-item-title">
+                <a href={`${repoBlob}/${doc.path}`} target="_blank" rel="noopener noreferrer">
+                  {doc.label}
+                </a>
+              </div>
+              <div class="doc-meta"><code>{doc.path}</code></div>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h4>Scripts reproducibles y paquete de datos</h4>
+        <ul class="doc-list">
+          {docScripts.map((doc) => (
+            <li class="doc-item">
+              <div class="doc-item-title">
+                <a href={`${repoBlob}/${doc.path}`} target="_blank" rel="noopener noreferrer">
+                  {doc.label}
+                </a>
+              </div>
+              <div class="doc-meta"><code>{doc.path}</code></div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-header">
+      <h3>Observatorios y sistemas comparados (38 fuentes institucionales)</h3>
+    </div>
+    <p class="panel-desc">
+      Registro documental agrupado por región desde <code>matriz_observatorios_comparados.csv</code>. Expande cada bloque regional para consultar institución, nivel geográfico mínimo, formato abierto y enlace oficial verificado.
+    </p>
+    {obsGroups.map((grp, idx) => (
+      <details class="doc-group" open={idx === 0}>
+        <summary>
+          <span>{grp.region}</span>
+          <span class="doc-badge">{grp.items.length} {grp.items.length === 1 ? 'sistema' : 'sistemas'}</span>
+        </summary>
+        <ul class="doc-list">
+          {grp.items.map((item) => (
+            <li class="doc-item">
+              <div class="doc-item-title">
+                {isHttpUrl(item.url_verificada) ? (
+                  <a href={item.url_verificada} target="_blank" rel="noopener noreferrer">
+                    {item.sistema_o_estudio}
+                  </a>
+                ) : (
+                  <span>{item.sistema_o_estudio}</span>
+                )}
+                {' · '}
+                <span>{item.pais_o_organismo}</span>
+              </div>
+              <div class="doc-meta">
+                <strong>Institución:</strong> {item.institucion} · <strong>Nivel mínimo:</strong> {item.nivel_geografico_minimo} · <strong>Periodicidad:</strong> {item.periodicidad} · <strong>Estándar:</strong> {item.estandar_taxonomico} · <strong>Formato:</strong> {item.datos_abiertos_formato}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))}
+  </section>
+
+  <section class="panel">
+    <div class="panel-header">
+      <h3>Referencias académicas (28 citas documentales)</h3>
+    </div>
+    <p class="panel-desc">
+      Listado documental directo de <code>bibliografia_academica_verificada.csv</code> (27 DOIs y 1 capítulo impreso de PERF). Ver texto completo en <a href={`${repoBlob}/reports/04_revision_bibliografica_academica.md`} target="_blank" rel="noopener noreferrer"><code>04_revision_bibliografica_academica.md</code></a>.
+    </p>
+    <ol class="doc-list">
+      {refRows.map((ref) => (
+        <li class="doc-item">
+          <div>
+            <span class="doc-ref-id">{ref.id_ref}</span>
+            <span class="doc-item-title">{ref.autores} ({ref.anio}).</span>{' '}
+            <span>{ref.titulo}.</span>{' '}
+            <em>{ref.revista_o_editorial}</em>.
+          </div>
+          <div class="doc-meta">
+            <strong>Eje:</strong> {ref.eje_tematico} · <strong>Alcance:</strong> {ref.alcance_geografico} ·{' '}
+            {isHttpUrl(ref.doi_o_url) ? (
+              <a href={ref.doi_o_url} target="_blank" rel="noopener noreferrer">
+                {ref.doi_o_url}
+              </a>
+            ) : (
+              <span>{ref.doi_o_url}</span>
+            )}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</InstitutionalLayout>

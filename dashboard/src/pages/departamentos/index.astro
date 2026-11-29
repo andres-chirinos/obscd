@@ -1,0 +1,119 @@
+---
+import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
+import KpiGrid from '../../components/KpiGrid.astro';
+import AlertBanner from '../../components/AlertBanner.astro';
+
+const kpis = [
+  {
+    label: 'Líder nacional (2025p)',
+    value: 'Santa Cruz 36.51%',
+    note: '28,112 denuncias (-3.86 pp desde 2019)',
+  },
+  {
+    label: 'Mayor ganancia estructural',
+    value: 'La Paz +4.53 pp',
+    note: 'Tendencia significativa (p = 0.0355)',
+    tone: 'ok',
+  },
+  {
+    label: 'Mayor tasa ACS (2025p)',
+    value: 'Tarija 921.05',
+    note: 'Por 100k hab. · Pando 885.28',
+  },
+  {
+    label: 'Carga policial (2024)',
+    value: '5.80 den./pol.',
+    note: 'Santa Cruz vs. Oruro (0.58)',
+    tone: 'warn',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Métricas Departamentales"
+  activeRoute="/departamentos/"
+>
+  <div class="page-intro">
+    <h2>Análisis Departamental (2019–2025p)</h2>
+    <p>
+      Trayectorias por delito, especialización relativa (LQ), diagnóstico de la anomalía 2025(p) en delitos contra la vida y capacidad policial 2024.
+    </p>
+  </div>
+
+  <KpiGrid items={kpis} />
+
+  <div id="ojs-dept-root">
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Trayectorias por departamento</h3>
+      </div>
+      <p class="panel-desc">
+        <code>*</code> indica tendencia Mann-Kendall significativa (<code>p &lt; 0.05</code>) sobre 2019–2025(p); el punto ámbar resalta el año preliminar <code>2025(p)</code>.
+      </p>
+      <div class="ojs-controls">
+        <div id="ctrl-dept-serie" class="ojs-control-slot wide"></div>
+        <div id="ctrl-dept-scale" class="ojs-control-slot"></div>
+      </div>
+      <div id="chart-dept-facets" class="ojs-chart"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Especialización relativa — Location Quotient (LQ)</h3>
+      </div>
+      <p class="panel-desc">
+        <code>LQ &gt; 1.0</code> refleja sobre-representación relativa frente a la composición nacional, independiente del tamaño poblacional.
+      </p>
+      <div class="ojs-controls">
+        <div id="ctrl-dept-lq-year" class="ojs-control-slot"></div>
+      </div>
+      <div id="chart-dept-lq" class="ojs-chart"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Diagnóstico de Delitos contra la vida en 2025(p)</h3>
+      </div>
+      <AlertBanner title="Anomalía +112.80% concentrada en Homicidio (Ene–Ago 2025p)" tone="warn" collapsible={true}>
+        <p>
+          El salto nacional (<code>453 → 964</code>) responde en <strong>91.98%</strong> a <em>Homicidio</em> (<code>269 → 739</code>) entre enero y agosto en Santa Cruz (<code>136 → 435</code>) y Oruro (<code>30 → 128</code>), volviendo al nivel base en noviembre–diciembre.
+        </p>
+      </AlertBanner>
+      <div class="ojs-controls">
+        <div id="ctrl-dept-vida-scope" class="ojs-control-slot"></div>
+      </div>
+      <div class="grid-2">
+        <div id="chart-dept-vida-mes" class="ojs-chart"></div>
+        <div id="chart-dept-vida-delito" class="ojs-chart"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Capacidad policial (2024) y quiebre poblacional (2023→2024)</h3>
+      </div>
+      <p class="panel-desc">
+        Efectivos (<code>31,468</code>) e infraestructuras (<code>1,106</code>) recuperados desde superficie exacta y recalculados sobre INE REV 2025 (<code>11,916,453</code> hab.).
+      </p>
+      <div class="grid-2">
+        <div id="chart-dept-police" class="ojs-chart"></div>
+        <div id="chart-dept-popbreak" class="ojs-chart"></div>
+      </div>
+    </section>
+
+    <details class="table-drawer">
+      <summary>Explorar tabla completa departamental (110 series)</summary>
+      <div class="table-drawer-body">
+        <div class="ojs-controls">
+          <div id="ctrl-dept-search" class="ojs-control-slot wide"></div>
+        </div>
+        <div id="table-dept-summary" class="ojs-table-wrap"></div>
+      </div>
+    </details>
+  </div>
+</InstitutionalLayout>
+
+<script>
+  import { mountDepartamentalOjs } from '../../ojs/departamental.ojs.js';
+  mountDepartamentalOjs();
+</script>

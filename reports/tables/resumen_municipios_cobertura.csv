@@ -1,0 +1,115 @@
+departamento_iso,departamento,municipio_id,municipio,tipologia_territorial,es_capital_o_el_alto,es_resto_municipios,apartados_reportados_de_9,lista_apartados,flag_bo_h_propiedad_na,total_exacto_acs_2019,total_exacto_acs_2024,total_exacto_acs_2025p,suma_parcial_reportados_2019,suma_parcial_reportados_2024,suma_parcial_reportados_2025p,var_2019_2024_pct,var_2019_2025p_pct,yoy_2024_2025p_pct,apartado_principal_2024
+BO-H,Chuquisaca,BO-H:SUCRE,Sucre,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,3233,4447,3799,3233,4447,3799,37.55,17.51,-14.57,03 Delitos en Violencia Familiar
+BO-H,Chuquisaca,BO-H:CAMARGO,Camargo,intermedio_rural,False,False,3,08|10|11,True,NA,NA,NA,0,4,3,NA,NA,-25.00,08 Delitos contra las personas
+BO-H,Chuquisaca,BO-H:CULPINA,Culpina,intermedio_rural,False,False,3,03|04|08,True,NA,NA,NA,5,13,24,160.00,380.00,84.62,03 Delitos en Violencia Familiar
+BO-H,Chuquisaca,BO-H:INCAHUASI,Incahuasi,intermedio_rural,False,False,2,03|05,True,NA,NA,NA,4,31,31,675.00,675.00,0.00,03 Delitos en Violencia Familiar
+BO-H,Chuquisaca,BO-H:MACHARETI,Macharetí,intermedio_rural,False,False,1,08,True,NA,NA,NA,0,1,3,NA,NA,200.00,08 Delitos contra las personas
+BO-H,Chuquisaca,BO-H:MONTEAGUDO,Monteagudo,productivo,False,False,6,03|04|05|06|08|10,True,NA,NA,NA,10,57,89,470.00,790.00,56.14,03 Delitos en Violencia Familiar
+BO-H,Chuquisaca,BO-H:PADILLA,Padilla,intermedio_rural,False,False,1,06,True,NA,NA,NA,0,3,0,NA,NA,-100.00,06 Delitos de trata y tráfico de personas
+BO-H,Chuquisaca,BO-H:SAN_LUCAS,San Lucas,intermedio_rural,False,False,3,03|05|10,True,NA,NA,NA,33,41,24,24.24,-27.27,-41.46,05 Delitos contra la libertad sexual
+BO-H,Chuquisaca,BO-H:TARVITA,Tarvita,intermedio_rural,False,False,1,04,True,NA,NA,NA,0,0,1,NA,NA,NA,NA (sin denuncias en 2024)
+BO-H,Chuquisaca,BO-H:VILLA_CHARCAS,Villa Charcas,intermedio_rural,False,False,2,03|08,True,NA,NA,NA,13,2,14,-84.62,7.69,600.00,08 Delitos contra las personas
+BO-H,Chuquisaca,BO-H:VILLA_SERRANO,Villa Serrano,intermedio_rural,False,False,2,05|08,True,NA,NA,NA,0,11,14,NA,NA,27.27,05 Delitos contra la libertad sexual
+BO-H,Chuquisaca,BO-H:YAMPARAEZ,Yamparáez,intermedio_rural,False,False,1,10,True,NA,NA,NA,0,1,0,NA,NA,-100.00,10 Delitos de armas de fuego
+BO-H,Chuquisaca,BO-H:YOTALA,Yotala,intermedio_rural,False,False,1,03,True,NA,NA,NA,1,8,11,700.00,1000.00,37.50,03 Delitos en Violencia Familiar
+BO-H,Chuquisaca,BO-H:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,6,03|04|05|06|07|08,True,NA,NA,NA,36,162,139,350.00,286.11,-14.20,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:EL_ALTO,El Alto,metropolitano,True,False,9,03|04|05|06|07|08|09|10|11,False,4761,7091,6346,4761,7091,6346,48.94,33.29,-10.51,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:LA_PAZ,La Paz,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,6832,7922,8617,6832,7922,8617,15.95,26.13,8.77,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:ACHACACHI,Achacachi,intermedio_rural,False,False,4,03|04|05|08,False,NA,NA,NA,66,209,196,216.67,196.97,-6.22,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:CALAMARCA,Calamarca,intermedio_rural,False,False,1,04,False,NA,NA,NA,0,0,2,NA,NA,NA,NA (sin denuncias en 2024)
+BO-L,La Paz,BO-L:CARANAVI,Caranavi,productivo,False,False,2,03|05,False,NA,NA,NA,128,215,184,67.97,43.75,-14.42,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:CHULUMANI,Chulumani,productivo,False,False,2,03|05,False,NA,NA,NA,89,92,77,3.37,-13.48,-16.30,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:COPACABANA,Copacabana,fronterizo,False,False,3,08|09|11,False,NA,NA,NA,13,23,60,76.92,361.54,160.87,08 Delitos contra las personas
+BO-L,La Paz,BO-L:CORIPATA,Coripata,productivo,False,False,2,04|06,False,NA,NA,NA,3,0,6,-100.00,100.00,NA,NA (sin denuncias en 2024)
+BO-L,La Paz,BO-L:COROICO,Coroico,productivo,False,False,2,03|05,False,NA,NA,NA,58,69,65,18.97,12.07,-5.80,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:LAJA,Laja,metropolitano,False,False,1,03,False,NA,NA,NA,38,36,51,-5.26,34.21,41.67,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:LA_ASUNTA,La Asunta,productivo,False,False,2,06|07,False,NA,NA,NA,0,1,5,NA,NA,400.00,07 Delitos contra la libertad
+BO-L,La Paz,BO-L:PALOS_BLANCOS,Palos Blancos,productivo,False,False,1,06,False,NA,NA,NA,0,1,2,NA,NA,100.00,06 Delitos de trata y tráfico de personas
+BO-L,La Paz,BO-L:PATACAMAYA,Patacamaya,intermedio_rural,False,False,5,03|05|08|09|11,False,NA,NA,NA,88,161,160,82.95,81.82,-0.62,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:SICA_SICA,Sica Sica,intermedio_rural,False,False,3,06|08|09,False,NA,NA,NA,31,27,41,-12.90,32.26,51.85,08 Delitos contra las personas
+BO-L,La Paz,BO-L:SORATA,Sorata,intermedio_rural,False,False,2,03|05,False,NA,NA,NA,56,58,68,3.57,21.43,17.24,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:VIACHA,Viacha,metropolitano,False,False,8,03|04|05|06|07|08|09|11,False,NA,NA,NA,322,556,435,72.67,35.09,-21.76,03 Delitos en Violencia Familiar
+BO-L,La Paz,BO-L:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,767,989,864,28.94,12.65,-12.64,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:COCHABAMBA,Cochabamba,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,4796,6634,6457,4796,6634,6457,38.32,34.63,-2.67,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:ARBIETO,Arbieto,intermedio_rural,False,False,2,09|11,False,NA,NA,NA,1,29,33,2800.00,3200.00,13.79,09 Delitos contra la propiedad
+BO-C,Cochabamba,BO-C:CHIMORE,Chimoré,productivo,False,False,1,04,False,NA,NA,NA,1,0,10,-100.00,900.00,NA,NA (sin denuncias en 2024)
+BO-C,Cochabamba,BO-C:CLIZA,Cliza,intermedio_rural,False,False,2,08|09,False,NA,NA,NA,34,44,56,29.41,64.71,27.27,08 Delitos contra las personas
+BO-C,Cochabamba,BO-C:COLCAPIRHUA,Colcapirhua,metropolitano,False,False,4,03|05|08|09,False,NA,NA,NA,385,362,368,-5.97,-4.42,1.66,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:ENTRE_RIOS,Entre Ríos,productivo,False,False,1,04,False,NA,NA,NA,3,13,6,333.33,100.00,-53.85,04 Delitos contra la vida
+BO-C,Cochabamba,BO-C:PUERTO_VILLARROEL,Puerto Villarroel,productivo,False,False,5,03|04|05|07|09,False,NA,NA,NA,159,210,273,32.08,71.70,30.00,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:PUNATA,Punata,intermedio_rural,False,False,6,03|04|05|07|08|09,False,NA,NA,NA,273,277,300,1.47,9.89,8.30,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:QUILLACOLLO,Quillacollo,metropolitano,False,False,8,03|04|05|06|07|08|09|11,False,NA,NA,NA,1301,1317,1288,1.23,-1.00,-2.20,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:SACABA,Sacaba,metropolitano,False,False,8,03|04|05|06|07|08|09|10,False,NA,NA,NA,1061,1552,1661,46.28,56.55,7.02,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:SIPE_SIPE,Sipe Sipe,metropolitano,False,False,6,03|05|07|08|09|11,False,NA,NA,NA,244,289,302,18.44,23.77,4.50,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:TARATA,Tarata,intermedio_rural,False,False,1,11,False,NA,NA,NA,0,1,1,NA,NA,0.00,11 Avasallamientos
+BO-C,Cochabamba,BO-C:TIQUIPAYA,Tiquipaya,metropolitano,False,False,5,03|05|06|08|09,False,NA,NA,NA,376,419,390,11.44,3.72,-6.92,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:VILLA_TUNARI,Villa Tunari,productivo,False,False,3,03|04|10,False,NA,NA,NA,158,135,191,-14.56,20.89,41.48,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:VINTO,Vinto,metropolitano,False,False,2,03|08,False,NA,NA,NA,199,199,180,0.00,-9.55,-9.55,03 Delitos en Violencia Familiar
+BO-C,Cochabamba,BO-C:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,899,1055,962,17.35,7.01,-8.82,03 Delitos en Violencia Familiar
+BO-O,Oruro,BO-O:ORURO,Oruro,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,1366,1287,1459,1366,1287,1459,-5.78,6.81,13.36,03 Delitos en Violencia Familiar
+BO-O,Oruro,BO-O:CARACOLLO,Caracollo,intermedio_rural,False,False,6,03|04|05|08|09|11,False,NA,NA,NA,90,33,28,-63.33,-68.89,-15.15,03 Delitos en Violencia Familiar
+BO-O,Oruro,BO-O:CHALLAPATA,Challapata,intermedio_rural,False,False,6,03|04|05|08|09|10,False,NA,NA,NA,50,39,47,-22.00,-6.00,20.51,03 Delitos en Violencia Familiar
+BO-O,Oruro,BO-O:COIPASA,Coipasa,fronterizo,False,False,1,04,False,NA,NA,NA,0,0,2,NA,NA,NA,NA (sin denuncias en 2024)
+BO-O,Oruro,BO-O:CORQUE,Corque,intermedio_rural,False,False,1,06,False,NA,NA,NA,0,0,1,NA,NA,NA,NA (sin denuncias en 2024)
+BO-O,Oruro,BO-O:HUANUNI,Huanuni,minero,False,False,6,03|04|05|08|09|10,False,NA,NA,NA,114,48,58,-57.89,-49.12,20.83,09 Delitos contra la propiedad
+BO-O,Oruro,BO-O:HUAYLLAMARCA,Huayllamarca,intermedio_rural,False,False,1,04,False,NA,NA,NA,1,0,1,-100.00,0.00,NA,NA (sin denuncias en 2024)
+BO-O,Oruro,BO-O:POOPO,Poopó,minero,False,False,1,09,False,NA,NA,NA,5,0,3,-100.00,-40.00,NA,NA (sin denuncias en 2024)
+BO-O,Oruro,BO-O:SABAYA,Sabaya,fronterizo,False,False,1,06,False,NA,NA,NA,1,1,2,0.00,100.00,100.00,06 Delitos de trata y tráfico de personas
+BO-O,Oruro,BO-O:SALINAS_DE_GARCIA_MENDOZA,Salinas de García Mendoza,intermedio_rural,False,False,1,11,False,NA,NA,NA,0,0,0,NA,NA,NA,NA (sin denuncias en 2024)
+BO-O,Oruro,BO-O:TOLEDO,Toledo,intermedio_rural,False,False,1,04,False,NA,NA,NA,0,0,1,NA,NA,NA,NA (sin denuncias en 2024)
+BO-O,Oruro,BO-O:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,8,03|04|05|06|07|08|09|10,False,NA,NA,NA,42,54,34,28.57,-19.05,-37.04,05 Delitos contra la libertad sexual
+BO-P,Potosí,BO-P:POTOSI,Potosí,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,3165,2550,2560,3165,2550,2560,-19.43,-19.12,0.39,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:BETANZOS,Betanzos,intermedio_rural,False,False,5,03|04|07|08|09,False,NA,NA,NA,49,69,95,40.82,93.88,37.68,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:CHAYANTA,Chayanta,minero,False,False,1,06,False,NA,NA,NA,1,0,1,-100.00,0.00,NA,NA (sin denuncias en 2024)
+BO-P,Potosí,BO-P:LLALLAGUA,Llallagua,minero,False,False,8,03|04|05|06|07|08|09|10,False,NA,NA,NA,416,265,209,-36.30,-49.76,-21.13,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:PUNA,Puna,intermedio_rural,False,False,2,06|07,False,NA,NA,NA,0,1,2,NA,NA,100.00,07 Delitos contra la libertad
+BO-P,Potosí,BO-P:TUPIZA,Tupiza,intermedio_rural,False,False,8,03|04|05|07|08|09|10|11,False,NA,NA,NA,499,352,264,-29.46,-47.09,-25.00,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:UNCIA,Uncía,minero,False,False,3,03|08|11,False,NA,NA,NA,61,82,71,34.43,16.39,-13.41,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:UYUNI,Uyuni,intermedio_rural,False,False,4,03|04|05|07,False,NA,NA,NA,122,100,117,-18.03,-4.10,17.00,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:VILLAZON,Villazón,fronterizo,False,False,6,03|05|06|07|08|09,False,NA,NA,NA,304,244,211,-19.74,-30.59,-13.52,03 Delitos en Violencia Familiar
+BO-P,Potosí,BO-P:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,181,317,254,75.14,40.33,-19.87,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:TARIJA,Tarija,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,3609,3575,3064,3609,3575,3064,-0.94,-15.10,-14.29,09 Delitos contra la propiedad
+BO-T,Tarija,BO-T:BERMEJO,Bermejo,fronterizo,False,False,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,409,412,436,0.73,6.60,5.83,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:CARAPARI,Caraparí,productivo,False,False,3,03|05|07,False,NA,NA,NA,54,62,58,14.81,7.41,-6.45,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:ENTRE_RIOS,Entre Ríos,intermedio_rural,False,False,1,03,False,NA,NA,NA,59,28,27,-52.54,-54.24,-3.57,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:PADCAYA,Padcaya,intermedio_rural,False,False,3,03|05|08,False,NA,NA,NA,76,65,54,-14.47,-28.95,-16.92,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:URIONDO,Uriondo,intermedio_rural,False,False,1,03,False,NA,NA,NA,54,72,43,33.33,-20.37,-40.28,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:VILLAMONTES,Villamontes,productivo,False,False,5,03|04|05|07|09,False,NA,NA,NA,390,289,268,-25.90,-31.28,-7.27,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:VILLA_SAN_LORENZO,Villa San Lorenzo,intermedio_rural,False,False,3,03|05|06,False,NA,NA,NA,64,134,95,109.38,48.44,-29.10,03 Delitos en Violencia Familiar
+BO-T,Tarija,BO-T:YACUIBA,Yacuiba,fronterizo,False,False,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,819,1405,950,71.55,16.00,-32.38,09 Delitos contra la propiedad
+BO-T,Tarija,BO-T:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,273,187,144,-31.50,-47.25,-22.99,09 Delitos contra la propiedad
+BO-S,Santa Cruz,BO-S:SANTA_CRUZ_DE_LA_SIERRA,Santa Cruz de la Sierra,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,19795,17617,17090,19795,17617,17090,-11.00,-13.67,-2.99,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:ASCENSION_DE_GUARAYOS,Ascensión de Guarayos,intermedio_rural,False,False,5,04|05|07|09|11,False,NA,NA,NA,135,165,170,22.22,25.93,3.03,09 Delitos contra la propiedad
+BO-S,Santa Cruz,BO-S:CAMIRI,Camiri,intermedio_rural,False,False,3,03|08|11,False,NA,NA,NA,356,237,279,-33.43,-21.63,17.72,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:COTOCA,Cotoca,metropolitano,False,False,6,03|04|05|06|08|09,False,NA,NA,NA,798,854,853,7.02,6.89,-0.12,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:EL_TORNO,El Torno,metropolitano,False,False,2,03|05,False,NA,NA,NA,372,306,325,-17.74,-12.63,6.21,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:LA_GUARDIA,La Guardia,metropolitano,False,False,6,03|05|08|09|10|11,False,NA,NA,NA,1198,1113,1063,-7.10,-11.27,-4.49,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:MINEROS,Mineros,productivo,False,False,3,03|04|05,False,NA,NA,NA,237,191,176,-19.41,-25.74,-7.85,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:MONTERO,Montero,productivo,False,False,8,03|04|05|06|07|08|09|10,False,NA,NA,NA,1844,1581,1798,-14.26,-2.49,13.73,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:PAILON,Pailón,productivo,False,False,1,06,False,NA,NA,NA,0,2,1,NA,NA,-50.00,06 Delitos de trata y tráfico de personas
+BO-S,Santa Cruz,BO-S:PORONGO,Porongo,metropolitano,False,False,1,06,False,NA,NA,NA,0,0,1,NA,NA,NA,NA (sin denuncias en 2024)
+BO-S,Santa Cruz,BO-S:PORTACHUELO,Portachuelo,productivo,False,False,2,07|10,False,NA,NA,NA,1,5,7,400.00,600.00,40.00,10 Delitos de armas de fuego
+BO-S,Santa Cruz,BO-S:PUERTO_QUIJARRO,Puerto Quijarro,fronterizo,False,False,3,03|04|08,False,NA,NA,NA,286,290,304,1.40,6.29,4.83,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:PUERTO_SUAREZ,Puerto Suárez,fronterizo,False,False,3,06|09|10,False,NA,NA,NA,38,108,110,184.21,189.47,1.85,09 Delitos contra la propiedad
+BO-S,Santa Cruz,BO-S:SAN_IGNACIO_DE_VELASCO,San Ignacio de Velasco,fronterizo,False,False,6,04|05|08|09|10|11,False,NA,NA,NA,169,273,257,61.54,52.07,-5.86,09 Delitos contra la propiedad
+BO-S,Santa Cruz,BO-S:SAN_JOSE_DE_CHIQUITOS,San José de Chiquitos,intermedio_rural,False,False,3,04|07|11,False,NA,NA,NA,0,10,13,NA,NA,30.00,11 Avasallamientos
+BO-S,Santa Cruz,BO-S:SAN_JULIAN,San Julián,productivo,False,False,1,07,False,NA,NA,NA,0,2,4,NA,NA,100.00,07 Delitos contra la libertad
+BO-S,Santa Cruz,BO-S:WARNES,Warnes,metropolitano,False,False,8,03|04|05|07|08|09|10|11,False,NA,NA,NA,1831,1882,1995,2.79,8.96,6.00,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:YAPACANI,Yapacaní,productivo,False,False,8,03|04|05|06|07|08|09|10,False,NA,NA,NA,974,769,690,-21.05,-29.16,-10.27,03 Delitos en Violencia Familiar
+BO-S,Santa Cruz,BO-S:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,2056,3141,2976,52.77,44.75,-5.25,03 Delitos en Violencia Familiar
+BO-B,Beni,BO-B:TRINIDAD,Trinidad,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,2511,1665,1618,2511,1665,1618,-33.69,-35.56,-2.82,09 Delitos contra la propiedad
+BO-B,Beni,BO-B:GUAYARAMERIN,Guayaramerín,fronterizo,False,False,8,03|04|05|06|07|08|09|10,False,NA,NA,NA,200,311,274,55.50,37.00,-11.90,09 Delitos contra la propiedad
+BO-B,Beni,BO-B:RIBERALTA,Riberalta,productivo,False,False,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,970,723,1021,-25.46,5.26,41.22,09 Delitos contra la propiedad
+BO-B,Beni,BO-B:RURRENABAQUE,Rurrenabaque,intermedio_rural,False,False,5,03|04|05|07|08,False,NA,NA,NA,116,113,81,-2.59,-30.17,-28.32,03 Delitos en Violencia Familiar
+BO-B,Beni,BO-B:SAN_BORJA,San Borja,productivo,False,False,5,04|05|07|08|09,False,NA,NA,NA,119,118,111,-0.84,-6.72,-5.93,09 Delitos contra la propiedad
+BO-B,Beni,BO-B:SAN_JAVIER,San Javier,intermedio_rural,False,False,1,10,False,NA,NA,NA,0,4,4,NA,NA,0.00,10 Delitos de armas de fuego
+BO-B,Beni,BO-B:SAN_RAMON,San Ramón,intermedio_rural,False,False,1,07,False,NA,NA,NA,0,0,1,NA,NA,NA,NA (sin denuncias en 2024)
+BO-B,Beni,BO-B:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,9,03|04|05|06|07|08|09|10|11,False,NA,NA,NA,14,92,48,557.14,242.86,-47.83,09 Delitos contra la propiedad
+BO-N,Pando,BO-N:COBIJA,Cobija,capital_departamental,True,False,9,03|04|05|06|07|08|09|10|11,False,1706,1275,1258,1706,1275,1258,-25.26,-26.26,-1.33,09 Delitos contra la propiedad
+BO-N,Pando,BO-N:BOLPEBRA,Bolpebra,fronterizo,False,False,1,10,False,NA,NA,NA,0,0,1,NA,NA,NA,NA (sin denuncias en 2024)
+BO-N,Pando,BO-N:FILADELFIA,Filadelfia,intermedio_rural,False,False,2,09|10,False,NA,NA,NA,1,0,1,-100.00,0.00,NA,NA (sin denuncias en 2024)
+BO-N,Pando,BO-N:NUEVA_ESPERANZA,Nueva Esperanza,intermedio_rural,False,False,1,11,False,NA,NA,NA,0,0,0,NA,NA,NA,NA (sin denuncias en 2024)
+BO-N,Pando,BO-N:PORVENIR,Porvenir,intermedio_rural,False,False,3,03|05|06,False,NA,NA,NA,15,17,19,13.33,26.67,11.76,03 Delitos en Violencia Familiar
+BO-N,Pando,BO-N:PUERTO_GONZALES_MORENO,Puerto Gonzalo Moreno,intermedio_rural,False,False,1,05,False,NA,NA,NA,0,5,5,NA,NA,0.00,05 Delitos contra la libertad sexual
+BO-N,Pando,BO-N:PUERTO_RICO,Puerto Rico,intermedio_rural,False,False,3,03|05|07,False,NA,NA,NA,26,14,14,-46.15,-46.15,0.00,05 Delitos contra la libertad sexual
+BO-N,Pando,BO-N:RESTO_DE_MUNICIPIOS,Resto de municipios,resto_de_municipios,False,True,6,03|04|05|06|08|09,False,NA,NA,NA,10,9,7,-10.00,-30.00,-22.22,08 Delitos contra las personas

@@ -1,0 +1,23 @@
+---
+interface Props {
+  title: string;
+  tone?: 'warn' | 'info' | 'ok';
+  collapsible?: boolean;
+}
+
+const { title, tone = 'warn', collapsible = false } = Astro.props;
+---
+
+{collapsible ? (
+  <details class={`method-disclosure ${tone}`}>
+    <summary>{title}</summary>
+    <div class="method-disclosure-body">
+      <slot />
+    </div>
+  </details>
+) : (
+  <aside class={`alert ${tone}`} role="note">
+    <div class="alert-title">{title}</div>
+    <slot />
+  </aside>
+)}

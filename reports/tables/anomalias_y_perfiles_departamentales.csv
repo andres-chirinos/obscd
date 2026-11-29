@@ -1,0 +1,713 @@
+bloque,ambito_iso,ambito,subcategoria,dimension,anio_o_periodo,valor,valor_comparado,delta_abs,delta_pct,unidad_o_nota
+vida_2025_delito,BO,Bolivia (Nacional),Asesinato,delito,2023,87,NA,NA,NA,denuncias (4.1.1.2); año base
+vida_2025_delito,BO,Bolivia (Nacional),Asesinato,delito,2024,75,87,-12,-13.79,denuncias (4.1.1.2); vs 2023
+vida_2025_delito,BO,Bolivia (Nacional),Asesinato,delito,2025p,108,75,33,44.00,denuncias (4.1.1.2); vs 2024
+vida_2025_delito,BO,Bolivia (Nacional),Feminicidio,delito,2023,81,NA,NA,NA,denuncias (4.1.1.2); año base
+vida_2025_delito,BO,Bolivia (Nacional),Feminicidio,delito,2024,84,81,3,3.70,denuncias (4.1.1.2); vs 2023
+vida_2025_delito,BO,Bolivia (Nacional),Feminicidio,delito,2025p,83,84,-1,-1.19,denuncias (4.1.1.2); vs 2024
+vida_2025_delito,BO,Bolivia (Nacional),Homicidio,delito,2023,339,NA,NA,NA,denuncias (4.1.1.2); año base
+vida_2025_delito,BO,Bolivia (Nacional),Homicidio,delito,2024,269,339,-70,-20.65,denuncias (4.1.1.2); vs 2023
+vida_2025_delito,BO,Bolivia (Nacional),Homicidio,delito,2025p,739,269,470,174.72,denuncias (4.1.1.2); vs 2024
+vida_2025_delito,BO,Bolivia (Nacional),Infanticidio,delito,2023,29,NA,NA,NA,denuncias (4.1.1.2); año base
+vida_2025_delito,BO,Bolivia (Nacional),Infanticidio,delito,2024,21,29,-8,-27.59,denuncias (4.1.1.2); vs 2023
+vida_2025_delito,BO,Bolivia (Nacional),Infanticidio,delito,2025p,28,21,7,33.33,denuncias (4.1.1.2); vs 2024
+vida_2025_delito,BO,Bolivia (Nacional),Parricidio,delito,2023,5,NA,NA,NA,denuncias (4.1.1.2); año base
+vida_2025_delito,BO,Bolivia (Nacional),Parricidio,delito,2024,4,5,-1,-20.00,denuncias (4.1.1.2); vs 2023
+vida_2025_delito,BO,Bolivia (Nacional),Parricidio,delito,2025p,6,4,2,50.00,denuncias (4.1.1.2); vs 2024
+vida_2025_delito,BO,Bolivia (Nacional),Total,delito,2023,541,NA,NA,NA,denuncias (4.1.1.2); año base
+vida_2025_delito,BO,Bolivia (Nacional),Total,delito,2024,453,541,-88,-16.27,denuncias (4.1.1.2); vs 2023
+vida_2025_delito,BO,Bolivia (Nacional),Total,delito,2025p,964,453,511,112.80,denuncias (4.1.1.2); vs 2024
+vida_2025_mes,BO,Bolivia (Nacional),01_Enero,mes,2023,41,NA,NA,NA,"denuncias (4.1.1.4, MES:01); año base"
+vida_2025_mes,BO,Bolivia (Nacional),01_Enero,mes,2024,38,41,-3,-7.32,"denuncias (4.1.1.4, MES:01); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),01_Enero,mes,2025p,84,38,46,121.05,"denuncias (4.1.1.4, MES:01); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),02_Febrero,mes,2023,38,NA,NA,NA,"denuncias (4.1.1.4, MES:02); año base"
+vida_2025_mes,BO,Bolivia (Nacional),02_Febrero,mes,2024,35,38,-3,-7.89,"denuncias (4.1.1.4, MES:02); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),02_Febrero,mes,2025p,70,35,35,100.00,"denuncias (4.1.1.4, MES:02); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),03_Marzo,mes,2023,35,NA,NA,NA,"denuncias (4.1.1.4, MES:03); año base"
+vida_2025_mes,BO,Bolivia (Nacional),03_Marzo,mes,2024,34,35,-1,-2.86,"denuncias (4.1.1.4, MES:03); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),03_Marzo,mes,2025p,103,34,69,202.94,"denuncias (4.1.1.4, MES:03); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),04_Abril,mes,2023,72,NA,NA,NA,"denuncias (4.1.1.4, MES:04); año base"
+vida_2025_mes,BO,Bolivia (Nacional),04_Abril,mes,2024,44,72,-28,-38.89,"denuncias (4.1.1.4, MES:04); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),04_Abril,mes,2025p,86,44,42,95.45,"denuncias (4.1.1.4, MES:04); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),05_Mayo,mes,2023,34,NA,NA,NA,"denuncias (4.1.1.4, MES:05); año base"
+vida_2025_mes,BO,Bolivia (Nacional),05_Mayo,mes,2024,29,34,-5,-14.71,"denuncias (4.1.1.4, MES:05); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),05_Mayo,mes,2025p,92,29,63,217.24,"denuncias (4.1.1.4, MES:05); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),06_Junio,mes,2023,44,NA,NA,NA,"denuncias (4.1.1.4, MES:06); año base"
+vida_2025_mes,BO,Bolivia (Nacional),06_Junio,mes,2024,34,44,-10,-22.73,"denuncias (4.1.1.4, MES:06); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),06_Junio,mes,2025p,104,34,70,205.88,"denuncias (4.1.1.4, MES:06); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),07_Julio,mes,2023,43,NA,NA,NA,"denuncias (4.1.1.4, MES:07); año base"
+vida_2025_mes,BO,Bolivia (Nacional),07_Julio,mes,2024,32,43,-11,-25.58,"denuncias (4.1.1.4, MES:07); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),07_Julio,mes,2025p,102,32,70,218.75,"denuncias (4.1.1.4, MES:07); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),08_Agosto,mes,2023,58,NA,NA,NA,"denuncias (4.1.1.4, MES:08); año base"
+vida_2025_mes,BO,Bolivia (Nacional),08_Agosto,mes,2024,28,58,-30,-51.72,"denuncias (4.1.1.4, MES:08); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),08_Agosto,mes,2025p,92,28,64,228.57,"denuncias (4.1.1.4, MES:08); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),09_Septiembre,mes,2023,43,NA,NA,NA,"denuncias (4.1.1.4, MES:09); año base"
+vida_2025_mes,BO,Bolivia (Nacional),09_Septiembre,mes,2024,51,43,8,18.60,"denuncias (4.1.1.4, MES:09); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),09_Septiembre,mes,2025p,56,51,5,9.80,"denuncias (4.1.1.4, MES:09); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),10_Octubre,mes,2023,47,NA,NA,NA,"denuncias (4.1.1.4, MES:10); año base"
+vida_2025_mes,BO,Bolivia (Nacional),10_Octubre,mes,2024,62,47,15,31.91,"denuncias (4.1.1.4, MES:10); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),10_Octubre,mes,2025p,81,62,19,30.65,"denuncias (4.1.1.4, MES:10); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),11_Noviembre,mes,2023,43,NA,NA,NA,"denuncias (4.1.1.4, MES:11); año base"
+vida_2025_mes,BO,Bolivia (Nacional),11_Noviembre,mes,2024,33,43,-10,-23.26,"denuncias (4.1.1.4, MES:11); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),11_Noviembre,mes,2025p,53,33,20,60.61,"denuncias (4.1.1.4, MES:11); vs 2024"
+vida_2025_mes,BO,Bolivia (Nacional),12_Diciembre,mes,2023,43,NA,NA,NA,"denuncias (4.1.1.4, MES:12); año base"
+vida_2025_mes,BO,Bolivia (Nacional),12_Diciembre,mes,2024,33,43,-10,-23.26,"denuncias (4.1.1.4, MES:12); vs 2023"
+vida_2025_mes,BO,Bolivia (Nacional),12_Diciembre,mes,2025p,41,33,8,24.24,"denuncias (4.1.1.4, MES:12); vs 2024"
+vida_2025_mes_tramo,BO,Bolivia (Nacional),Ene-Ago,tramo_anual,2025p_vs_2024,733,274,459,167.52,denuncias acumuladas Ene-Ago (4.1.1.4); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO,Bolivia (Nacional),Sep-Dic,tramo_anual,2025p_vs_2024,231,179,52,29.05,denuncias acumuladas Sep-Dic (4.1.1.4); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-B,Beni,Asesinato,delito,2023,7,NA,NA,NA,denuncias (4.2.8.1.2); año base
+vida_2025_delito,BO-B,Beni,Asesinato,delito,2024,13,7,6,85.71,denuncias (4.2.8.1.2); vs 2023
+vida_2025_delito,BO-B,Beni,Asesinato,delito,2025p,15,13,2,15.38,denuncias (4.2.8.1.2); vs 2024
+vida_2025_delito,BO-B,Beni,Feminicidio,delito,2023,6,NA,NA,NA,denuncias (4.2.8.1.2); año base
+vida_2025_delito,BO-B,Beni,Feminicidio,delito,2024,2,6,-4,-66.67,denuncias (4.2.8.1.2); vs 2023
+vida_2025_delito,BO-B,Beni,Feminicidio,delito,2025p,1,2,-1,-50.00,denuncias (4.2.8.1.2); vs 2024
+vida_2025_delito,BO-B,Beni,Homicidio,delito,2023,16,NA,NA,NA,denuncias (4.2.8.1.2); año base
+vida_2025_delito,BO-B,Beni,Homicidio,delito,2024,16,16,0,0.00,denuncias (4.2.8.1.2); vs 2023
+vida_2025_delito,BO-B,Beni,Homicidio,delito,2025p,48,16,32,200.00,denuncias (4.2.8.1.2); vs 2024
+vida_2025_delito,BO-B,Beni,Infanticidio,delito,2023,2,NA,NA,NA,denuncias (4.2.8.1.2); año base
+vida_2025_delito,BO-B,Beni,Infanticidio,delito,2024,2,2,0,0.00,denuncias (4.2.8.1.2); vs 2023
+vida_2025_delito,BO-B,Beni,Infanticidio,delito,2025p,1,2,-1,-50.00,denuncias (4.2.8.1.2); vs 2024
+vida_2025_delito,BO-B,Beni,Total,delito,2023,31,NA,NA,NA,denuncias (4.2.8.1.2); año base
+vida_2025_delito,BO-B,Beni,Total,delito,2024,33,31,2,6.45,denuncias (4.2.8.1.2); vs 2023
+vida_2025_delito,BO-B,Beni,Total,delito,2025p,65,33,32,96.97,denuncias (4.2.8.1.2); vs 2024
+vida_2025_mes,BO-B,Beni,01_Enero,mes,2023,2,NA,NA,NA,"denuncias (4.2.8.1.3, MES:01); año base"
+vida_2025_mes,BO-B,Beni,01_Enero,mes,2024,2,2,0,0.00,"denuncias (4.2.8.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-B,Beni,01_Enero,mes,2025p,0,2,-2,-100.00,"denuncias (4.2.8.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-B,Beni,02_Febrero,mes,2023,0,NA,NA,NA,"denuncias (4.2.8.1.3, MES:02); año base"
+vida_2025_mes,BO-B,Beni,02_Febrero,mes,2024,3,0,3,NA,"denuncias (4.2.8.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-B,Beni,02_Febrero,mes,2025p,2,3,-1,-33.33,"denuncias (4.2.8.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-B,Beni,03_Marzo,mes,2023,2,NA,NA,NA,"denuncias (4.2.8.1.3, MES:03); año base"
+vida_2025_mes,BO-B,Beni,03_Marzo,mes,2024,1,2,-1,-50.00,"denuncias (4.2.8.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-B,Beni,03_Marzo,mes,2025p,6,1,5,500.00,"denuncias (4.2.8.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-B,Beni,04_Abril,mes,2023,2,NA,NA,NA,"denuncias (4.2.8.1.3, MES:04); año base"
+vida_2025_mes,BO-B,Beni,04_Abril,mes,2024,2,2,0,0.00,"denuncias (4.2.8.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-B,Beni,04_Abril,mes,2025p,8,2,6,300.00,"denuncias (4.2.8.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-B,Beni,05_Mayo,mes,2023,1,NA,NA,NA,"denuncias (4.2.8.1.3, MES:05); año base"
+vida_2025_mes,BO-B,Beni,05_Mayo,mes,2024,5,1,4,400.00,"denuncias (4.2.8.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-B,Beni,05_Mayo,mes,2025p,1,5,-4,-80.00,"denuncias (4.2.8.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-B,Beni,06_Junio,mes,2023,5,NA,NA,NA,"denuncias (4.2.8.1.3, MES:06); año base"
+vida_2025_mes,BO-B,Beni,06_Junio,mes,2024,1,5,-4,-80.00,"denuncias (4.2.8.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-B,Beni,06_Junio,mes,2025p,8,1,7,700.00,"denuncias (4.2.8.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-B,Beni,07_Julio,mes,2023,3,NA,NA,NA,"denuncias (4.2.8.1.3, MES:07); año base"
+vida_2025_mes,BO-B,Beni,07_Julio,mes,2024,0,3,-3,-100.00,"denuncias (4.2.8.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-B,Beni,07_Julio,mes,2025p,3,0,3,NA,"denuncias (4.2.8.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-B,Beni,08_Agosto,mes,2023,6,NA,NA,NA,"denuncias (4.2.8.1.3, MES:08); año base"
+vida_2025_mes,BO-B,Beni,08_Agosto,mes,2024,3,6,-3,-50.00,"denuncias (4.2.8.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-B,Beni,08_Agosto,mes,2025p,10,3,7,233.33,"denuncias (4.2.8.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-B,Beni,09_Septiembre,mes,2023,2,NA,NA,NA,"denuncias (4.2.8.1.3, MES:09); año base"
+vida_2025_mes,BO-B,Beni,09_Septiembre,mes,2024,2,2,0,0.00,"denuncias (4.2.8.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-B,Beni,09_Septiembre,mes,2025p,6,2,4,200.00,"denuncias (4.2.8.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-B,Beni,10_Octubre,mes,2023,0,NA,NA,NA,"denuncias (4.2.8.1.3, MES:10); año base"
+vida_2025_mes,BO-B,Beni,10_Octubre,mes,2024,6,0,6,NA,"denuncias (4.2.8.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-B,Beni,10_Octubre,mes,2025p,6,6,0,0.00,"denuncias (4.2.8.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-B,Beni,11_Noviembre,mes,2023,3,NA,NA,NA,"denuncias (4.2.8.1.3, MES:11); año base"
+vida_2025_mes,BO-B,Beni,11_Noviembre,mes,2024,3,3,0,0.00,"denuncias (4.2.8.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-B,Beni,11_Noviembre,mes,2025p,7,3,4,133.33,"denuncias (4.2.8.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-B,Beni,12_Diciembre,mes,2023,5,NA,NA,NA,"denuncias (4.2.8.1.3, MES:12); año base"
+vida_2025_mes,BO-B,Beni,12_Diciembre,mes,2024,5,5,0,0.00,"denuncias (4.2.8.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-B,Beni,12_Diciembre,mes,2025p,8,5,3,60.00,"denuncias (4.2.8.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-B,Beni,Ene-Ago,tramo_anual,2025p_vs_2024,38,17,21,123.53,denuncias acumuladas Ene-Ago (4.2.8.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-B,Beni,Sep-Dic,tramo_anual,2025p_vs_2024,27,16,11,68.75,denuncias acumuladas Sep-Dic (4.2.8.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-C,Cochabamba,Asesinato,delito,2023,25,NA,NA,NA,denuncias (4.2.3.1.2); año base
+vida_2025_delito,BO-C,Cochabamba,Asesinato,delito,2024,20,25,-5,-20.00,denuncias (4.2.3.1.2); vs 2023
+vida_2025_delito,BO-C,Cochabamba,Asesinato,delito,2025p,39,20,19,95.00,denuncias (4.2.3.1.2); vs 2024
+vida_2025_delito,BO-C,Cochabamba,Feminicidio,delito,2023,12,NA,NA,NA,denuncias (4.2.3.1.2); año base
+vida_2025_delito,BO-C,Cochabamba,Feminicidio,delito,2024,18,12,6,50.00,denuncias (4.2.3.1.2); vs 2023
+vida_2025_delito,BO-C,Cochabamba,Feminicidio,delito,2025p,14,18,-4,-22.22,denuncias (4.2.3.1.2); vs 2024
+vida_2025_delito,BO-C,Cochabamba,Homicidio,delito,2023,96,NA,NA,NA,denuncias (4.2.3.1.2); año base
+vida_2025_delito,BO-C,Cochabamba,Homicidio,delito,2024,85,96,-11,-11.46,denuncias (4.2.3.1.2); vs 2023
+vida_2025_delito,BO-C,Cochabamba,Homicidio,delito,2025p,107,85,22,25.88,denuncias (4.2.3.1.2); vs 2024
+vida_2025_delito,BO-C,Cochabamba,Infanticidio,delito,2023,7,NA,NA,NA,denuncias (4.2.3.1.2); año base
+vida_2025_delito,BO-C,Cochabamba,Infanticidio,delito,2024,2,7,-5,-71.43,denuncias (4.2.3.1.2); vs 2023
+vida_2025_delito,BO-C,Cochabamba,Infanticidio,delito,2025p,4,2,2,100.00,denuncias (4.2.3.1.2); vs 2024
+vida_2025_delito,BO-C,Cochabamba,Parricidio,delito,2023,0,NA,NA,NA,denuncias (4.2.3.1.2); año base
+vida_2025_delito,BO-C,Cochabamba,Parricidio,delito,2024,2,0,2,NA,denuncias (4.2.3.1.2); vs 2023
+vida_2025_delito,BO-C,Cochabamba,Parricidio,delito,2025p,1,2,-1,-50.00,denuncias (4.2.3.1.2); vs 2024
+vida_2025_delito,BO-C,Cochabamba,Total,delito,2023,140,NA,NA,NA,denuncias (4.2.3.1.2); año base
+vida_2025_delito,BO-C,Cochabamba,Total,delito,2024,127,140,-13,-9.29,denuncias (4.2.3.1.2); vs 2023
+vida_2025_delito,BO-C,Cochabamba,Total,delito,2025p,165,127,38,29.92,denuncias (4.2.3.1.2); vs 2024
+vida_2025_mes,BO-C,Cochabamba,01_Enero,mes,2023,7,NA,NA,NA,"denuncias (4.2.3.1.3, MES:01); año base"
+vida_2025_mes,BO-C,Cochabamba,01_Enero,mes,2024,16,7,9,128.57,"denuncias (4.2.3.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,01_Enero,mes,2025p,21,16,5,31.25,"denuncias (4.2.3.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,02_Febrero,mes,2023,11,NA,NA,NA,"denuncias (4.2.3.1.3, MES:02); año base"
+vida_2025_mes,BO-C,Cochabamba,02_Febrero,mes,2024,8,11,-3,-27.27,"denuncias (4.2.3.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,02_Febrero,mes,2025p,13,8,5,62.50,"denuncias (4.2.3.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,03_Marzo,mes,2023,15,NA,NA,NA,"denuncias (4.2.3.1.3, MES:03); año base"
+vida_2025_mes,BO-C,Cochabamba,03_Marzo,mes,2024,12,15,-3,-20.00,"denuncias (4.2.3.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,03_Marzo,mes,2025p,15,12,3,25.00,"denuncias (4.2.3.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,04_Abril,mes,2023,11,NA,NA,NA,"denuncias (4.2.3.1.3, MES:04); año base"
+vida_2025_mes,BO-C,Cochabamba,04_Abril,mes,2024,12,11,1,9.09,"denuncias (4.2.3.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,04_Abril,mes,2025p,12,12,0,0.00,"denuncias (4.2.3.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,05_Mayo,mes,2023,8,NA,NA,NA,"denuncias (4.2.3.1.3, MES:05); año base"
+vida_2025_mes,BO-C,Cochabamba,05_Mayo,mes,2024,11,8,3,37.50,"denuncias (4.2.3.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,05_Mayo,mes,2025p,20,11,9,81.82,"denuncias (4.2.3.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,06_Junio,mes,2023,11,NA,NA,NA,"denuncias (4.2.3.1.3, MES:06); año base"
+vida_2025_mes,BO-C,Cochabamba,06_Junio,mes,2024,11,11,0,0.00,"denuncias (4.2.3.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,06_Junio,mes,2025p,12,11,1,9.09,"denuncias (4.2.3.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,07_Julio,mes,2023,13,NA,NA,NA,"denuncias (4.2.3.1.3, MES:07); año base"
+vida_2025_mes,BO-C,Cochabamba,07_Julio,mes,2024,10,13,-3,-23.08,"denuncias (4.2.3.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,07_Julio,mes,2025p,12,10,2,20.00,"denuncias (4.2.3.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,08_Agosto,mes,2023,13,NA,NA,NA,"denuncias (4.2.3.1.3, MES:08); año base"
+vida_2025_mes,BO-C,Cochabamba,08_Agosto,mes,2024,6,13,-7,-53.85,"denuncias (4.2.3.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,08_Agosto,mes,2025p,16,6,10,166.67,"denuncias (4.2.3.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,09_Septiembre,mes,2023,16,NA,NA,NA,"denuncias (4.2.3.1.3, MES:09); año base"
+vida_2025_mes,BO-C,Cochabamba,09_Septiembre,mes,2024,17,16,1,6.25,"denuncias (4.2.3.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,09_Septiembre,mes,2025p,10,17,-7,-41.18,"denuncias (4.2.3.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,10_Octubre,mes,2023,10,NA,NA,NA,"denuncias (4.2.3.1.3, MES:10); año base"
+vida_2025_mes,BO-C,Cochabamba,10_Octubre,mes,2024,15,10,5,50.00,"denuncias (4.2.3.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,10_Octubre,mes,2025p,13,15,-2,-13.33,"denuncias (4.2.3.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,11_Noviembre,mes,2023,15,NA,NA,NA,"denuncias (4.2.3.1.3, MES:11); año base"
+vida_2025_mes,BO-C,Cochabamba,11_Noviembre,mes,2024,4,15,-11,-73.33,"denuncias (4.2.3.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,11_Noviembre,mes,2025p,13,4,9,225.00,"denuncias (4.2.3.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-C,Cochabamba,12_Diciembre,mes,2023,10,NA,NA,NA,"denuncias (4.2.3.1.3, MES:12); año base"
+vida_2025_mes,BO-C,Cochabamba,12_Diciembre,mes,2024,5,10,-5,-50.00,"denuncias (4.2.3.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-C,Cochabamba,12_Diciembre,mes,2025p,8,5,3,60.00,"denuncias (4.2.3.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-C,Cochabamba,Ene-Ago,tramo_anual,2025p_vs_2024,121,86,35,40.70,denuncias acumuladas Ene-Ago (4.2.3.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-C,Cochabamba,Sep-Dic,tramo_anual,2025p_vs_2024,44,41,3,7.32,denuncias acumuladas Sep-Dic (4.2.3.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-H,Chuquisaca,Asesinato,delito,2023,0,NA,NA,NA,denuncias (4.2.1.1.2); año base
+vida_2025_delito,BO-H,Chuquisaca,Asesinato,delito,2024,1,0,1,NA,denuncias (4.2.1.1.2); vs 2023
+vida_2025_delito,BO-H,Chuquisaca,Asesinato,delito,2025p,1,1,0,0.00,denuncias (4.2.1.1.2); vs 2024
+vida_2025_delito,BO-H,Chuquisaca,Feminicidio,delito,2023,3,NA,NA,NA,denuncias (4.2.1.1.2); año base
+vida_2025_delito,BO-H,Chuquisaca,Feminicidio,delito,2024,3,3,0,0.00,denuncias (4.2.1.1.2); vs 2023
+vida_2025_delito,BO-H,Chuquisaca,Feminicidio,delito,2025p,2,3,-1,-33.33,denuncias (4.2.1.1.2); vs 2024
+vida_2025_delito,BO-H,Chuquisaca,Homicidio,delito,2023,5,NA,NA,NA,denuncias (4.2.1.1.2); año base
+vida_2025_delito,BO-H,Chuquisaca,Homicidio,delito,2024,5,5,0,0.00,denuncias (4.2.1.1.2); vs 2023
+vida_2025_delito,BO-H,Chuquisaca,Homicidio,delito,2025p,10,5,5,100.00,denuncias (4.2.1.1.2); vs 2024
+vida_2025_delito,BO-H,Chuquisaca,Infanticidio,delito,2023,0,NA,NA,NA,denuncias (4.2.1.1.2); año base
+vida_2025_delito,BO-H,Chuquisaca,Infanticidio,delito,2024,1,0,1,NA,denuncias (4.2.1.1.2); vs 2023
+vida_2025_delito,BO-H,Chuquisaca,Infanticidio,delito,2025p,2,1,1,100.00,denuncias (4.2.1.1.2); vs 2024
+vida_2025_delito,BO-H,Chuquisaca,Parricidio,delito,2023,0,NA,NA,NA,denuncias (4.2.1.1.2); año base
+vida_2025_delito,BO-H,Chuquisaca,Parricidio,delito,2024,0,0,0,NA,denuncias (4.2.1.1.2); vs 2023
+vida_2025_delito,BO-H,Chuquisaca,Parricidio,delito,2025p,1,0,1,NA,denuncias (4.2.1.1.2); vs 2024
+vida_2025_delito,BO-H,Chuquisaca,Total,delito,2023,8,NA,NA,NA,denuncias (4.2.1.1.2); año base
+vida_2025_delito,BO-H,Chuquisaca,Total,delito,2024,10,8,2,25.00,denuncias (4.2.1.1.2); vs 2023
+vida_2025_delito,BO-H,Chuquisaca,Total,delito,2025p,16,10,6,60.00,denuncias (4.2.1.1.2); vs 2024
+vida_2025_mes,BO-H,Chuquisaca,01_Enero,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:01); año base"
+vida_2025_mes,BO-H,Chuquisaca,01_Enero,mes,2024,0,0,0,NA,"denuncias (4.2.1.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,01_Enero,mes,2025p,1,0,1,NA,"denuncias (4.2.1.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,02_Febrero,mes,2023,1,NA,NA,NA,"denuncias (4.2.1.1.3, MES:02); año base"
+vida_2025_mes,BO-H,Chuquisaca,02_Febrero,mes,2024,0,1,-1,-100.00,"denuncias (4.2.1.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,02_Febrero,mes,2025p,1,0,1,NA,"denuncias (4.2.1.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,03_Marzo,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:03); año base"
+vida_2025_mes,BO-H,Chuquisaca,03_Marzo,mes,2024,3,0,3,NA,"denuncias (4.2.1.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,03_Marzo,mes,2025p,2,3,-1,-33.33,"denuncias (4.2.1.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,04_Abril,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:04); año base"
+vida_2025_mes,BO-H,Chuquisaca,04_Abril,mes,2024,0,0,0,NA,"denuncias (4.2.1.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,04_Abril,mes,2025p,0,0,0,NA,"denuncias (4.2.1.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,05_Mayo,mes,2023,1,NA,NA,NA,"denuncias (4.2.1.1.3, MES:05); año base"
+vida_2025_mes,BO-H,Chuquisaca,05_Mayo,mes,2024,1,1,0,0.00,"denuncias (4.2.1.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,05_Mayo,mes,2025p,1,1,0,0.00,"denuncias (4.2.1.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,06_Junio,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:06); año base"
+vida_2025_mes,BO-H,Chuquisaca,06_Junio,mes,2024,3,0,3,NA,"denuncias (4.2.1.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,06_Junio,mes,2025p,1,3,-2,-66.67,"denuncias (4.2.1.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,07_Julio,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:07); año base"
+vida_2025_mes,BO-H,Chuquisaca,07_Julio,mes,2024,0,0,0,NA,"denuncias (4.2.1.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,07_Julio,mes,2025p,1,0,1,NA,"denuncias (4.2.1.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,08_Agosto,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:08); año base"
+vida_2025_mes,BO-H,Chuquisaca,08_Agosto,mes,2024,0,0,0,NA,"denuncias (4.2.1.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,08_Agosto,mes,2025p,0,0,0,NA,"denuncias (4.2.1.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,09_Septiembre,mes,2023,2,NA,NA,NA,"denuncias (4.2.1.1.3, MES:09); año base"
+vida_2025_mes,BO-H,Chuquisaca,09_Septiembre,mes,2024,1,2,-1,-50.00,"denuncias (4.2.1.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,09_Septiembre,mes,2025p,1,1,0,0.00,"denuncias (4.2.1.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,10_Octubre,mes,2023,3,NA,NA,NA,"denuncias (4.2.1.1.3, MES:10); año base"
+vida_2025_mes,BO-H,Chuquisaca,10_Octubre,mes,2024,0,3,-3,-100.00,"denuncias (4.2.1.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,10_Octubre,mes,2025p,1,0,1,NA,"denuncias (4.2.1.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,11_Noviembre,mes,2023,0,NA,NA,NA,"denuncias (4.2.1.1.3, MES:11); año base"
+vida_2025_mes,BO-H,Chuquisaca,11_Noviembre,mes,2024,1,0,1,NA,"denuncias (4.2.1.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,11_Noviembre,mes,2025p,1,1,0,0.00,"denuncias (4.2.1.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-H,Chuquisaca,12_Diciembre,mes,2023,1,NA,NA,NA,"denuncias (4.2.1.1.3, MES:12); año base"
+vida_2025_mes,BO-H,Chuquisaca,12_Diciembre,mes,2024,1,1,0,0.00,"denuncias (4.2.1.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-H,Chuquisaca,12_Diciembre,mes,2025p,6,1,5,500.00,"denuncias (4.2.1.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-H,Chuquisaca,Ene-Ago,tramo_anual,2025p_vs_2024,7,7,0,0.00,denuncias acumuladas Ene-Ago (4.2.1.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-H,Chuquisaca,Sep-Dic,tramo_anual,2025p_vs_2024,9,3,6,200.00,denuncias acumuladas Sep-Dic (4.2.1.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-L,La Paz,Asesinato,delito,2023,8,NA,NA,NA,denuncias (4.2.2.1.2); año base
+vida_2025_delito,BO-L,La Paz,Asesinato,delito,2024,6,8,-2,-25.00,denuncias (4.2.2.1.2); vs 2023
+vida_2025_delito,BO-L,La Paz,Asesinato,delito,2025p,5,6,-1,-16.67,denuncias (4.2.2.1.2); vs 2024
+vida_2025_delito,BO-L,La Paz,Feminicidio,delito,2023,23,NA,NA,NA,denuncias (4.2.2.1.2); año base
+vida_2025_delito,BO-L,La Paz,Feminicidio,delito,2024,23,23,0,0.00,denuncias (4.2.2.1.2); vs 2023
+vida_2025_delito,BO-L,La Paz,Feminicidio,delito,2025p,31,23,8,34.78,denuncias (4.2.2.1.2); vs 2024
+vida_2025_delito,BO-L,La Paz,Homicidio,delito,2023,21,NA,NA,NA,denuncias (4.2.2.1.2); año base
+vida_2025_delito,BO-L,La Paz,Homicidio,delito,2024,23,21,2,9.52,denuncias (4.2.2.1.2); vs 2023
+vida_2025_delito,BO-L,La Paz,Homicidio,delito,2025p,28,23,5,21.74,denuncias (4.2.2.1.2); vs 2024
+vida_2025_delito,BO-L,La Paz,Infanticidio,delito,2023,6,NA,NA,NA,denuncias (4.2.2.1.2); año base
+vida_2025_delito,BO-L,La Paz,Infanticidio,delito,2024,8,6,2,33.33,denuncias (4.2.2.1.2); vs 2023
+vida_2025_delito,BO-L,La Paz,Infanticidio,delito,2025p,6,8,-2,-25.00,denuncias (4.2.2.1.2); vs 2024
+vida_2025_delito,BO-L,La Paz,Parricidio,delito,2023,0,NA,NA,NA,denuncias (4.2.2.1.2); año base
+vida_2025_delito,BO-L,La Paz,Parricidio,delito,2024,0,0,0,NA,denuncias (4.2.2.1.2); vs 2023
+vida_2025_delito,BO-L,La Paz,Parricidio,delito,2025p,3,0,3,NA,denuncias (4.2.2.1.2); vs 2024
+vida_2025_delito,BO-L,La Paz,Total,delito,2023,58,NA,NA,NA,denuncias (4.2.2.1.2); año base
+vida_2025_delito,BO-L,La Paz,Total,delito,2024,60,58,2,3.45,denuncias (4.2.2.1.2); vs 2023
+vida_2025_delito,BO-L,La Paz,Total,delito,2025p,73,60,13,21.67,denuncias (4.2.2.1.2); vs 2024
+vida_2025_mes,BO-L,La Paz,01_Enero,mes,2023,4,NA,NA,NA,"denuncias (4.2.2.1.3, MES:01); año base"
+vida_2025_mes,BO-L,La Paz,01_Enero,mes,2024,3,4,-1,-25.00,"denuncias (4.2.2.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-L,La Paz,01_Enero,mes,2025p,8,3,5,166.67,"denuncias (4.2.2.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-L,La Paz,02_Febrero,mes,2023,8,NA,NA,NA,"denuncias (4.2.2.1.3, MES:02); año base"
+vida_2025_mes,BO-L,La Paz,02_Febrero,mes,2024,8,8,0,0.00,"denuncias (4.2.2.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-L,La Paz,02_Febrero,mes,2025p,10,8,2,25.00,"denuncias (4.2.2.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-L,La Paz,03_Marzo,mes,2023,3,NA,NA,NA,"denuncias (4.2.2.1.3, MES:03); año base"
+vida_2025_mes,BO-L,La Paz,03_Marzo,mes,2024,4,3,1,33.33,"denuncias (4.2.2.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-L,La Paz,03_Marzo,mes,2025p,9,4,5,125.00,"denuncias (4.2.2.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-L,La Paz,04_Abril,mes,2023,1,NA,NA,NA,"denuncias (4.2.2.1.3, MES:04); año base"
+vida_2025_mes,BO-L,La Paz,04_Abril,mes,2024,6,1,5,500.00,"denuncias (4.2.2.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-L,La Paz,04_Abril,mes,2025p,6,6,0,0.00,"denuncias (4.2.2.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-L,La Paz,05_Mayo,mes,2023,1,NA,NA,NA,"denuncias (4.2.2.1.3, MES:05); año base"
+vida_2025_mes,BO-L,La Paz,05_Mayo,mes,2024,1,1,0,0.00,"denuncias (4.2.2.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-L,La Paz,05_Mayo,mes,2025p,4,1,3,300.00,"denuncias (4.2.2.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-L,La Paz,06_Junio,mes,2023,9,NA,NA,NA,"denuncias (4.2.2.1.3, MES:06); año base"
+vida_2025_mes,BO-L,La Paz,06_Junio,mes,2024,6,9,-3,-33.33,"denuncias (4.2.2.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-L,La Paz,06_Junio,mes,2025p,12,6,6,100.00,"denuncias (4.2.2.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-L,La Paz,07_Julio,mes,2023,6,NA,NA,NA,"denuncias (4.2.2.1.3, MES:07); año base"
+vida_2025_mes,BO-L,La Paz,07_Julio,mes,2024,2,6,-4,-66.67,"denuncias (4.2.2.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-L,La Paz,07_Julio,mes,2025p,4,2,2,100.00,"denuncias (4.2.2.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-L,La Paz,08_Agosto,mes,2023,7,NA,NA,NA,"denuncias (4.2.2.1.3, MES:08); año base"
+vida_2025_mes,BO-L,La Paz,08_Agosto,mes,2024,5,7,-2,-28.57,"denuncias (4.2.2.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-L,La Paz,08_Agosto,mes,2025p,3,5,-2,-40.00,"denuncias (4.2.2.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-L,La Paz,09_Septiembre,mes,2023,5,NA,NA,NA,"denuncias (4.2.2.1.3, MES:09); año base"
+vida_2025_mes,BO-L,La Paz,09_Septiembre,mes,2024,3,5,-2,-40.00,"denuncias (4.2.2.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-L,La Paz,09_Septiembre,mes,2025p,3,3,0,0.00,"denuncias (4.2.2.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-L,La Paz,10_Octubre,mes,2023,4,NA,NA,NA,"denuncias (4.2.2.1.3, MES:10); año base"
+vida_2025_mes,BO-L,La Paz,10_Octubre,mes,2024,7,4,3,75.00,"denuncias (4.2.2.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-L,La Paz,10_Octubre,mes,2025p,3,7,-4,-57.14,"denuncias (4.2.2.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-L,La Paz,11_Noviembre,mes,2023,4,NA,NA,NA,"denuncias (4.2.2.1.3, MES:11); año base"
+vida_2025_mes,BO-L,La Paz,11_Noviembre,mes,2024,8,4,4,100.00,"denuncias (4.2.2.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-L,La Paz,11_Noviembre,mes,2025p,6,8,-2,-25.00,"denuncias (4.2.2.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-L,La Paz,12_Diciembre,mes,2023,6,NA,NA,NA,"denuncias (4.2.2.1.3, MES:12); año base"
+vida_2025_mes,BO-L,La Paz,12_Diciembre,mes,2024,7,6,1,16.67,"denuncias (4.2.2.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-L,La Paz,12_Diciembre,mes,2025p,5,7,-2,-28.57,"denuncias (4.2.2.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-L,La Paz,Ene-Ago,tramo_anual,2025p_vs_2024,56,35,21,60.00,denuncias acumuladas Ene-Ago (4.2.2.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-L,La Paz,Sep-Dic,tramo_anual,2025p_vs_2024,17,25,-8,-32.00,denuncias acumuladas Sep-Dic (4.2.2.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-N,Pando,Asesinato,delito,2023,7,NA,NA,NA,denuncias (4.2.9.1.2); año base
+vida_2025_delito,BO-N,Pando,Asesinato,delito,2024,5,7,-2,-28.57,denuncias (4.2.9.1.2); vs 2023
+vida_2025_delito,BO-N,Pando,Asesinato,delito,2025p,2,5,-3,-60.00,denuncias (4.2.9.1.2); vs 2024
+vida_2025_delito,BO-N,Pando,Feminicidio,delito,2023,1,NA,NA,NA,denuncias (4.2.9.1.2); año base
+vida_2025_delito,BO-N,Pando,Feminicidio,delito,2024,0,1,-1,-100.00,denuncias (4.2.9.1.2); vs 2023
+vida_2025_delito,BO-N,Pando,Feminicidio,delito,2025p,0,0,0,NA,denuncias (4.2.9.1.2); vs 2024
+vida_2025_delito,BO-N,Pando,Homicidio,delito,2023,1,NA,NA,NA,denuncias (4.2.9.1.2); año base
+vida_2025_delito,BO-N,Pando,Homicidio,delito,2024,7,1,6,600.00,denuncias (4.2.9.1.2); vs 2023
+vida_2025_delito,BO-N,Pando,Homicidio,delito,2025p,22,7,15,214.29,denuncias (4.2.9.1.2); vs 2024
+vida_2025_delito,BO-N,Pando,Infanticidio,delito,2023,1,NA,NA,NA,denuncias (4.2.9.1.2); año base
+vida_2025_delito,BO-N,Pando,Infanticidio,delito,2024,0,1,-1,-100.00,denuncias (4.2.9.1.2); vs 2023
+vida_2025_delito,BO-N,Pando,Infanticidio,delito,2025p,0,0,0,NA,denuncias (4.2.9.1.2); vs 2024
+vida_2025_delito,BO-N,Pando,Total,delito,2023,10,NA,NA,NA,denuncias (4.2.9.1.2); año base
+vida_2025_delito,BO-N,Pando,Total,delito,2024,12,10,2,20.00,denuncias (4.2.9.1.2); vs 2023
+vida_2025_delito,BO-N,Pando,Total,delito,2025p,24,12,12,100.00,denuncias (4.2.9.1.2); vs 2024
+vida_2025_mes,BO-N,Pando,01_Enero,mes,2023,1,NA,NA,NA,"denuncias (4.2.9.1.3, MES:01); año base"
+vida_2025_mes,BO-N,Pando,01_Enero,mes,2024,1,1,0,0.00,"denuncias (4.2.9.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-N,Pando,01_Enero,mes,2025p,0,1,-1,-100.00,"denuncias (4.2.9.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-N,Pando,02_Febrero,mes,2023,2,NA,NA,NA,"denuncias (4.2.9.1.3, MES:02); año base"
+vida_2025_mes,BO-N,Pando,02_Febrero,mes,2024,0,2,-2,-100.00,"denuncias (4.2.9.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-N,Pando,02_Febrero,mes,2025p,0,0,0,NA,"denuncias (4.2.9.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-N,Pando,03_Marzo,mes,2023,0,NA,NA,NA,"denuncias (4.2.9.1.3, MES:03); año base"
+vida_2025_mes,BO-N,Pando,03_Marzo,mes,2024,3,0,3,NA,"denuncias (4.2.9.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-N,Pando,03_Marzo,mes,2025p,1,3,-2,-66.67,"denuncias (4.2.9.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-N,Pando,04_Abril,mes,2023,1,NA,NA,NA,"denuncias (4.2.9.1.3, MES:04); año base"
+vida_2025_mes,BO-N,Pando,04_Abril,mes,2024,0,1,-1,-100.00,"denuncias (4.2.9.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-N,Pando,04_Abril,mes,2025p,4,0,4,NA,"denuncias (4.2.9.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-N,Pando,05_Mayo,mes,2023,1,NA,NA,NA,"denuncias (4.2.9.1.3, MES:05); año base"
+vida_2025_mes,BO-N,Pando,05_Mayo,mes,2024,0,1,-1,-100.00,"denuncias (4.2.9.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-N,Pando,05_Mayo,mes,2025p,0,0,0,NA,"denuncias (4.2.9.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-N,Pando,06_Junio,mes,2023,1,NA,NA,NA,"denuncias (4.2.9.1.3, MES:06); año base"
+vida_2025_mes,BO-N,Pando,06_Junio,mes,2024,1,1,0,0.00,"denuncias (4.2.9.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-N,Pando,06_Junio,mes,2025p,3,1,2,200.00,"denuncias (4.2.9.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-N,Pando,07_Julio,mes,2023,0,NA,NA,NA,"denuncias (4.2.9.1.3, MES:07); año base"
+vida_2025_mes,BO-N,Pando,07_Julio,mes,2024,2,0,2,NA,"denuncias (4.2.9.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-N,Pando,07_Julio,mes,2025p,5,2,3,150.00,"denuncias (4.2.9.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-N,Pando,08_Agosto,mes,2023,2,NA,NA,NA,"denuncias (4.2.9.1.3, MES:08); año base"
+vida_2025_mes,BO-N,Pando,08_Agosto,mes,2024,0,2,-2,-100.00,"denuncias (4.2.9.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-N,Pando,08_Agosto,mes,2025p,2,0,2,NA,"denuncias (4.2.9.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-N,Pando,09_Septiembre,mes,2023,0,NA,NA,NA,"denuncias (4.2.9.1.3, MES:09); año base"
+vida_2025_mes,BO-N,Pando,09_Septiembre,mes,2024,1,0,1,NA,"denuncias (4.2.9.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-N,Pando,09_Septiembre,mes,2025p,3,1,2,200.00,"denuncias (4.2.9.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-N,Pando,10_Octubre,mes,2023,1,NA,NA,NA,"denuncias (4.2.9.1.3, MES:10); año base"
+vida_2025_mes,BO-N,Pando,10_Octubre,mes,2024,3,1,2,200.00,"denuncias (4.2.9.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-N,Pando,10_Octubre,mes,2025p,1,3,-2,-66.67,"denuncias (4.2.9.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-N,Pando,11_Noviembre,mes,2023,0,NA,NA,NA,"denuncias (4.2.9.1.3, MES:11); año base"
+vida_2025_mes,BO-N,Pando,11_Noviembre,mes,2024,0,0,0,NA,"denuncias (4.2.9.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-N,Pando,11_Noviembre,mes,2025p,2,0,2,NA,"denuncias (4.2.9.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-N,Pando,12_Diciembre,mes,2023,1,NA,NA,NA,"denuncias (4.2.9.1.3, MES:12); año base"
+vida_2025_mes,BO-N,Pando,12_Diciembre,mes,2024,1,1,0,0.00,"denuncias (4.2.9.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-N,Pando,12_Diciembre,mes,2025p,3,1,2,200.00,"denuncias (4.2.9.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-N,Pando,Ene-Ago,tramo_anual,2025p_vs_2024,15,7,8,114.29,denuncias acumuladas Ene-Ago (4.2.9.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-N,Pando,Sep-Dic,tramo_anual,2025p_vs_2024,9,5,4,80.00,denuncias acumuladas Sep-Dic (4.2.9.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-O,Oruro,Asesinato,delito,2023,8,NA,NA,NA,denuncias (4.2.4.1.2); año base
+vida_2025_delito,BO-O,Oruro,Asesinato,delito,2024,3,8,-5,-62.50,denuncias (4.2.4.1.2); vs 2023
+vida_2025_delito,BO-O,Oruro,Asesinato,delito,2025p,8,3,5,166.67,denuncias (4.2.4.1.2); vs 2024
+vida_2025_delito,BO-O,Oruro,Feminicidio,delito,2023,3,NA,NA,NA,denuncias (4.2.4.1.2); año base
+vida_2025_delito,BO-O,Oruro,Feminicidio,delito,2024,8,3,5,166.67,denuncias (4.2.4.1.2); vs 2023
+vida_2025_delito,BO-O,Oruro,Feminicidio,delito,2025p,6,8,-2,-25.00,denuncias (4.2.4.1.2); vs 2024
+vida_2025_delito,BO-O,Oruro,Homicidio,delito,2023,10,NA,NA,NA,denuncias (4.2.4.1.2); año base
+vida_2025_delito,BO-O,Oruro,Homicidio,delito,2024,17,10,7,70.00,denuncias (4.2.4.1.2); vs 2023
+vida_2025_delito,BO-O,Oruro,Homicidio,delito,2025p,112,17,95,558.82,denuncias (4.2.4.1.2); vs 2024
+vida_2025_delito,BO-O,Oruro,Infanticidio,delito,2023,0,NA,NA,NA,denuncias (4.2.4.1.2); año base
+vida_2025_delito,BO-O,Oruro,Infanticidio,delito,2024,2,0,2,NA,denuncias (4.2.4.1.2); vs 2023
+vida_2025_delito,BO-O,Oruro,Infanticidio,delito,2025p,2,2,0,0.00,denuncias (4.2.4.1.2); vs 2024
+vida_2025_delito,BO-O,Oruro,Parricidio,delito,2023,1,NA,NA,NA,denuncias (4.2.4.1.2); año base
+vida_2025_delito,BO-O,Oruro,Parricidio,delito,2024,0,1,-1,-100.00,denuncias (4.2.4.1.2); vs 2023
+vida_2025_delito,BO-O,Oruro,Parricidio,delito,2025p,0,0,0,NA,denuncias (4.2.4.1.2); vs 2024
+vida_2025_delito,BO-O,Oruro,Total,delito,2023,22,NA,NA,NA,denuncias (4.2.4.1.2); año base
+vida_2025_delito,BO-O,Oruro,Total,delito,2024,30,22,8,36.36,denuncias (4.2.4.1.2); vs 2023
+vida_2025_delito,BO-O,Oruro,Total,delito,2025p,128,30,98,326.67,denuncias (4.2.4.1.2); vs 2024
+vida_2025_mes,BO-O,Oruro,01_Enero,mes,2023,0,NA,NA,NA,"denuncias (4.2.4.1.3, MES:01); año base"
+vida_2025_mes,BO-O,Oruro,01_Enero,mes,2024,5,0,5,NA,"denuncias (4.2.4.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-O,Oruro,01_Enero,mes,2025p,9,5,4,80.00,"denuncias (4.2.4.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-O,Oruro,02_Febrero,mes,2023,1,NA,NA,NA,"denuncias (4.2.4.1.3, MES:02); año base"
+vida_2025_mes,BO-O,Oruro,02_Febrero,mes,2024,2,1,1,100.00,"denuncias (4.2.4.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-O,Oruro,02_Febrero,mes,2025p,3,2,1,50.00,"denuncias (4.2.4.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-O,Oruro,03_Marzo,mes,2023,0,NA,NA,NA,"denuncias (4.2.4.1.3, MES:03); año base"
+vida_2025_mes,BO-O,Oruro,03_Marzo,mes,2024,0,0,0,NA,"denuncias (4.2.4.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-O,Oruro,03_Marzo,mes,2025p,17,0,17,NA,"denuncias (4.2.4.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-O,Oruro,04_Abril,mes,2023,1,NA,NA,NA,"denuncias (4.2.4.1.3, MES:04); año base"
+vida_2025_mes,BO-O,Oruro,04_Abril,mes,2024,1,1,0,0.00,"denuncias (4.2.4.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-O,Oruro,04_Abril,mes,2025p,8,1,7,700.00,"denuncias (4.2.4.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-O,Oruro,05_Mayo,mes,2023,2,NA,NA,NA,"denuncias (4.2.4.1.3, MES:05); año base"
+vida_2025_mes,BO-O,Oruro,05_Mayo,mes,2024,2,2,0,0.00,"denuncias (4.2.4.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-O,Oruro,05_Mayo,mes,2025p,12,2,10,500.00,"denuncias (4.2.4.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-O,Oruro,06_Junio,mes,2023,0,NA,NA,NA,"denuncias (4.2.4.1.3, MES:06); año base"
+vida_2025_mes,BO-O,Oruro,06_Junio,mes,2024,2,0,2,NA,"denuncias (4.2.4.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-O,Oruro,06_Junio,mes,2025p,17,2,15,750.00,"denuncias (4.2.4.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-O,Oruro,07_Julio,mes,2023,2,NA,NA,NA,"denuncias (4.2.4.1.3, MES:07); año base"
+vida_2025_mes,BO-O,Oruro,07_Julio,mes,2024,4,2,2,100.00,"denuncias (4.2.4.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-O,Oruro,07_Julio,mes,2025p,19,4,15,375.00,"denuncias (4.2.4.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-O,Oruro,08_Agosto,mes,2023,3,NA,NA,NA,"denuncias (4.2.4.1.3, MES:08); año base"
+vida_2025_mes,BO-O,Oruro,08_Agosto,mes,2024,1,3,-2,-66.67,"denuncias (4.2.4.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-O,Oruro,08_Agosto,mes,2025p,15,1,14,1400.00,"denuncias (4.2.4.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-O,Oruro,09_Septiembre,mes,2023,3,NA,NA,NA,"denuncias (4.2.4.1.3, MES:09); año base"
+vida_2025_mes,BO-O,Oruro,09_Septiembre,mes,2024,7,3,4,133.33,"denuncias (4.2.4.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-O,Oruro,09_Septiembre,mes,2025p,8,7,1,14.29,"denuncias (4.2.4.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-O,Oruro,10_Octubre,mes,2023,3,NA,NA,NA,"denuncias (4.2.4.1.3, MES:10); año base"
+vida_2025_mes,BO-O,Oruro,10_Octubre,mes,2024,3,3,0,0.00,"denuncias (4.2.4.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-O,Oruro,10_Octubre,mes,2025p,19,3,16,533.33,"denuncias (4.2.4.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-O,Oruro,11_Noviembre,mes,2023,5,NA,NA,NA,"denuncias (4.2.4.1.3, MES:11); año base"
+vida_2025_mes,BO-O,Oruro,11_Noviembre,mes,2024,1,5,-4,-80.00,"denuncias (4.2.4.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-O,Oruro,11_Noviembre,mes,2025p,1,1,0,0.00,"denuncias (4.2.4.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-O,Oruro,12_Diciembre,mes,2023,2,NA,NA,NA,"denuncias (4.2.4.1.3, MES:12); año base"
+vida_2025_mes,BO-O,Oruro,12_Diciembre,mes,2024,2,2,0,0.00,"denuncias (4.2.4.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-O,Oruro,12_Diciembre,mes,2025p,0,2,-2,-100.00,"denuncias (4.2.4.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-O,Oruro,Ene-Ago,tramo_anual,2025p_vs_2024,100,17,83,488.24,denuncias acumuladas Ene-Ago (4.2.4.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-O,Oruro,Sep-Dic,tramo_anual,2025p_vs_2024,28,13,15,115.38,denuncias acumuladas Sep-Dic (4.2.4.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-P,Potosí,Asesinato,delito,2023,5,NA,NA,NA,denuncias (4.2.5.1.2); año base
+vida_2025_delito,BO-P,Potosí,Asesinato,delito,2024,2,5,-3,-60.00,denuncias (4.2.5.1.2); vs 2023
+vida_2025_delito,BO-P,Potosí,Asesinato,delito,2025p,6,2,4,200.00,denuncias (4.2.5.1.2); vs 2024
+vida_2025_delito,BO-P,Potosí,Feminicidio,delito,2023,9,NA,NA,NA,denuncias (4.2.5.1.2); año base
+vida_2025_delito,BO-P,Potosí,Feminicidio,delito,2024,7,9,-2,-22.22,denuncias (4.2.5.1.2); vs 2023
+vida_2025_delito,BO-P,Potosí,Feminicidio,delito,2025p,8,7,1,14.29,denuncias (4.2.5.1.2); vs 2024
+vida_2025_delito,BO-P,Potosí,Homicidio,delito,2023,12,NA,NA,NA,denuncias (4.2.5.1.2); año base
+vida_2025_delito,BO-P,Potosí,Homicidio,delito,2024,6,12,-6,-50.00,denuncias (4.2.5.1.2); vs 2023
+vida_2025_delito,BO-P,Potosí,Homicidio,delito,2025p,4,6,-2,-33.33,denuncias (4.2.5.1.2); vs 2024
+vida_2025_delito,BO-P,Potosí,Infanticidio,delito,2023,2,NA,NA,NA,denuncias (4.2.5.1.2); año base
+vida_2025_delito,BO-P,Potosí,Infanticidio,delito,2024,0,2,-2,-100.00,denuncias (4.2.5.1.2); vs 2023
+vida_2025_delito,BO-P,Potosí,Infanticidio,delito,2025p,2,0,2,NA,denuncias (4.2.5.1.2); vs 2024
+vida_2025_delito,BO-P,Potosí,Parricidio,delito,2023,1,NA,NA,NA,denuncias (4.2.5.1.2); año base
+vida_2025_delito,BO-P,Potosí,Parricidio,delito,2024,0,1,-1,-100.00,denuncias (4.2.5.1.2); vs 2023
+vida_2025_delito,BO-P,Potosí,Parricidio,delito,2025p,0,0,0,NA,denuncias (4.2.5.1.2); vs 2024
+vida_2025_delito,BO-P,Potosí,Total,delito,2023,29,NA,NA,NA,denuncias (4.2.5.1.2); año base
+vida_2025_delito,BO-P,Potosí,Total,delito,2024,15,29,-14,-48.28,denuncias (4.2.5.1.2); vs 2023
+vida_2025_delito,BO-P,Potosí,Total,delito,2025p,20,15,5,33.33,denuncias (4.2.5.1.2); vs 2024
+vida_2025_mes,BO-P,Potosí,01_Enero,mes,2023,11,NA,NA,NA,"denuncias (4.2.5.1.3, MES:01); año base"
+vida_2025_mes,BO-P,Potosí,01_Enero,mes,2024,4,11,-7,-63.64,"denuncias (4.2.5.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-P,Potosí,01_Enero,mes,2025p,1,4,-3,-75.00,"denuncias (4.2.5.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-P,Potosí,02_Febrero,mes,2023,2,NA,NA,NA,"denuncias (4.2.5.1.3, MES:02); año base"
+vida_2025_mes,BO-P,Potosí,02_Febrero,mes,2024,0,2,-2,-100.00,"denuncias (4.2.5.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-P,Potosí,02_Febrero,mes,2025p,0,0,0,NA,"denuncias (4.2.5.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-P,Potosí,03_Marzo,mes,2023,3,NA,NA,NA,"denuncias (4.2.5.1.3, MES:03); año base"
+vida_2025_mes,BO-P,Potosí,03_Marzo,mes,2024,0,3,-3,-100.00,"denuncias (4.2.5.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-P,Potosí,03_Marzo,mes,2025p,2,0,2,NA,"denuncias (4.2.5.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-P,Potosí,04_Abril,mes,2023,1,NA,NA,NA,"denuncias (4.2.5.1.3, MES:04); año base"
+vida_2025_mes,BO-P,Potosí,04_Abril,mes,2024,5,1,4,400.00,"denuncias (4.2.5.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-P,Potosí,04_Abril,mes,2025p,0,5,-5,-100.00,"denuncias (4.2.5.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-P,Potosí,05_Mayo,mes,2023,0,NA,NA,NA,"denuncias (4.2.5.1.3, MES:05); año base"
+vida_2025_mes,BO-P,Potosí,05_Mayo,mes,2024,0,0,0,NA,"denuncias (4.2.5.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-P,Potosí,05_Mayo,mes,2025p,0,0,0,NA,"denuncias (4.2.5.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-P,Potosí,06_Junio,mes,2023,1,NA,NA,NA,"denuncias (4.2.5.1.3, MES:06); año base"
+vida_2025_mes,BO-P,Potosí,06_Junio,mes,2024,1,1,0,0.00,"denuncias (4.2.5.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-P,Potosí,06_Junio,mes,2025p,3,1,2,200.00,"denuncias (4.2.5.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-P,Potosí,07_Julio,mes,2023,3,NA,NA,NA,"denuncias (4.2.5.1.3, MES:07); año base"
+vida_2025_mes,BO-P,Potosí,07_Julio,mes,2024,1,3,-2,-66.67,"denuncias (4.2.5.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-P,Potosí,07_Julio,mes,2025p,3,1,2,200.00,"denuncias (4.2.5.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-P,Potosí,08_Agosto,mes,2023,1,NA,NA,NA,"denuncias (4.2.5.1.3, MES:08); año base"
+vida_2025_mes,BO-P,Potosí,08_Agosto,mes,2024,0,1,-1,-100.00,"denuncias (4.2.5.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-P,Potosí,08_Agosto,mes,2025p,3,0,3,NA,"denuncias (4.2.5.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-P,Potosí,09_Septiembre,mes,2023,1,NA,NA,NA,"denuncias (4.2.5.1.3, MES:09); año base"
+vida_2025_mes,BO-P,Potosí,09_Septiembre,mes,2024,2,1,1,100.00,"denuncias (4.2.5.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-P,Potosí,09_Septiembre,mes,2025p,5,2,3,150.00,"denuncias (4.2.5.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-P,Potosí,10_Octubre,mes,2023,2,NA,NA,NA,"denuncias (4.2.5.1.3, MES:10); año base"
+vida_2025_mes,BO-P,Potosí,10_Octubre,mes,2024,1,2,-1,-50.00,"denuncias (4.2.5.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-P,Potosí,10_Octubre,mes,2025p,1,1,0,0.00,"denuncias (4.2.5.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-P,Potosí,11_Noviembre,mes,2023,2,NA,NA,NA,"denuncias (4.2.5.1.3, MES:11); año base"
+vida_2025_mes,BO-P,Potosí,11_Noviembre,mes,2024,1,2,-1,-50.00,"denuncias (4.2.5.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-P,Potosí,11_Noviembre,mes,2025p,0,1,-1,-100.00,"denuncias (4.2.5.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-P,Potosí,12_Diciembre,mes,2023,2,NA,NA,NA,"denuncias (4.2.5.1.3, MES:12); año base"
+vida_2025_mes,BO-P,Potosí,12_Diciembre,mes,2024,0,2,-2,-100.00,"denuncias (4.2.5.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-P,Potosí,12_Diciembre,mes,2025p,2,0,2,NA,"denuncias (4.2.5.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-P,Potosí,Ene-Ago,tramo_anual,2025p_vs_2024,12,11,1,9.09,denuncias acumuladas Ene-Ago (4.2.5.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-P,Potosí,Sep-Dic,tramo_anual,2025p_vs_2024,8,4,4,100.00,denuncias acumuladas Sep-Dic (4.2.5.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-S,Santa Cruz,Asesinato,delito,2023,19,NA,NA,NA,denuncias (4.2.7.1.2); año base
+vida_2025_delito,BO-S,Santa Cruz,Asesinato,delito,2024,17,19,-2,-10.53,denuncias (4.2.7.1.2); vs 2023
+vida_2025_delito,BO-S,Santa Cruz,Asesinato,delito,2025p,25,17,8,47.06,denuncias (4.2.7.1.2); vs 2024
+vida_2025_delito,BO-S,Santa Cruz,Feminicidio,delito,2023,20,NA,NA,NA,denuncias (4.2.7.1.2); año base
+vida_2025_delito,BO-S,Santa Cruz,Feminicidio,delito,2024,15,20,-5,-25.00,denuncias (4.2.7.1.2); vs 2023
+vida_2025_delito,BO-S,Santa Cruz,Feminicidio,delito,2025p,18,15,3,20.00,denuncias (4.2.7.1.2); vs 2024
+vida_2025_delito,BO-S,Santa Cruz,Homicidio,delito,2023,167,NA,NA,NA,denuncias (4.2.7.1.2); año base
+vida_2025_delito,BO-S,Santa Cruz,Homicidio,delito,2024,97,167,-70,-41.92,denuncias (4.2.7.1.2); vs 2023
+vida_2025_delito,BO-S,Santa Cruz,Homicidio,delito,2025p,381,97,284,292.78,denuncias (4.2.7.1.2); vs 2024
+vida_2025_delito,BO-S,Santa Cruz,Infanticidio,delito,2023,11,NA,NA,NA,denuncias (4.2.7.1.2); año base
+vida_2025_delito,BO-S,Santa Cruz,Infanticidio,delito,2024,6,11,-5,-45.45,denuncias (4.2.7.1.2); vs 2023
+vida_2025_delito,BO-S,Santa Cruz,Infanticidio,delito,2025p,11,6,5,83.33,denuncias (4.2.7.1.2); vs 2024
+vida_2025_delito,BO-S,Santa Cruz,Parricidio,delito,2023,1,NA,NA,NA,denuncias (4.2.7.1.2); año base
+vida_2025_delito,BO-S,Santa Cruz,Parricidio,delito,2024,1,1,0,0.00,denuncias (4.2.7.1.2); vs 2023
+vida_2025_delito,BO-S,Santa Cruz,Parricidio,delito,2025p,0,1,-1,-100.00,denuncias (4.2.7.1.2); vs 2024
+vida_2025_delito,BO-S,Santa Cruz,Total,delito,2023,218,NA,NA,NA,denuncias (4.2.7.1.2); año base
+vida_2025_delito,BO-S,Santa Cruz,Total,delito,2024,136,218,-82,-37.61,denuncias (4.2.7.1.2); vs 2023
+vida_2025_delito,BO-S,Santa Cruz,Total,delito,2025p,435,136,299,219.85,denuncias (4.2.7.1.2); vs 2024
+vida_2025_mes,BO-S,Santa Cruz,01_Enero,mes,2023,12,NA,NA,NA,"denuncias (4.2.7.1.3, MES:01); año base"
+vida_2025_mes,BO-S,Santa Cruz,01_Enero,mes,2024,5,12,-7,-58.33,"denuncias (4.2.7.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,01_Enero,mes,2025p,43,5,38,760.00,"denuncias (4.2.7.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,02_Febrero,mes,2023,11,NA,NA,NA,"denuncias (4.2.7.1.3, MES:02); año base"
+vida_2025_mes,BO-S,Santa Cruz,02_Febrero,mes,2024,11,11,0,0.00,"denuncias (4.2.7.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,02_Febrero,mes,2025p,34,11,23,209.09,"denuncias (4.2.7.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,03_Marzo,mes,2023,11,NA,NA,NA,"denuncias (4.2.7.1.3, MES:03); año base"
+vida_2025_mes,BO-S,Santa Cruz,03_Marzo,mes,2024,8,11,-3,-27.27,"denuncias (4.2.7.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,03_Marzo,mes,2025p,49,8,41,512.50,"denuncias (4.2.7.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,04_Abril,mes,2023,52,NA,NA,NA,"denuncias (4.2.7.1.3, MES:04); año base"
+vida_2025_mes,BO-S,Santa Cruz,04_Abril,mes,2024,15,52,-37,-71.15,"denuncias (4.2.7.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,04_Abril,mes,2025p,45,15,30,200.00,"denuncias (4.2.7.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,05_Mayo,mes,2023,18,NA,NA,NA,"denuncias (4.2.7.1.3, MES:05); año base"
+vida_2025_mes,BO-S,Santa Cruz,05_Mayo,mes,2024,4,18,-14,-77.78,"denuncias (4.2.7.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,05_Mayo,mes,2025p,50,4,46,1150.00,"denuncias (4.2.7.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,06_Junio,mes,2023,16,NA,NA,NA,"denuncias (4.2.7.1.3, MES:06); año base"
+vida_2025_mes,BO-S,Santa Cruz,06_Junio,mes,2024,8,16,-8,-50.00,"denuncias (4.2.7.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,06_Junio,mes,2025p,46,8,38,475.00,"denuncias (4.2.7.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,07_Julio,mes,2023,13,NA,NA,NA,"denuncias (4.2.7.1.3, MES:07); año base"
+vida_2025_mes,BO-S,Santa Cruz,07_Julio,mes,2024,11,13,-2,-15.38,"denuncias (4.2.7.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,07_Julio,mes,2025p,53,11,42,381.82,"denuncias (4.2.7.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,08_Agosto,mes,2023,23,NA,NA,NA,"denuncias (4.2.7.1.3, MES:08); año base"
+vida_2025_mes,BO-S,Santa Cruz,08_Agosto,mes,2024,12,23,-11,-47.83,"denuncias (4.2.7.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,08_Agosto,mes,2025p,39,12,27,225.00,"denuncias (4.2.7.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,09_Septiembre,mes,2023,13,NA,NA,NA,"denuncias (4.2.7.1.3, MES:09); año base"
+vida_2025_mes,BO-S,Santa Cruz,09_Septiembre,mes,2024,18,13,5,38.46,"denuncias (4.2.7.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,09_Septiembre,mes,2025p,14,18,-4,-22.22,"denuncias (4.2.7.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,10_Octubre,mes,2023,21,NA,NA,NA,"denuncias (4.2.7.1.3, MES:10); año base"
+vida_2025_mes,BO-S,Santa Cruz,10_Octubre,mes,2024,23,21,2,9.52,"denuncias (4.2.7.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,10_Octubre,mes,2025p,32,23,9,39.13,"denuncias (4.2.7.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,11_Noviembre,mes,2023,12,NA,NA,NA,"denuncias (4.2.7.1.3, MES:11); año base"
+vida_2025_mes,BO-S,Santa Cruz,11_Noviembre,mes,2024,12,12,0,0.00,"denuncias (4.2.7.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,11_Noviembre,mes,2025p,21,12,9,75.00,"denuncias (4.2.7.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-S,Santa Cruz,12_Diciembre,mes,2023,16,NA,NA,NA,"denuncias (4.2.7.1.3, MES:12); año base"
+vida_2025_mes,BO-S,Santa Cruz,12_Diciembre,mes,2024,9,16,-7,-43.75,"denuncias (4.2.7.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-S,Santa Cruz,12_Diciembre,mes,2025p,9,9,0,0.00,"denuncias (4.2.7.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-S,Santa Cruz,Ene-Ago,tramo_anual,2025p_vs_2024,359,74,285,385.14,denuncias acumuladas Ene-Ago (4.2.7.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-S,Santa Cruz,Sep-Dic,tramo_anual,2025p_vs_2024,76,62,14,22.58,denuncias acumuladas Sep-Dic (4.2.7.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_delito,BO-T,Tarija,Asesinato,delito,2023,8,NA,NA,NA,denuncias (4.2.6.1.2); año base
+vida_2025_delito,BO-T,Tarija,Asesinato,delito,2024,8,8,0,0.00,denuncias (4.2.6.1.2); vs 2023
+vida_2025_delito,BO-T,Tarija,Asesinato,delito,2025p,7,8,-1,-12.50,denuncias (4.2.6.1.2); vs 2024
+vida_2025_delito,BO-T,Tarija,Feminicidio,delito,2023,4,NA,NA,NA,denuncias (4.2.6.1.2); año base
+vida_2025_delito,BO-T,Tarija,Feminicidio,delito,2024,8,4,4,100.00,denuncias (4.2.6.1.2); vs 2023
+vida_2025_delito,BO-T,Tarija,Feminicidio,delito,2025p,3,8,-5,-62.50,denuncias (4.2.6.1.2); vs 2024
+vida_2025_delito,BO-T,Tarija,Homicidio,delito,2023,11,NA,NA,NA,denuncias (4.2.6.1.2); año base
+vida_2025_delito,BO-T,Tarija,Homicidio,delito,2024,13,11,2,18.18,denuncias (4.2.6.1.2); vs 2023
+vida_2025_delito,BO-T,Tarija,Homicidio,delito,2025p,27,13,14,107.69,denuncias (4.2.6.1.2); vs 2024
+vida_2025_delito,BO-T,Tarija,Infanticidio,delito,2023,0,NA,NA,NA,denuncias (4.2.6.1.2); año base
+vida_2025_delito,BO-T,Tarija,Infanticidio,delito,2024,0,0,0,NA,denuncias (4.2.6.1.2); vs 2023
+vida_2025_delito,BO-T,Tarija,Infanticidio,delito,2025p,0,0,0,NA,denuncias (4.2.6.1.2); vs 2024
+vida_2025_delito,BO-T,Tarija,Parricidio,delito,2023,2,NA,NA,NA,denuncias (4.2.6.1.2); año base
+vida_2025_delito,BO-T,Tarija,Parricidio,delito,2024,1,2,-1,-50.00,denuncias (4.2.6.1.2); vs 2023
+vida_2025_delito,BO-T,Tarija,Parricidio,delito,2025p,1,1,0,0.00,denuncias (4.2.6.1.2); vs 2024
+vida_2025_delito,BO-T,Tarija,Total,delito,2023,25,NA,NA,NA,denuncias (4.2.6.1.2); año base
+vida_2025_delito,BO-T,Tarija,Total,delito,2024,30,25,5,20.00,denuncias (4.2.6.1.2); vs 2023
+vida_2025_delito,BO-T,Tarija,Total,delito,2025p,38,30,8,26.67,denuncias (4.2.6.1.2); vs 2024
+vida_2025_mes,BO-T,Tarija,01_Enero,mes,2023,4,NA,NA,NA,"denuncias (4.2.6.1.3, MES:01); año base"
+vida_2025_mes,BO-T,Tarija,01_Enero,mes,2024,2,4,-2,-50.00,"denuncias (4.2.6.1.3, MES:01); vs 2023"
+vida_2025_mes,BO-T,Tarija,01_Enero,mes,2025p,1,2,-1,-50.00,"denuncias (4.2.6.1.3, MES:01); vs 2024"
+vida_2025_mes,BO-T,Tarija,02_Febrero,mes,2023,2,NA,NA,NA,"denuncias (4.2.6.1.3, MES:02); año base"
+vida_2025_mes,BO-T,Tarija,02_Febrero,mes,2024,3,2,1,50.00,"denuncias (4.2.6.1.3, MES:02); vs 2023"
+vida_2025_mes,BO-T,Tarija,02_Febrero,mes,2025p,7,3,4,133.33,"denuncias (4.2.6.1.3, MES:02); vs 2024"
+vida_2025_mes,BO-T,Tarija,03_Marzo,mes,2023,1,NA,NA,NA,"denuncias (4.2.6.1.3, MES:03); año base"
+vida_2025_mes,BO-T,Tarija,03_Marzo,mes,2024,3,1,2,200.00,"denuncias (4.2.6.1.3, MES:03); vs 2023"
+vida_2025_mes,BO-T,Tarija,03_Marzo,mes,2025p,2,3,-1,-33.33,"denuncias (4.2.6.1.3, MES:03); vs 2024"
+vida_2025_mes,BO-T,Tarija,04_Abril,mes,2023,3,NA,NA,NA,"denuncias (4.2.6.1.3, MES:04); año base"
+vida_2025_mes,BO-T,Tarija,04_Abril,mes,2024,3,3,0,0.00,"denuncias (4.2.6.1.3, MES:04); vs 2023"
+vida_2025_mes,BO-T,Tarija,04_Abril,mes,2025p,3,3,0,0.00,"denuncias (4.2.6.1.3, MES:04); vs 2024"
+vida_2025_mes,BO-T,Tarija,05_Mayo,mes,2023,2,NA,NA,NA,"denuncias (4.2.6.1.3, MES:05); año base"
+vida_2025_mes,BO-T,Tarija,05_Mayo,mes,2024,5,2,3,150.00,"denuncias (4.2.6.1.3, MES:05); vs 2023"
+vida_2025_mes,BO-T,Tarija,05_Mayo,mes,2025p,4,5,-1,-20.00,"denuncias (4.2.6.1.3, MES:05); vs 2024"
+vida_2025_mes,BO-T,Tarija,06_Junio,mes,2023,1,NA,NA,NA,"denuncias (4.2.6.1.3, MES:06); año base"
+vida_2025_mes,BO-T,Tarija,06_Junio,mes,2024,1,1,0,0.00,"denuncias (4.2.6.1.3, MES:06); vs 2023"
+vida_2025_mes,BO-T,Tarija,06_Junio,mes,2025p,2,1,1,100.00,"denuncias (4.2.6.1.3, MES:06); vs 2024"
+vida_2025_mes,BO-T,Tarija,07_Julio,mes,2023,3,NA,NA,NA,"denuncias (4.2.6.1.3, MES:07); año base"
+vida_2025_mes,BO-T,Tarija,07_Julio,mes,2024,2,3,-1,-33.33,"denuncias (4.2.6.1.3, MES:07); vs 2023"
+vida_2025_mes,BO-T,Tarija,07_Julio,mes,2025p,2,2,0,0.00,"denuncias (4.2.6.1.3, MES:07); vs 2024"
+vida_2025_mes,BO-T,Tarija,08_Agosto,mes,2023,3,NA,NA,NA,"denuncias (4.2.6.1.3, MES:08); año base"
+vida_2025_mes,BO-T,Tarija,08_Agosto,mes,2024,1,3,-2,-66.67,"denuncias (4.2.6.1.3, MES:08); vs 2023"
+vida_2025_mes,BO-T,Tarija,08_Agosto,mes,2025p,4,1,3,300.00,"denuncias (4.2.6.1.3, MES:08); vs 2024"
+vida_2025_mes,BO-T,Tarija,09_Septiembre,mes,2023,1,NA,NA,NA,"denuncias (4.2.6.1.3, MES:09); año base"
+vida_2025_mes,BO-T,Tarija,09_Septiembre,mes,2024,0,1,-1,-100.00,"denuncias (4.2.6.1.3, MES:09); vs 2023"
+vida_2025_mes,BO-T,Tarija,09_Septiembre,mes,2025p,6,0,6,NA,"denuncias (4.2.6.1.3, MES:09); vs 2024"
+vida_2025_mes,BO-T,Tarija,10_Octubre,mes,2023,3,NA,NA,NA,"denuncias (4.2.6.1.3, MES:10); año base"
+vida_2025_mes,BO-T,Tarija,10_Octubre,mes,2024,4,3,1,33.33,"denuncias (4.2.6.1.3, MES:10); vs 2023"
+vida_2025_mes,BO-T,Tarija,10_Octubre,mes,2025p,5,4,1,25.00,"denuncias (4.2.6.1.3, MES:10); vs 2024"
+vida_2025_mes,BO-T,Tarija,11_Noviembre,mes,2023,2,NA,NA,NA,"denuncias (4.2.6.1.3, MES:11); año base"
+vida_2025_mes,BO-T,Tarija,11_Noviembre,mes,2024,3,2,1,50.00,"denuncias (4.2.6.1.3, MES:11); vs 2023"
+vida_2025_mes,BO-T,Tarija,11_Noviembre,mes,2025p,2,3,-1,-33.33,"denuncias (4.2.6.1.3, MES:11); vs 2024"
+vida_2025_mes,BO-T,Tarija,12_Diciembre,mes,2023,0,NA,NA,NA,"denuncias (4.2.6.1.3, MES:12); año base"
+vida_2025_mes,BO-T,Tarija,12_Diciembre,mes,2024,3,0,3,NA,"denuncias (4.2.6.1.3, MES:12); vs 2023"
+vida_2025_mes,BO-T,Tarija,12_Diciembre,mes,2025p,0,3,-3,-100.00,"denuncias (4.2.6.1.3, MES:12); vs 2024"
+vida_2025_mes_tramo,BO-T,Tarija,Ene-Ago,tramo_anual,2025p_vs_2024,25,20,5,25.00,denuncias acumuladas Ene-Ago (4.2.6.1.3); evalúa concentración temporal del salto 2025p
+vida_2025_mes_tramo,BO-T,Tarija,Sep-Dic,tramo_anual,2025p_vs_2024,13,10,3,30.00,denuncias acumuladas Sep-Dic (4.2.6.1.3); evalúa concentración temporal del salto 2025p
+capital_vs_resto,BO,Bolivia (Nacional),Total 10 ciudades (9 capitales + El Alto),concentracion_urbana,2019,51774,74532,22758,69.47,valor=10 ciudades sum9; valor_comparado=total nacional ACS; delta_abs=resto del país; delta_pct=share %
+capital_vs_resto,BO-B,Beni,Trinidad,municipio_capital,2019,2511,3930,1419,63.89,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-B,Beni,Resto del departamento,resto_departamental,2019,1419,3930,2511,36.11,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-C,Cochabamba,Cochabamba,municipio_capital,2019,4796,9890,5094,48.49,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-C,Cochabamba,Resto del departamento,resto_departamental,2019,5094,9890,4796,51.51,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-H,Chuquisaca,Sucre,municipio_capital,2019,3233,3338,105,96.85,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-H,Chuquisaca,Resto del departamento,resto_departamental,2019,105,3338,3233,3.15,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-L,La Paz,El Alto,municipio_capital,2019,4761,13252,8491,35.93,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,La Paz,municipio_capital,2019,6832,13252,6420,51.55,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,La Paz + El Alto (combinado),conurbacion_capital,2019,11593,13252,1659,87.48,valor=La Paz + El Alto; valor_comparado=total La Paz depto; delta_abs=resto depto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,Resto del departamento,resto_departamental,2019,1659,13252,11593,12.52,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-N,Pando,Cobija,municipio_capital,2019,1706,1758,52,97.04,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-N,Pando,Resto del departamento,resto_departamental,2019,52,1758,1706,2.96,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-O,Oruro,Oruro,municipio_capital,2019,1366,1669,303,81.85,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-O,Oruro,Resto del departamento,resto_departamental,2019,303,1669,1366,18.15,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-P,Potosí,Potosí,municipio_capital,2019,3165,4798,1633,65.96,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-P,Potosí,Resto del departamento,resto_departamental,2019,1633,4798,3165,34.04,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-S,Santa Cruz,Santa Cruz de la Sierra,municipio_capital,2019,19795,30090,10295,65.79,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-S,Santa Cruz,Resto del departamento,resto_departamental,2019,10295,30090,19795,34.21,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-T,Tarija,Tarija,municipio_capital,2019,3609,5807,2198,62.15,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-T,Tarija,Resto del departamento,resto_departamental,2019,2198,5807,3609,37.85,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO,Bolivia (Nacional),Total 10 ciudades (9 capitales + El Alto),concentracion_urbana,2024,54063,79380,25317,68.11,valor=10 ciudades sum9; valor_comparado=total nacional ACS; delta_abs=resto del país; delta_pct=share %
+capital_vs_resto,BO-B,Beni,Trinidad,municipio_capital,2024,1665,3026,1361,55.02,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-B,Beni,Resto del departamento,resto_departamental,2024,1361,3026,1665,44.98,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-C,Cochabamba,Cochabamba,municipio_capital,2024,6634,12536,5902,52.92,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-C,Cochabamba,Resto del departamento,resto_departamental,2024,5902,12536,6634,47.08,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-H,Chuquisaca,Sucre,municipio_capital,2024,4447,4831,384,92.05,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-H,Chuquisaca,Resto del departamento,resto_departamental,2024,384,4831,4447,7.95,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-L,La Paz,El Alto,municipio_capital,2024,7091,17450,10359,40.64,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,La Paz,municipio_capital,2024,7922,17450,9528,45.40,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,La Paz + El Alto (combinado),conurbacion_capital,2024,15013,17450,2437,86.03,valor=La Paz + El Alto; valor_comparado=total La Paz depto; delta_abs=resto depto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,Resto del departamento,resto_departamental,2024,2437,17450,15013,13.97,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-N,Pando,Cobija,municipio_capital,2024,1275,1320,45,96.59,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-N,Pando,Resto del departamento,resto_departamental,2024,45,1320,1275,3.41,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-O,Oruro,Oruro,municipio_capital,2024,1287,1462,175,88.03,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-O,Oruro,Resto del departamento,resto_departamental,2024,175,1462,1287,11.97,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-P,Potosí,Potosí,municipio_capital,2024,2550,3980,1430,64.07,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-P,Potosí,Resto del departamento,resto_departamental,2024,1430,3980,2550,35.93,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-S,Santa Cruz,Santa Cruz de la Sierra,municipio_capital,2024,17617,28546,10929,61.71,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-S,Santa Cruz,Resto del departamento,resto_departamental,2024,10929,28546,17617,38.29,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-T,Tarija,Tarija,municipio_capital,2024,3575,6229,2654,57.39,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-T,Tarija,Resto del departamento,resto_departamental,2024,2654,6229,3575,42.61,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO,Bolivia (Nacional),Total 10 ciudades (9 capitales + El Alto),concentracion_urbana,2025p,52268,76999,24731,67.88,valor=10 ciudades sum9; valor_comparado=total nacional ACS; delta_abs=resto del país; delta_pct=share %
+capital_vs_resto,BO-B,Beni,Trinidad,municipio_capital,2025p,1618,3158,1540,51.23,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-B,Beni,Resto del departamento,resto_departamental,2025p,1540,3158,1618,48.77,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-C,Cochabamba,Cochabamba,municipio_capital,2025p,6457,12478,6021,51.75,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-C,Cochabamba,Resto del departamento,resto_departamental,2025p,6021,12478,6457,48.25,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-H,Chuquisaca,Sucre,municipio_capital,2025p,3799,4208,409,90.28,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-H,Chuquisaca,Resto del departamento,resto_departamental,2025p,409,4208,3799,9.72,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-L,La Paz,El Alto,municipio_capital,2025p,6346,17179,10833,36.94,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,La Paz,municipio_capital,2025p,8617,17179,8562,50.16,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,La Paz + El Alto (combinado),conurbacion_capital,2025p,14963,17179,2216,87.10,valor=La Paz + El Alto; valor_comparado=total La Paz depto; delta_abs=resto depto; delta_pct=share %
+capital_vs_resto,BO-L,La Paz,Resto del departamento,resto_departamental,2025p,2216,17179,14963,12.90,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-N,Pando,Cobija,municipio_capital,2025p,1258,1305,47,96.40,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-N,Pando,Resto del departamento,resto_departamental,2025p,47,1305,1258,3.60,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-O,Oruro,Oruro,municipio_capital,2025p,1459,1636,177,89.18,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-O,Oruro,Resto del departamento,resto_departamental,2025p,177,1636,1459,10.82,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-P,Potosí,Potosí,municipio_capital,2025p,2560,3784,1224,67.65,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-P,Potosí,Resto del departamento,resto_departamental,2025p,1224,3784,2560,32.35,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-S,Santa Cruz,Santa Cruz de la Sierra,municipio_capital,2025p,17090,28112,11022,60.79,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-S,Santa Cruz,Resto del departamento,resto_departamental,2025p,11022,28112,17090,39.21,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+capital_vs_resto,BO-T,Tarija,Tarija,municipio_capital,2025p,3064,5139,2075,59.62,valor=denuncias ciudad (reconciliado sum9); valor_comparado=total depto; delta_abs=resto; delta_pct=share %
+capital_vs_resto,BO-T,Tarija,Resto del departamento,resto_departamental,2025p,2075,5139,3064,40.38,valor=resto depto (total - capital/El Alto); valor_comparado=total depto; delta_abs=capital(+El Alto); delta_pct=share %
+unodc_alc,BRA,Brasil,Homicidio intencional (número),ranking_unodc,2024,39625,493.00,39132.00,7937.53,cuadro 1.1.1; rank=1/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,MEX,México,Homicidio intencional (número),ranking_unodc,2024,33550,493.00,33057.00,6705.27,cuadro 1.1.1; rank=2/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,COL,Colombia,Homicidio intencional (número),ranking_unodc,2024,12880,493.00,12387.00,2512.58,cuadro 1.1.1; rank=3/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,ECU,Ecuador,Homicidio intencional (número),ranking_unodc,2024,7062,493.00,6569.00,1332.45,cuadro 1.1.1; rank=5/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,ARG,Argentina,Homicidio intencional (número),ranking_unodc,2024,1802,493.00,1309.00,265.52,cuadro 1.1.1; rank=8/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,CHL,Chile,Homicidio intencional (número),ranking_unodc,2024,1207,493.00,714.00,144.83,cuadro 1.1.1; rank=9/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,PRY,Paraguay,Homicidio intencional (número),ranking_unodc,2024,477,493.00,-16.00,-3.25,cuadro 1.1.1; rank=16/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,BOL,Bolivia,Homicidio intencional (número),ranking_unodc,2024,453,493.00,-40.00,-8.11,cuadro 1.1.1; rank=17/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,URY,Uruguay,Homicidio intencional (número),ranking_unodc,2024,382,493.00,-111.00,-22.52,cuadro 1.1.1; rank=18/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,SLV,El Salvador,Homicidio intencional (número),ranking_unodc,2024,209,493.00,-284.00,-57.61,cuadro 1.1.1; rank=19/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,DMA,Dominica,Homicidio intencional (número),ranking_unodc,2024,12,493.00,-481.00,-97.57,cuadro 1.1.1; rank=29/29; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,TCA,Islas Turcas y Caicos,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,103.15,18.13,85.02,469.08,cuadro 1.1.2; rank=1/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,ECU,Ecuador,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,38.94,18.13,20.81,114.84,cuadro 1.1.2; rank=8/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,MEX,México,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,25.64,18.13,7.51,41.45,cuadro 1.1.2; rank=10/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,COL,Colombia,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,24.35,18.13,6.23,34.36,cuadro 1.1.2; rank=11/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,BRA,Brasil,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,18.69,18.13,0.57,3.12,cuadro 1.1.2; rank=14/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,URY,Uruguay,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,11.28,18.13,-6.85,-37.77,cuadro 1.1.2; rank=21/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,PRY,Paraguay,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,6.88,18.13,-11.24,-62.02,cuadro 1.1.2; rank=24/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,CHL,Chile,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,6.11,18.13,-12.02,-66.31,cuadro 1.1.2; rank=25/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,ARG,Argentina,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,3.94,18.13,-14.18,-78.24,cuadro 1.1.2; rank=27/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,BOL,Bolivia,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,3.65,18.13,-14.48,-79.87,cuadro 1.1.2; rank=28/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,SLV,El Salvador,Tasa homicidio intencional (por 100k hab),ranking_unodc,2024,3.30,18.13,-14.83,-81.81,cuadro 1.1.2; rank=29/29; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=TCA
+unodc_alc,BRA,Brasil,Violencia sexual (número),ranking_unodc,2024,138501,6143.00,132358.00,2154.62,cuadro 1.1.3; rank=1/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,MEX,México,Violencia sexual (número),ranking_unodc,2024,82974,6143.00,76831.00,1250.71,cuadro 1.1.3; rank=2/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,ARG,Argentina,Violencia sexual (número),ranking_unodc,2024,33395,6143.00,27252.00,443.63,cuadro 1.1.3; rank=3/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,COL,Colombia,Violencia sexual (número),ranking_unodc,2024,24667,6143.00,18524.00,301.55,cuadro 1.1.3; rank=4/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,ECU,Ecuador,Violencia sexual (número),ranking_unodc,2024,15297,6143.00,9154.00,149.02,cuadro 1.1.3; rank=5/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,BOL,Bolivia,Violencia sexual (número),ranking_unodc,2024,9705,6143.00,3562.00,57.98,cuadro 1.1.3; rank=6/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,PRY,Paraguay,Violencia sexual (número),ranking_unodc,2024,6212,6143.00,69.00,1.12,cuadro 1.1.3; rank=9/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,URY,Uruguay,Violencia sexual (número),ranking_unodc,2024,3497,6143.00,-2646.00,-43.07,cuadro 1.1.3; rank=11/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,DMA,Dominica,Violencia sexual (número),ranking_unodc,2024,67,6143.00,-6076.00,-98.91,cuadro 1.1.3; rank=19/19; valor_comparado=mediana ALC; unidad=numero; líder=BRA
+unodc_alc,VCT,San Vicente y Las Granadinas,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,151.07,73.58,77.49,105.31,cuadro 1.1.4; rank=1/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,URY,Uruguay,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,103.26,73.58,29.68,40.34,cuadro 1.1.4; rank=5/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,PRY,Paraguay,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,89.65,73.58,16.07,21.84,cuadro 1.1.4; rank=7/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,ECU,Ecuador,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,84.35,73.58,10.77,14.64,cuadro 1.1.4; rank=8/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,BOL,Bolivia,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,81.44,73.58,7.86,10.68,cuadro 1.1.4; rank=9/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,ARG,Argentina,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,73.08,73.58,-0.50,-0.68,cuadro 1.1.4; rank=11/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,BRA,Brasil,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,65.33,73.58,-8.25,-11.21,cuadro 1.1.4; rank=12/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,MEX,México,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,63.41,73.58,-10.17,-13.82,cuadro 1.1.4; rank=13/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,COL,Colombia,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,46.64,73.58,-26.94,-36.61,cuadro 1.1.4; rank=16/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,HND,Honduras,Tasa violencia sexual (por 100k hab),ranking_unodc,2024,31.01,73.58,-42.57,-57.86,cuadro 1.1.4; rank=19/19; valor_comparado=mediana ALC; unidad=tasa_100k_hab; líder=VCT
+unodc_alc,BOL,Bolivia,Trata de personas (número),ranking_unodc,2023,708,105.00,603.00,574.29,cuadro 1.1.5; rank=1/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+unodc_alc,BRA,Brasil,Trata de personas (número),ranking_unodc,2023,371,105.00,266.00,253.33,cuadro 1.1.5; rank=2/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+unodc_alc,PER,Perú,Trata de personas (número),ranking_unodc,2023,308,105.00,203.00,193.33,cuadro 1.1.5; rank=3/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+unodc_alc,COL,Colombia,Trata de personas (número),ranking_unodc,2023,264,105.00,159.00,151.43,cuadro 1.1.5; rank=4/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+unodc_alc,MEX,México,Trata de personas (número),ranking_unodc,2023,226,105.00,121.00,115.24,cuadro 1.1.5; rank=5/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+unodc_alc,URY,Uruguay,Trata de personas (número),ranking_unodc,2023,30,105.00,-75.00,-71.43,cuadro 1.1.5; rank=9/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+unodc_alc,PRI,Puerto Rico,Trata de personas (número),ranking_unodc,2023,5,105.00,-100.00,-95.24,cuadro 1.1.5; rank=11/11; valor_comparado=mediana ALC; unidad=numero; líder=BOL
+perfil_demografico,BO,Bolivia (Nacional),Violencia Familiar - Víctimas mujeres,sexo_victima,2019,31717,35634,3915,89.01,cuadro 3.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Violencia Familiar - Víctimas mujeres,sexo_victima,2024,31356,34024,2569,92.16,cuadro 3.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Violencia Familiar - Víctimas mujeres,sexo_victima,2025p,29447,31723,2206,92.83,cuadro 3.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Libertad Sexual - Víctimas mujeres,sexo_victima,2019,6305,6666,340,94.58,cuadro 5.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Libertad Sexual - Víctimas mujeres,sexo_victima,2024,9106,9705,490,93.83,cuadro 5.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Libertad Sexual - Víctimas mujeres,sexo_victima,2025p,8645,9174,434,94.23,cuadro 5.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la vida - Víctimas mujeres,sexo_victima,2019,196,497,286,39.44,cuadro 4.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la vida - Víctimas mujeres,sexo_victima,2024,141,453,289,31.13,cuadro 4.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la vida - Víctimas mujeres,sexo_victima,2025p,229,964,630,23.76,cuadro 4.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Trata y tráfico - Víctimas mujeres,sexo_victima,2019,354,526,136,67.30,cuadro 6.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Trata y tráfico - Víctimas mujeres,sexo_victima,2024,431,1263,152,34.13,cuadro 6.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Trata y tráfico - Víctimas mujeres,sexo_victima,2025p,564,854,229,66.04,cuadro 6.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la libertad - Víctimas mujeres,sexo_victima,2019,289,469,177,61.62,cuadro 7.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la libertad - Víctimas mujeres,sexo_victima,2024,179,357,173,50.14,cuadro 7.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la libertad - Víctimas mujeres,sexo_victima,2025p,218,375,148,58.13,cuadro 7.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra las personas - Víctimas mujeres,sexo_victima,2019,3672,8453,4655,43.44,cuadro 8.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra las personas - Víctimas mujeres,sexo_victima,2024,5090,12054,6594,42.23,cuadro 8.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra las personas - Víctimas mujeres,sexo_victima,2025p,4928,11136,5874,44.25,cuadro 8.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la propiedad - Víctimas mujeres,sexo_victima,2019,8542,21606,12723,39.54,cuadro 9.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la propiedad - Víctimas mujeres,sexo_victima,2024,8043,21148,12731,38.03,cuadro 9.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Delitos contra la propiedad - Víctimas mujeres,sexo_victima,2025p,8789,22437,13042,39.17,cuadro 9.1.2.1; valor=mujeres; valor_comparado=total víctimas; delta_abs=hombres; delta_pct=% mujeres
+perfil_demografico,BO,Bolivia (Nacional),Violencia Familiar - Franja etaria pico (Mujeres > 18 - 29),edad_victima,2024,10430,34024,23594,30.65,cuadro 3.1.2.2; valor=víctimas franja pico; valor_comparado=total denuncias; delta_pct=% sobre total
+perfil_demografico,BO,Bolivia (Nacional),Violencia Familiar - Franja etaria pico (Mujeres > 18 - 29),edad_victima,2025p,9361,31723,22362,29.51,cuadro 3.1.2.2; valor=víctimas franja pico; valor_comparado=total denuncias; delta_pct=% sobre total
+perfil_demografico,BO,Bolivia (Nacional),Libertad Sexual - Franja etaria pico (Mujeres > 0 - 17),edad_victima,2024,5723,9705,3982,58.97,cuadro 5.1.2.2; valor=víctimas franja pico; valor_comparado=total denuncias; delta_pct=% sobre total
+perfil_demografico,BO,Bolivia (Nacional),Libertad Sexual - Franja etaria pico (Mujeres > 0 - 17),edad_victima,2025p,5199,9174,3975,56.67,cuadro 5.1.2.2; valor=víctimas franja pico; valor_comparado=total denuncias; delta_pct=% sobre total
+perfil_temporal,BO,Bolivia (Nacional),Mes pico ACS (Septiembre vs valle Noviembre),mes_pico_nacional,2019,6840,74532,2093,9.18,suma 9 apartados (*.1.1.4/11.1.1.3); valor=mes pico; valor_comparado=total año; delta_abs=pico-valle (Noviembre=4747)
+perfil_temporal,BO,Bolivia (Nacional),Día pico ACS (Domingo),dia_pico_nacional,2019,12511,74108,4464,16.88,"suma apartados 03-10 (*.1.1.5, excl. 11 sin tabla día/hora); delta_abs=casos día Indeterminado"
+perfil_temporal,BO,Bolivia (Nacional),Franja horaria pico ACS (18:00 - 23:59),hora_pico_nacional,2019,21128,74108,8701,28.51,suma apartados 03-10 (*.1.1.5); delta_abs=casos hora Indeterminado
+perfil_temporal,BO,Bolivia (Nacional),Celda día×hora pico ACS (Domingo > 18:00 - 23:59),dia_hora_pico_nacional,2019,3821,74108,NA,5.16,suma apartados 03-10 (*.1.1.5); celda específica sin Indeterminado
+perfil_temporal,BO,Bolivia (Nacional),Mes pico ACS (Octubre vs valle Febrero),mes_pico_nacional,2024,7159,79380,983,9.02,suma 9 apartados (*.1.1.4/11.1.1.3); valor=mes pico; valor_comparado=total año; delta_abs=pico-valle (Febrero=6176)
+perfil_temporal,BO,Bolivia (Nacional),Día pico ACS (Lunes),dia_pico_nacional,2024,11872,79226,7595,14.98,"suma apartados 03-10 (*.1.1.5, excl. 11 sin tabla día/hora); delta_abs=casos día Indeterminado"
+perfil_temporal,BO,Bolivia (Nacional),Franja horaria pico ACS (18:00 - 23:59),hora_pico_nacional,2024,19722,79226,11746,24.89,suma apartados 03-10 (*.1.1.5); delta_abs=casos hora Indeterminado
+perfil_temporal,BO,Bolivia (Nacional),Celda día×hora pico ACS (Lunes > 18:00 - 23:59),dia_hora_pico_nacional,2024,2921,79226,NA,3.69,suma apartados 03-10 (*.1.1.5); celda específica sin Indeterminado
+perfil_temporal,BO,Bolivia (Nacional),Mes pico ACS (Marzo vs valle Agosto),mes_pico_nacional,2025p,6704,76999,678,8.71,suma 9 apartados (*.1.1.4/11.1.1.3); valor=mes pico; valor_comparado=total año; delta_abs=pico-valle (Agosto=6026)
+perfil_temporal,BO,Bolivia (Nacional),Día pico ACS (Lunes),dia_pico_nacional,2025p,13273,76870,2,17.27,"suma apartados 03-10 (*.1.1.5, excl. 11 sin tabla día/hora); delta_abs=casos día Indeterminado"
+perfil_temporal,BO,Bolivia (Nacional),Franja horaria pico ACS (18:00 - 23:59),hora_pico_nacional,2025p,20195,76870,9213,26.27,suma apartados 03-10 (*.1.1.5); delta_abs=casos hora Indeterminado
+perfil_temporal,BO,Bolivia (Nacional),Celda día×hora pico ACS (Lunes > 18:00 - 23:59),dia_hora_pico_nacional,2025p,3442,76870,NA,4.48,suma apartados 03-10 (*.1.1.5); celda específica sin Indeterminado
+reconciliacion_2025p_rev0,BO,Bolivia (Nacional),ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,76999,77063,64,-0.08,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-B,Beni,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,3158,3158,0,0.00,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-C,Cochabamba,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,12478,12483,5,-0.04,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-H,Chuquisaca,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,4208,4208,0,0.00,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-L,La Paz,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,17179,17192,13,-0.08,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-N,Pando,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,1305,1305,0,0.00,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-O,Oruro,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,1636,1640,4,-0.24,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-P,Potosí,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,3784,3786,2,-0.05,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-S,Santa Cruz,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,28112,28150,38,-0.13,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
+reconciliacion_2025p_rev0,BO-T,Tarija,ACS 2.1.2 previo vs sum9 revisado (5.1.1.1_0.xlsx),discrepancia_fuente,2025p,5139,5141,2,-0.04,valor=sum9 armonizado (Opción A); valor_comparado=2.1.2 previo; delta_abs=casos restados en revisión *_0.xlsx
