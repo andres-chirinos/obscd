@@ -1,0 +1,42 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "delito_concepto_id",
+      "type": "string",
+      "description": "Clave canónica del delito o grupo de delitos."
+    },
+    {
+      "name": "tipo_taxonomia",
+      "type": "string",
+      "description": "Nivel taxonómico: delito, grupo_delitos o tipo_violencia."
+    },
+    {
+      "name": "nombre_canonico",
+      "type": "string",
+      "description": "Nombre normalizado del tipo delictivo."
+    },
+    {
+      "name": "concepto_uri",
+      "type": "string",
+      "format": "uri",
+      "description": "URI Wikidata o DatosBolivia."
+    },
+    {
+      "name": "cuadros",
+      "type": "integer",
+      "description": "Cantidad de cuadros donde aparece."
+    },
+    {
+      "name": "observaciones",
+      "type": "integer",
+      "description": "Cantidad total de observaciones."
+    },
+    {
+      "name": "variantes_crudas",
+      "type": "string",
+      "description": "Variantes ortográficas crudas unificadas."
+    }
+  ],
+  "primaryKey": "delito_concepto_id"
+}

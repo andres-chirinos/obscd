@@ -1,9 +1,9 @@
-"""ETL pipeline for OBSCD E-Dossier de Seguridad Ciudadana."""
+"""ETL pipeline and ODKN v0.3/v0.4 knowledge layer for OBSCD E-Dossier de Seguridad Ciudadana."""
 
 from .crawler import DossierFile, crawl_dossier, download_catalog
 from .extractor import ExtractionResult, SheetMetadata, extract_sheet, extract_workbook
-from .okf_builder import build_okf_bundle
-from .okf_validator import validate_okf_bundle
+from .odkn_builder import build_odkn_bundle
+from .odkn_validator import validate_datapackage, validate_odkn_bundle
 from .semantics import build_dimension_tables, enrich_dataframe
 from .viewer import ViewerDataStore, create_server
 
@@ -13,12 +13,13 @@ __all__ = [
     "SheetMetadata",
     "ViewerDataStore",
     "build_dimension_tables",
-    "build_okf_bundle",
+    "build_odkn_bundle",
     "crawl_dossier",
     "create_server",
     "download_catalog",
     "enrich_dataframe",
     "extract_sheet",
     "extract_workbook",
-    "validate_okf_bundle",
+    "validate_datapackage",
+    "validate_odkn_bundle",
 ]

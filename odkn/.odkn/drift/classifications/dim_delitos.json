@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T18:23:14Z",
+  "concept_id": "classifications/dim_delitos",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 20864,
+        "profiled_at": "2026-12-12T18:23:14Z",
+        "row_count": 103
+      },
+      "target_ref": "classifications/dim_delitos.csv",
+      "target_sha256": "e1e15a84b7bea2b1f87ef02f4686173d552cc410f556c9038c6cde10cee2ddc2"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

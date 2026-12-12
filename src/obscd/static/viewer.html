@@ -420,7 +420,7 @@
   <script>
     const state = {
       overview: null,
-      okf: null,
+      odkn: null,
       filteredItems: [],
       selectedIdx: null,
       activeFilter: "all",
@@ -453,9 +453,9 @@
     }
 
     async function loadOverview() {
-      const [resp, okfResp] = await Promise.all([fetch("/api/overview"), fetch("/api/okf")]);
+      const [resp, odknResp] = await Promise.all([fetch("/api/overview"), fetch("/api/odkn")]);
       state.overview = await resp.json();
-      state.okf = await okfResp.json();
+      state.odkn = await odknResp.json();
       populateControls();
       renderTopKpis();
       applyFilters();
@@ -471,11 +471,15 @@
         el("span", { class: "pill", text: `${s.min_anio ?? "?"}–${s.max_anio ?? "?"}` }),
         el("span", { class: s.failed_sheets_count === 0 ? "pill ok" : "pill err", text: `${s.failed_sheets_count} errores` }),
       ];
-      if (state.okf && state.okf.available && state.okf.validation) {
-        const v = state.okf.validation;
+      if (state.odkn && state.odkn.available && state.odkn.validation) {
+        const v = state.odkn.validation;
+        const profile = v.odkn_profile || "0.3/0.4";
+        const okfVer = v.okf_version || "0.3";
         pills.push(el("span", {
           class: v.valid ? "pill ok" : "pill err",
-          text: v.valid ? `OKF v0.2 (${v.concept_count} conceptos)` : `OKF errores: ${v.total_errors}`,
+          text: v.valid
+            ? `ODKN v${profile} (OKF v${okfVer}) · ${v.concept_count} conceptos`
+            : `ODKN errores: ${v.error_count}`,
         }));
       }
       box.replaceChildren(...pills);
@@ -700,7 +704,7 @@
             el("div", { class: "detail-meta-grid", style: "margin-top:6px;" }, [
               el("span", { text: `Apartado: ${item.apartado}` }),
               item.subapartado ? el("span", { text: `Subapartado: ${item.subapartado}` }) : null,
-              item.dimension_id ? el("span", { text: `Dimensión OKF: ${item.dimension_id}` }) : null,
+              item.dimension_id ? el("span", { text: `Clasificación ODKN: ${item.dimension_id}` }) : null,
               item.sujeto_estadistico ? el("span", { text: `Sujeto: ${item.sujeto_estadistico}` }) : null,
               item.ambito_iso ? el("span", { text: `Ámbito ISO: ${item.ambito_iso}` }) : null,
               item.unidad_id ? el("span", { text: `Unidad ID: ${item.unidad_id}` }) : null,
@@ -871,7 +875,7 @@
       const table = el("table", { class: "tidy-table" }, [
         el("thead", {}, [el("tr", {}, [
           el("th", { text: "Categoría Normalizada" }),
-          el("th", { text: "Concepto ID (OKF)" }),
+          el("th", { text: "Concepto ID (ODKN)" }),
           el("th", { text: "Cód. Est." }),
           el("th", { text: "Columna / Año" }),
           el("th", { text: "Valor", style: "text-align:right;" }),

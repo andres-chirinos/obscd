@@ -1,0 +1,306 @@
+{
+  "schema_version": "0.3",
+  "generated_at": "2026-12-12T18:23:11Z",
+  "concepts": [
+    {
+      "concept_id": "classifications/dim_cuadros",
+      "access": {
+        "path": ".odkn/access/classifications/dim_cuadros.access.json",
+        "sha256": "53a62c5c43360e9e8ceb23b1fe451be9c77117160e35d3d18059d33899ec8ac2"
+      },
+      "policy": {
+        "path": ".odkn/policy/classifications/dim_cuadros.policy.json",
+        "sha256": "dd32fa059cffe9091aa971d189a15cad2301970c936c7e2ac2ae9640291ce2f3"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "classifications/dim_delitos",
+      "access": {
+        "path": ".odkn/access/classifications/dim_delitos.access.json",
+        "sha256": "1551703c72e8f5bd31a00f112de83f0250c96f15c0391c8cd3206b03bf7a02f5"
+      },
+      "policy": {
+        "path": ".odkn/policy/classifications/dim_delitos.policy.json",
+        "sha256": "ed7f7757d3ffcd87a89739b7f4530140e40ecc4361bdbf33638e520a11cfa377"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "classifications/dim_demografia",
+      "access": {
+        "path": ".odkn/access/classifications/dim_demografia.access.json",
+        "sha256": "b8f6befc836a5799eeb31639fe3e63c5fa6d8515544f346236d10e4bc14a1f69"
+      },
+      "policy": {
+        "path": ".odkn/policy/classifications/dim_demografia.policy.json",
+        "sha256": "7caae5c9be13f759d999d827ecfd6c4752556d68fbb4b59a3cd2f141e44c5500"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "classifications/dim_territorios",
+      "access": {
+        "path": ".odkn/access/classifications/dim_territorios.access.json",
+        "sha256": "755a7b4c8838a72a98b71bc3f1c5abd874f864732522b61ce80c70e728ac0d27"
+      },
+      "policy": {
+        "path": ".odkn/policy/classifications/dim_territorios.policy.json",
+        "sha256": "98b2f3daca8afeb9544836b84b809377b21e6321e03c5a17bf66031b129b70c1"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "classifications/dim_tiempo",
+      "access": {
+        "path": ".odkn/access/classifications/dim_tiempo.access.json",
+        "sha256": "38ee6671957f1763cb45d27f2753425cc0882eada3d09e7f6823b7e54a9fefc3"
+      },
+      "policy": {
+        "path": ".odkn/policy/classifications/dim_tiempo.policy.json",
+        "sha256": "994ec9088f4dd4718f6764cef56b5fb1d1e22049de3a8b706b0b94a5c8312241"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "classifications/dim_unidades",
+      "access": {
+        "path": ".odkn/access/classifications/dim_unidades.access.json",
+        "sha256": "99d28b80d0c958fbec1eb86e0c0a1ce59bd145439efc45420bb3a10307b13043"
+      },
+      "policy": {
+        "path": ".odkn/policy/classifications/dim_unidades.policy.json",
+        "sha256": "b4424a21ad3caf0a2c1c169319457c41bd029cbfb0f7d4c691b98c34c1672762"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "computations/cruce_delitos_indicadores",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "computations/cruce_externo_bolivia",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "computations/cruce_nacional_departamental",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "computations/cruce_victima_sindicado",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/contexto_institucional",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/delito",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/demografia",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/identificadores_y_claves",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/medidas_y_unidades",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/seguridad_ciudadana",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/territorio",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/tiempo",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/trazabilidad_excel",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "concepts/unidades_medida",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "datasets/metricas_departamentales",
+      "access": {
+        "path": ".odkn/access/datasets/metricas_departamentales.access.json",
+        "sha256": "86979d9ae8550b2b5f4039aaa14f60992e3a68e8ae5b81dcde7f5aff62221cb8"
+      },
+      "policy": {
+        "path": ".odkn/policy/datasets/metricas_departamentales.policy.json",
+        "sha256": "e6cd83eeff6f2703a6ce7085714d2e3ac9f72120c111a7a69fd08f492eaa3d2c"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "datasets/metricas_municipales",
+      "access": {
+        "path": ".odkn/access/datasets/metricas_municipales.access.json",
+        "sha256": "9351b72e4e4339b1d4c87bf9e01101476f83a43bdeb496268146c936388d08f3"
+      },
+      "policy": {
+        "path": ".odkn/policy/datasets/metricas_municipales.policy.json",
+        "sha256": "cf2f21f0ab0c56f41b0f2f79c3af0381247ac6770889aa01455f526c525301ff"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "datasets/obscd_dossier",
+      "access": {
+        "path": ".odkn/access/datasets/obscd_dossier.access.json",
+        "sha256": "892f6d02caf1391a40a4c0b0e18b7045edfff4f996deec159e2d284c4656a832"
+      },
+      "policy": {
+        "path": ".odkn/policy/datasets/obscd_dossier.policy.json",
+        "sha256": "5051f6154fe6a14d0080626aff5970e4d2a36cfcb483938d6aa7d0a41b0ba895"
+      },
+      "attestations": []
+    },
+    {
+      "concept_id": "metrics/denuncias_absolutas",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "metrics/tasas_e_indicadores",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "references/informes_y_estudios",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "references/metodologia_fuentes",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "rules/alcance_fuentes_unodc",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "rules/datos_preliminares_2025",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "rules/no_doble_conteo",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/ambito_id",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/anio",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/categoria_concepto_id",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/cuadro",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/es_total",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/excel_row",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/nivel",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/preliminar",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/sujeto_estadistico",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/unidad_id",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    },
+    {
+      "concept_id": "variables/valor",
+      "access": null,
+      "policy": null,
+      "attestations": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T18:23:14Z",
+  "concept_id": "classifications/dim_territorios",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 15434,
+        "profiled_at": "2026-12-12T18:23:14Z",
+        "row_count": 155
+      },
+      "target_ref": "classifications/dim_territorios.csv",
+      "target_sha256": "d4a401eb217689e1505e19da0725d80021c98947f6bb9d2a6f71e1bdee7d0651"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

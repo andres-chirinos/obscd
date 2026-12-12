@@ -1,0 +1,235 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "valor",
+      "type": "number",
+      "description": "Valor numérico observado (conteo absoluto, tasa, densidad, porcentaje o superficie)."
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "description": "Identificador único determinista de la serie estadística."
+    },
+    {
+      "name": "fecha",
+      "type": "date",
+      "format": "%Y-%m-%d",
+      "rdfType": "http://purl.org/dc/terms/date",
+      "description": "Fecha canónica ISO de referencia del periodo (YYYY-01-01 para series anuales)."
+    },
+    {
+      "name": "anio",
+      "type": "integer",
+      "constraints": {
+        "minimum": 2019,
+        "maximum": 2030
+      },
+      "description": "Año calendario de la observación."
+    },
+    {
+      "name": "periodo",
+      "type": "string",
+      "description": "Periodo textual normalizado (YYYY)."
+    },
+    {
+      "name": "preliminar",
+      "type": "boolean",
+      "description": "Indica si la columna origen corresponde a cifras preliminares marcadas con (p)."
+    },
+    {
+      "name": "cuadro",
+      "type": "string",
+      "description": "Código del cuadro o gráfico OBSCD; clave foránea hacia dim_cuadros."
+    },
+    {
+      "name": "apartado",
+      "type": "string",
+      "description": "Título del apartado temático principal del E-Dossier."
+    },
+    {
+      "name": "apartado_id",
+      "type": "string",
+      "description": "Slug canónico del apartado temático."
+    },
+    {
+      "name": "subapartado",
+      "type": "string",
+      "description": "Subapartado departamental cuando aplica (vacío en cuadros nacionales)."
+    },
+    {
+      "name": "ambito",
+      "type": "string",
+      "description": "Ámbito geográfico textual declarado en el título del cuadro."
+    },
+    {
+      "name": "ambito_id",
+      "type": "string",
+      "description": "Identificador normalizado del ámbito geográfico."
+    },
+    {
+      "name": "ambito_iso",
+      "type": "string",
+      "concept": "https://datosbolivia.org/concept/iso-3166-2-bo",
+      "description": "Código estándar ISO 3166-2:BO (BO-H..BO-N), BO o ALC."
+    },
+    {
+      "name": "ambito_ine_depto",
+      "type": "string",
+      "description": "Código departamental INE (01–09) o nacional (00)."
+    },
+    {
+      "name": "ambito_uri",
+      "type": "string",
+      "format": "uri",
+      "description": "URI ontológica Wikidata del ámbito geográfico."
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Encabezado original de la dimensión de desglose en la columna A."
+    },
+    {
+      "name": "dimension_id",
+      "type": "string",
+      "description": "Dimensión analítica normalizada (unifica Municipio y Capitales en 'municipio')."
+    },
+    {
+      "name": "sujeto_estadistico",
+      "type": "string",
+      "constraints": {
+        "enum": [
+          "hecho_denunciado",
+          "victima",
+          "sindicado",
+          "servidor_policial",
+          "infraestructura_policial"
+        ]
+      },
+      "description": "Sujeto medido por el cuadro (permite cruzar víctima vs sindicado)."
+    },
+    {
+      "name": "categoria",
+      "type": "string",
+      "description": "Ruta jerárquica cruda extraída con unpivotr (Padre > Hijo)."
+    },
+    {
+      "name": "categoria_padre",
+      "type": "string",
+      "description": "Categoría padre cruda en tablas jerárquicas."
+    },
+    {
+      "name": "categoria_hoja",
+      "type": "string",
+      "description": "Etiqueta cruda de la fila en la hoja Excel."
+    },
+    {
+      "name": "categoria_normalizada",
+      "type": "string",
+      "description": "Etiqueta jerárquica normalizada (Unicode NFC, sin notas al pie ni variantes de mayúsculas)."
+    },
+    {
+      "name": "categoria_hoja_normalizada",
+      "type": "string",
+      "description": "Etiqueta hoja normalizada lista para visualización y agrupación."
+    },
+    {
+      "name": "categoria_concepto_id",
+      "type": "string",
+      "description": "Clave categórica canónica cruzable entre tablas e instituciones (ej. BO-S:SANTA_CRUZ_DE_LA_SIERRA, SEXO:F|EDAD:00_17, DELITO:FEMINICIDIO)."
+    },
+    {
+      "name": "categoria_codigo_estandar",
+      "type": "string",
+      "description": "Código de estándar externo (ISO 3166-2:BO, ISO 3166-1 alpha-3, ISO 5218 M/F/U, mes 01-12, día 1-7)."
+    },
+    {
+      "name": "categoria_concepto_uri",
+      "type": "string",
+      "format": "uri",
+      "description": "URI semántica Wikidata o DatosBolivia del concepto categórico."
+    },
+    {
+      "name": "nivel",
+      "type": "integer",
+      "description": "Profundidad jerárquica en la columna A (0 raíz, 1 subcategoría)."
+    },
+    {
+      "name": "es_total",
+      "type": "boolean",
+      "description": "Indica si la fila representa un total agregado (TOTAL, Total o NACIONAL). Filtrar FALSE al sumar."
+    },
+    {
+      "name": "columna_header",
+      "type": "string",
+      "description": "Encabezado textual original de la columna en Excel."
+    },
+    {
+      "name": "unidad",
+      "type": "string",
+      "description": "Unidad de medida declarada en el cuadro."
+    },
+    {
+      "name": "unidad_id",
+      "type": "string",
+      "description": "Identificador canónico de unidad; clave foránea hacia dim_unidades."
+    },
+    {
+      "name": "unidad_uri",
+      "type": "string",
+      "format": "uri",
+      "description": "URI ontológica QUDT o DatosBolivia de la unidad de medida."
+    },
+    {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título completo oficial del cuadro o gráfico."
+    },
+    {
+      "name": "fuente",
+      "type": "string",
+      "description": "Institución fuente declarada al pie (Policía Boliviana. / UNODC.)."
+    },
+    {
+      "name": "elaboracion",
+      "type": "string",
+      "description": "Institución responsable de la elaboración (OBSCD.)."
+    },
+    {
+      "name": "hoja",
+      "type": "string",
+      "description": "Nombre de la hoja en el libro Excel original."
+    },
+    {
+      "name": "archivo",
+      "type": "string",
+      "description": "Nombre del archivo .xlsx fuente."
+    },
+    {
+      "name": "excel_row",
+      "type": "integer",
+      "description": "Fila original base-1 en Excel (trazabilidad e invertibilidad)."
+    },
+    {
+      "name": "excel_col",
+      "type": "integer",
+      "description": "Columna original base-1 en Excel (trazabilidad e invertibilidad)."
+    }
+  ],
+  "foreignKeys": [
+    {
+      "fields": "cuadro",
+      "reference": {
+        "resource": "dim_cuadros",
+        "fields": "cuadro"
+      }
+    },
+    {
+      "fields": "unidad_id",
+      "reference": {
+        "resource": "dim_unidades",
+        "fields": "unidad_id"
+      }
+    }
+  ]
+}

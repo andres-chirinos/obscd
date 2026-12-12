@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T18:23:14Z",
+  "concept_id": "datasets/metricas_departamentales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 32332,
+        "profiled_at": "2026-12-12T18:23:14Z",
+        "row_count": 110
+      },
+      "target_ref": "datasets/metricas_departamentales_resumen.csv",
+      "target_sha256": "4a27032fbd8c23bf25822b6d19d72c188c2a5349be3be654f08f6cc43676f08e"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

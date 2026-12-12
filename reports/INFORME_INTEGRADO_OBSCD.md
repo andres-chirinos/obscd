@@ -85,7 +85,7 @@ La revisión *peer-reviewed* ([04_revision_bibliografica_academica.md](file:///w
 
 ## 4. Prioridades Inmediatas Recomendadas para el OBSCD
 
-1. **Publicar en formato abierto validado (OKF/CSV/Parquet)** con reglas automáticas pre-publicación que bloqueen brechas `*_0.xlsx`, filas intercambiadas (`13.3.1.1`) y discrepancias de población (`11.92M` vs `11.31M`).
+1. **Publicar en formato abierto validado (ODKN/CSV/Parquet)** con reglas automáticas pre-publicación que bloqueen brechas `*_0.xlsx`, filas intercambiadas (`13.3.1.1`) y discrepancias de población (`11.92M` vs `11.31M`).
 2. **Retroproyectar denominadores homogéneos post-Censo 2024** (2019–2025) a escala departamental y municipal para recalcular tasas sin quiebres artificiales.
 3. **Eliminar `Resto de municipios` y completar `BO-H` Propiedad**, pasando a cobertura nominal de todos los municipios con cadencia trimestral y auditoría automática del salto `2025(p)` en *Homicidio*.
 4. **Adoptar puente taxonómico ICCS** (separando personas desaparecidas de trata y tentativas de consumados) e instaurar interoperabilidad abierta entre **OBSCD – FGE (JL1) – IDIF/Salud (CIE-10) – INE (nueva encuesta de victimización con SAE)**.

@@ -2,7 +2,7 @@
 
 ## 1. Resumen ejecutivo y arquitectura de datos
 
-El presente informe analiza la distribución, dinámica temporal y concentración espacial de las denuncias de delitos de Alta Connotación Social (ACS) a escala municipal en Bolivia para el período **2019–2025(p)**, procesado íntegramente en Python estándar mediante [compute_muni_metrics.py](file:///workspace/obscd/analysis/compute_muni_metrics.py) a partir de [obscd_dossier.csv](file:///workspace/obscd/data/processed/obscd_dossier.csv), [dim_cuadros.csv](file:///workspace/obscd/data/processed/dimensiones/dim_cuadros.csv), [dim_territorios.csv](file:///workspace/obscd/data/processed/dimensiones/dim_territorios.csv) y [territorio.md](file:///workspace/obscd/okf/concepts/dimensions/territorio.md).
+El presente informe analiza la distribución, dinámica temporal y concentración espacial de las denuncias de delitos de Alta Connotación Social (ACS) a escala municipal en Bolivia para el período **2019–2025(p)**, procesado íntegramente en Python estándar mediante [compute_muni_metrics.py](file:///workspace/obscd/analysis/compute_muni_metrics.py) a partir de [obscd_dossier.csv](file:///workspace/obscd/data/processed/obscd_dossier.csv), [dim_cuadros.csv](file:///workspace/obscd/data/processed/dimensiones/dim_cuadros.csv), [dim_territorios.csv](file:///workspace/obscd/data/processed/dimensiones/dim_territorios.csv) y [territorio.md](file:///workspace/obscd/odkn/concepts/territorio.md).
 
 **Hallazgos principales:**
 

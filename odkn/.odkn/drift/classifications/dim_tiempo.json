@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T18:23:14Z",
+  "concept_id": "classifications/dim_tiempo",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6020,
+        "profiled_at": "2026-12-12T18:23:14Z",
+        "row_count": 52
+      },
+      "target_ref": "classifications/dim_tiempo.csv",
+      "target_sha256": "8f012e7d1f0f3bcc1886d3821fc952cb3f7fff932abeca08017068cdc6997122"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

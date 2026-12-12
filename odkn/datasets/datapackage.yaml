@@ -1,0 +1,21 @@
+name: obscd-e-dossier-datasets
+title: Datasets del E-Dossier de Seguridad Ciudadana de Bolivia (OBSCD)
+version: 1.1.0
+licenses:
+- name: CC-BY-4.0
+resources:
+- name: obscd_dossier
+  path: https://raw.githubusercontent.com/andres-chirinos/obscd/main/data/processed/obscd_dossier.parquet
+  format: parquet
+  mediatype: application/vnd.apache.parquet
+  schema: obscd_dossier.schema.json
+- name: metricas_departamentales_resumen
+  path: metricas_departamentales_resumen.csv
+  format: csv
+  mediatype: text/csv
+  schema: metricas_departamentales_resumen.schema.json
+- name: metricas_municipales_completas
+  path: metricas_municipales_completas.csv
+  format: csv
+  mediatype: text/csv
+  schema: metricas_municipales_completas.schema.json

@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "classifications/dim_tiempo",
+  "resources": [
+    {
+      "id": "dim-tiempo-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/dim_tiempo.csv",
+      "contract_ref": "classifications/dim_tiempo.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 2097152
+    }
+  ]
+}

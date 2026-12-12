@@ -1,0 +1,42 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "demografia_concepto_id",
+      "type": "string",
+      "description": "Clave canónica demográfica o conductual."
+    },
+    {
+      "name": "dimension_id",
+      "type": "string",
+      "description": "Dimensión origen (sexo, sexo_y_grupo_edad, temperancia, relacion_agresor)."
+    },
+    {
+      "name": "nombre_canonico",
+      "type": "string",
+      "description": "Etiqueta jerárquica normalizada."
+    },
+    {
+      "name": "categoria_hoja",
+      "type": "string",
+      "description": "Etiqueta hoja normalizada."
+    },
+    {
+      "name": "codigo_estandar",
+      "type": "string",
+      "description": "Código estándar (M/F/U cuando aplica)."
+    },
+    {
+      "name": "concepto_uri",
+      "type": "string",
+      "format": "uri",
+      "description": "URI Wikidata o DatosBolivia."
+    },
+    {
+      "name": "observaciones",
+      "type": "integer",
+      "description": "Cantidad total de observaciones."
+    }
+  ],
+  "primaryKey": "demografia_concepto_id"
+}

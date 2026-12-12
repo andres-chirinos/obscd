@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/obscd_dossier",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  },
+  "odrl_policy_ref": {
+    "path": ".odkn/policy/datasets/obscd_dossier.odrl.jsonld",
+    "sha256": "71c32976731caf6bd23da0e4f9daf8e493b736fc11ab04aba8cdd6121cfb266d"
+  }
+}

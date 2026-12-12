@@ -408,7 +408,7 @@ def normalize_category(
     categoria_hoja: str,
     es_total: bool,
 ) -> dict[str, str]:
-    """Harmonize raw row category values into canonical joinable OKF concept identifiers."""
+    """Harmonize raw row category values into canonical joinable ODKN concept identifiers."""
     leaf_clean = strip_label(categoria_hoja)
     parent_clean = strip_label(categoria_padre)
     leaf_slug = to_slug(leaf_clean)
@@ -597,7 +597,7 @@ def normalize_category(
 
 
 def enrich_dataframe(df: pd.DataFrame) -> pd.DataFrame:
-    """Append canonical OKF semantic keys and normalized categorical columns to tidy DataFrame."""
+    """Append canonical ODKN semantic keys and normalized categorical columns to tidy DataFrame."""
     if df.empty:
         return df.copy()
 

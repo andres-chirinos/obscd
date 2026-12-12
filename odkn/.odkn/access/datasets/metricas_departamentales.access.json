@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/metricas_departamentales",
+  "resources": [
+    {
+      "id": "metricas-dept-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/metricas_departamentales_resumen.csv",
+      "contract_ref": "datasets/metricas_departamentales_resumen.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 1048576
+    }
+  ]
+}

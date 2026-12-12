@@ -1,0 +1,160 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "departamento_iso",
+      "type": "string",
+      "description": "Código ISO 3166-2:BO del departamento."
+    },
+    {
+      "name": "departamento",
+      "type": "string",
+      "description": "Nombre del departamento."
+    },
+    {
+      "name": "municipio_id",
+      "type": "string",
+      "description": "Clave municipal canónica (BO-X:<MUNICIPIO>)."
+    },
+    {
+      "name": "municipio",
+      "type": "string",
+      "description": "Nombre normalizado del municipio o categoría residual."
+    },
+    {
+      "name": "es_capital_o_el_alto",
+      "type": "boolean",
+      "description": "Indica si el municipio es una de las 9 capitales departamentales o El Alto."
+    },
+    {
+      "name": "es_resto_municipios",
+      "type": "boolean",
+      "description": "Indica si la fila corresponde a la categoría agregada Resto de municipios."
+    },
+    {
+      "name": "apartado_id",
+      "type": "string",
+      "description": "Slug del apartado temático analizado."
+    },
+    {
+      "name": "apartado",
+      "type": "string",
+      "description": "Título del apartado temático."
+    },
+    {
+      "name": "fuente_cuadro",
+      "type": "string",
+      "description": "Código del cuadro OBSCD municipal de origen."
+    },
+    {
+      "name": "flag_bo_h_propiedad_na",
+      "type": "boolean",
+      "description": "Bandera metodológica para la disponibilidad de delitos contra la propiedad en Chuquisaca (BO-H)."
+    },
+    {
+      "name": "v2019",
+      "type": "integer",
+      "description": "Denuncias registradas en 2019."
+    },
+    {
+      "name": "v2020",
+      "type": "integer",
+      "description": "Denuncias registradas en 2020."
+    },
+    {
+      "name": "v2021",
+      "type": "integer",
+      "description": "Denuncias registradas en 2021."
+    },
+    {
+      "name": "v2022",
+      "type": "integer",
+      "description": "Denuncias registradas en 2022."
+    },
+    {
+      "name": "v2023",
+      "type": "integer",
+      "description": "Denuncias registradas en 2023."
+    },
+    {
+      "name": "v2024",
+      "type": "integer",
+      "description": "Denuncias registradas en 2024."
+    },
+    {
+      "name": "v2025p",
+      "type": "integer",
+      "description": "Denuncias preliminares registradas en 2025(p)."
+    },
+    {
+      "name": "acumulado_2019_2025p",
+      "type": "integer",
+      "description": "Suma acumulada de denuncias 2019–2025(p)."
+    },
+    {
+      "name": "share_depto_2019_pct",
+      "type": "number",
+      "description": "Participación porcentual en el total departamental en 2019."
+    },
+    {
+      "name": "share_depto_2024_pct",
+      "type": "number",
+      "description": "Participación porcentual en el total departamental en 2024."
+    },
+    {
+      "name": "share_depto_2025p_pct",
+      "type": "number",
+      "description": "Participación porcentual en el total departamental en 2025(p)."
+    },
+    {
+      "name": "var_2019_2024_pct",
+      "type": "number",
+      "description": "Variación porcentual acumulada 2019–2024."
+    },
+    {
+      "name": "var_2019_2025p_pct",
+      "type": "number",
+      "description": "Variación porcentual acumulada 2019–2025(p)."
+    },
+    {
+      "name": "yoy_2024_2025p_pct",
+      "type": "number",
+      "description": "Variación interanual porcentual 2024–2025(p)."
+    },
+    {
+      "name": "rebote_2020_2025p_pct",
+      "type": "number",
+      "description": "Variación porcentual post-pandemia 2020–2025(p)."
+    },
+    {
+      "name": "cagr_2019_2024_pct",
+      "type": "number",
+      "description": "Tasa de crecimiento anual compuesta (CAGR) 2019–2024 en porcentaje."
+    },
+    {
+      "name": "cagr_2019_2025p_pct",
+      "type": "number",
+      "description": "Tasa de crecimiento anual compuesta (CAGR) 2019–2025(p) en porcentaje."
+    },
+    {
+      "name": "theil_sen_anual",
+      "type": "number",
+      "description": "Pendiente robusta no paramétrica de Theil-Sen (denuncias/año)."
+    },
+    {
+      "name": "mann_kendall_tau",
+      "type": "number",
+      "description": "Estadístico tau de Mann-Kendall para tendencia monótona."
+    },
+    {
+      "name": "mann_kendall_p",
+      "type": "number",
+      "description": "Valor p bilateral de la prueba de Mann-Kendall."
+    }
+  ],
+  "primaryKey": [
+    "departamento_iso",
+    "municipio_id",
+    "apartado_id"
+  ]
+}

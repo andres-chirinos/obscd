@@ -20,27 +20,42 @@ uv run obscd-etl download
 # 3. Extraer, normalizar, enriquecer y generar dimensiones estrella con unpivotr
 uv run obscd-etl extract
 
-# 4. Generar datapackage.json, llms.txt y bundle documental OKF v0.2
-uv run obscd-etl build-okf
+# 4. Generar datapackage.json, llms.txt y bundle documental ODKN v0.3/v0.4 (OKF v0.3)
+uv run obscd-etl build-odkn
 
-# 5. Validar conformidad OKF v0.2 (strict)
-uv run obscd-etl validate-okf --strict
+# 5. Validar conformidad ODKN v0.3/v0.4 (strict)
+uv run obscd-etl validate-odkn --strict
 
 # 6. Abrir visor web local de verificación lado a lado
 uv run obscd-etl viewer --host 127.0.0.1 --port 8080
 
-# O ejecutar todo el flujo completo (crawl -> download -> extract -> build-okf):
+# O ejecutar todo el flujo completo (crawl -> download -> extract -> build-odkn):
 uv run obscd-etl run
 ```
 
-## Paquete de Datos OKF v0.2 y Tablas Cruzables
+## Paquete de Datos ODKN v0.3/v0.4 y Grafo de Conocimiento
 
-El paquete cumple la especificación **Open Knowledge Format (OKF / ODKF v0.2)** (`datosbolivia/open-knowledge-format`):
+El paquete cumple el perfil **Open Data Knowledge Network (ODKN v0.3/v0.4)** sobre **OKF v0.3** ([`andres-chirinos/odkn`](https://github.com/andres-chirinos/odkn)):
 
-- [`okf/index.md`](okf/index.md): Punto de entrada al grafo de conocimiento (datasets, tablas, columnas, taxonomías cruzables, cruces SQL y metodología).
-- [`datapackage.json`](datapackage.json): Contrato Frictionless Data Package con esquemas tipados, claves foráneas, tamaños y hashes `sha256` de la tabla de hechos y las 6 dimensiones (`dim_cuadros`, `dim_territorios`, `dim_delitos`, `dim_demografia`, `dim_tiempo`, `dim_unidades`).
+- [`odkn/index.md`](odkn/index.md): Punto de entrada al grafo de conocimiento (`okf_version: "0.3"` + configuración `x-odkn`), acompañado de [`odkn/log.md`](odkn/log.md) (bitácora de curación) y [`odkn/.gitattributes`](odkn/.gitattributes) (normalización `eol=lf`).
+- [`odkn/datasets/`](odkn/datasets/index.md): Contratos y fichas `type: Dataset` (`obscd_dossier.md`, `datapackage.yaml`, `obscd_dossier.schema.json`, `obscd_dossier.odcs.yaml`, además de los conjuntos analíticos derivados `metricas_departamentales.md` y `metricas_municipales.md`).
+- [`odkn/classifications/`](odkn/classifications/index.md): 6 clasificaciones controladas `type: Classification` (`dim_cuadros`, `dim_territorios`, `dim_delitos`, `dim_demografia`, `dim_tiempo`, `dim_unidades`) con distribuciones locales `dim_*.csv`, esquemas Frictionless `*.schema.json` y documentación `*.md`.
+- [`odkn/variables/`](odkn/variables/index.md): Semántica *Contract-First DRY* `type: Variable` enlazada por `#fragment` a los contratos locales, junto con la tabla `## Schema Index` en `odkn/variables/index.md`.
+- [`odkn/concepts/`](odkn/concepts/index.md): Taxonomía SKOS y grupos conceptuales del dominio (`territorio`, `delito`, `demografia`, `tiempo`, `unidades_medida`, `identificadores_y_claves`, `medidas_y_unidades`, `contexto_institucional`, `trazabilidad_excel`).
+- [`odkn/metrics/`](odkn/metrics/index.md): Definiciones `type: Metric` (`denuncias_absolutas.md`, `tasas_e_indicadores.md`).
+- [`odkn/computations/`](odkn/computations/index.md): Consultas reproducibles `type: Attested Computation` en DuckDB SQL (`cruce_nacional_departamental.md`, `cruce_victima_sindicado.md`, `cruce_delitos_indicadores.md`, `cruce_externo_bolivia.md`).
+- [`odkn/rules/`](odkn/rules/index.md): Reglas metodológicas y de calidad `type: Rule` (anti-doble conteo, cifras preliminares `2025(p)` y alcance UNODC).
+- [`odkn/references/`](odkn/references/index.md): Documentación de respaldo `type: Reference` (`metodologia_fuentes.md` e informes técnicos).
+- `odkn/.odkn/`: Artefactos de Capa 2 (`access/*.access.json`), Capa 3 (`policy/*.policy.json` y política ODRL `.odrl.jsonld`), perfiles observados (`drift/`) y manifiesto de descubrimiento (`manifest.json`).
+- [`datapackage.json`](datapackage.json): Contrato Frictionless Data Package en raíz con esquemas tipados, claves foráneas, tamaños y hashes `sha256` de la tabla de hechos y las 6 dimensiones.
 - [`llms.txt`](llms.txt): Catálogo ligero legible por humanos, máquinas y agentes LLM.
 - `data/processed/dimensiones/`: Tablas dimensionales en Parquet y CSV para esquemas estrella y cruces con estándares externos (`ISO 3166-2:BO`, `ISO 3166-1 alpha-3`, códigos INE `01–09`, `ISO 5218` y URIs Wikidata).
+
+Además del validador integrado (`uv run obscd-etl validate-odkn --strict`), el bundle `odkn/` es compatible con la CLI oficial de [`andres-chirinos/odkn`](https://github.com/andres-chirinos/odkn):
+
+```bash
+odkn validate odkn --strict --check-crosswalk --json
+```
 
 También puede ejecutarse como módulo: `uv run python -m obscd --help`.
 

@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/obscd_dossier",
+  "resources": [
+    {
+      "id": "obscd-dossier-parquet-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://raw.githubusercontent.com/andres-chirinos/obscd/main/data/processed/obscd_dossier.parquet",
+      "contract_ref": "datasets/obscd_dossier.odcs.yaml",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 2097152
+    },
+    {
+      "id": "obscd-dossier-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "https://raw.githubusercontent.com/andres-chirinos/obscd/main/data/processed/obscd_dossier.csv",
+      "contract_ref": "datasets/obscd_dossier.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 83514412
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "cuadro",
+      "type": "string",
+      "description": "Código único del cuadro OBSCD."
+    },
+    {
+      "name": "apartado",
+      "type": "string",
+      "description": "Apartado temático principal."
+    },
+    {
+      "name": "apartado_id",
+      "type": "string",
+      "description": "Slug del apartado."
+    },
+    {
+      "name": "subapartado",
+      "type": "string",
+      "description": "Subapartado departamental."
+    },
+    {
+      "name": "ambito",
+      "type": "string",
+      "description": "Ámbito geográfico textual."
+    },
+    {
+      "name": "ambito_id",
+      "type": "string",
+      "description": "Ámbito geográfico normalizado."
+    },
+    {
+      "name": "ambito_iso",
+      "type": "string",
+      "description": "Código ISO 3166-2:BO / BO / ALC."
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Dimensión cruda."
+    },
+    {
+      "name": "dimension_id",
+      "type": "string",
+      "description": "Dimensión normalizada."
+    },
+    {
+      "name": "sujeto_estadistico",
+      "type": "string",
+      "description": "Sujeto estadístico medido."
+    },
+    {
+      "name": "unidad",
+      "type": "string",
+      "description": "Unidad de medida textual."
+    },
+    {
+      "name": "unidad_id",
+      "type": "string",
+      "description": "Identificador de unidad."
+    },
+    {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título del cuadro."
+    },
+    {
+      "name": "fuente",
+      "type": "string",
+      "description": "Fuente estadística primaria."
+    },
+    {
+      "name": "elaboracion",
+      "type": "string",
+      "description": "Responsable de elaboración."
+    },
+    {
+      "name": "archivo",
+      "type": "string",
+      "description": "Archivo Excel origen."
+    },
+    {
+      "name": "hoja",
+      "type": "string",
+      "description": "Hoja Excel origen."
+    },
+    {
+      "name": "observaciones",
+      "type": "integer",
+      "description": "Número de observaciones extraídas."
+    },
+    {
+      "name": "anio_min",
+      "type": "integer",
+      "description": "Primer año cubierto."
+    },
+    {
+      "name": "anio_max",
+      "type": "integer",
+      "description": "Último año cubierto."
+    },
+    {
+      "name": "tiene_preliminar",
+      "type": "boolean",
+      "description": "Contiene cifras preliminares (p)."
+    },
+    {
+      "name": "notas",
+      "type": "string",
+      "description": "Notas metodológicas al pie del cuadro."
+    },
+    {
+      "name": "url_fuente",
+      "type": "string",
+      "format": "uri",
+      "description": "URL oficial de descarga."
+    }
+  ],
+  "primaryKey": "cuadro"
+}

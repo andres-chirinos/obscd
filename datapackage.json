@@ -1,8 +1,8 @@
 {
   "name": "obscd-e-dossier-seguridad-ciudadana",
   "title": "E-Dossier de Seguridad Ciudadana de Bolivia (OBSCD)",
-  "description": "Dataset estadístico oficial del Observatorio Boliviano de Seguridad Ciudadana y Lucha Contra las Drogas (OBSCD), des-pivotado con unpivotr y armonizado bajo OKF v0.2.",
-  "version": "1.0.0",
+  "description": "Dataset estadístico oficial del Observatorio Boliviano de Seguridad Ciudadana y Lucha Contra las Drogas (OBSCD), des-pivotado con unpivotr y armonizado bajo ODKN v0.3/v0.4 (OKF v0.3).",
+  "version": "1.1.0",
   "keywords": [
     "bolivia",
     "seguridad-ciudadana",
@@ -11,6 +11,7 @@
     "violencia-familiar",
     "feminicidio",
     "unpivotr",
+    "odkn",
     "okf"
   ],
   "license": "CC-BY-4.0",

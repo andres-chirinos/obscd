@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "classifications/dim_demografia",
+  "resources": [
+    {
+      "id": "dim-demografia-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/dim_demografia.csv",
+      "contract_ref": "classifications/dim_demografia.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 2097152
+    }
+  ]
+}

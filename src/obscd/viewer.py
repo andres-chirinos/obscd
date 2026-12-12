@@ -18,7 +18,7 @@ from unpivotr import clean_number, clean_text, col_to_letter
 
 from .crawler import DossierFile, load_catalog
 from .extractor import extract_sheet
-from .okf_validator import validate_okf_bundle
+from .odkn_validator import validate_odkn_bundle
 
 STATIC_HTML_PATH = Path(__file__).resolve().parent / "static" / "viewer.html"
 
@@ -256,16 +256,16 @@ class ViewerDataStore:
             "items": self.items,
         }
 
-    def get_okf_summary(self) -> dict[str, Any]:
-        """Return OKF v0.2 bundle validation status and dimension table counts."""
+    def get_odkn_summary(self) -> dict[str, Any]:
+        """Return ODKN v0.3/v0.4 bundle validation status and classification/dimension counts."""
         root = self.data_dir.parent
-        okf_dir = root / "okf"
+        odkn_dir = root / "odkn"
         dp_path = root / "datapackage.json"
-        if not okf_dir.is_dir():
+        if not odkn_dir.is_dir():
             return {"available": False}
 
-        report = validate_okf_bundle(
-            okf_dir, datapackage_path=dp_path if dp_path.exists() else None
+        report = validate_odkn_bundle(
+            odkn_dir, datapackage_path=dp_path if dp_path.exists() else None
         )
         dim_dir = self.data_dir / "processed" / "dimensiones"
         dim_counts: dict[str, int] = {}
@@ -273,12 +273,30 @@ class ViewerDataStore:
             for pq in sorted(dim_dir.glob("*.parquet")):
                 dim_counts[pq.stem] = len(pd.read_parquet(pq))
 
+        cls_dir = odkn_dir / "classifications"
+        classifications = (
+            sorted(p.stem for p in cls_dir.glob("*.md") if p.name != "index.md")
+            if cls_dir.is_dir()
+            else []
+        )
+        manifest_path = odkn_dir / ".odkn" / "manifest.json"
+
         return {
             "available": True,
+            "valid": report["valid"],
+            "strict_valid": report["strict_valid"],
+            "okf_version": report["okf_version"],
+            "odkn_profile": report["odkn_profile"],
+            "concept_count": report["concept_count"],
+            "counts_by_type": report["counts_by_type"],
+            "error_count": report["error_count"],
+            "warning_count": report["warning_count"],
             "validation": report,
             "datapackage": dp_path.exists(),
             "llms_txt": (root / "llms.txt").exists(),
+            "manifest": manifest_path.is_file(),
             "dimensions": dim_counts,
+            "classifications": classifications,
         }
 
     def get_sheet_detail(self, idx: int) -> dict[str, Any]:
@@ -569,11 +587,11 @@ def create_server(
                 )
                 return
 
-            if path == "/api/okf":
+            if path in ("/api/odkn", "/api/okf"):
                 self._send(
                     HTTPStatus.OK,
                     "application/json; charset=utf-8",
-                    _json_bytes(store.get_okf_summary()),
+                    _json_bytes(store.get_odkn_summary()),
                 )
                 return
 

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "ambito_iso",
+      "type": "string",
+      "description": "Código territorial ISO 3166-2:BO (BO-H..BO-N) o nacional (BO)."
+    },
+    {
+      "name": "departamento",
+      "type": "string",
+      "description": "Nombre del departamento o nivel nacional."
+    },
+    {
+      "name": "serie_id",
+      "type": "string",
+      "description": "Identificador canónico de la serie delictiva (ACS, apartados 03–11, feminicidio)."
+    },
+    {
+      "name": "serie_nombre",
+      "type": "string",
+      "description": "Nombre legible de la serie delictiva."
+    },
+    {
+      "name": "v2019",
+      "type": "integer",
+      "description": "Denuncias registradas en la gestión 2019."
+    },
+    {
+      "name": "v2020",
+      "type": "integer",
+      "description": "Denuncias registradas en la gestión 2020."
+    },
+    {
+      "name": "v2021",
+      "type": "integer",
+      "description": "Denuncias registradas en la gestión 2021."
+    },
+    {
+      "name": "v2022",
+      "type": "integer",
+      "description": "Denuncias registradas en la gestión 2022."
+    },
+    {
+      "name": "v2023",
+      "type": "integer",
+      "description": "Denuncias registradas en la gestión 2023."
+    },
+    {
+      "name": "v2024",
+      "type": "integer",
+      "description": "Denuncias registradas en la gestión 2024."
+    },
+    {
+      "name": "v2025p",
+      "type": "integer",
+      "description": "Denuncias preliminares registradas en la gestión 2025(p)."
+    },
+    {
+      "name": "acumulado_2019_2025p",
+      "type": "integer",
+      "description": "Suma acumulada de denuncias 2019–2025(p)."
+    },
+    {
+      "name": "share_nac_2019_pct",
+      "type": "number",
+      "description": "Participación porcentual en el total nacional en 2019."
+    },
+    {
+      "name": "share_nac_2024_pct",
+      "type": "number",
+      "description": "Participación porcentual en el total nacional en 2024."
+    },
+    {
+      "name": "share_nac_2025p_pct",
+      "type": "number",
+      "description": "Participación porcentual en el total nacional en 2025(p)."
+    },
+    {
+      "name": "delta_share_2019_2025p_pp",
+      "type": "number",
+      "description": "Cambio en puntos porcentuales de la participación nacional entre 2019 y 2025(p)."
+    },
+    {
+      "name": "var_2019_2024_pct",
+      "type": "number",
+      "description": "Variación porcentual acumulada 2019–2024."
+    },
+    {
+      "name": "var_2019_2025p_pct",
+      "type": "number",
+      "description": "Variación porcentual acumulada 2019–2025(p)."
+    },
+    {
+      "name": "yoy_2024_2025p_pct",
+      "type": "number",
+      "description": "Variación interanual porcentual 2024–2025(p)."
+    },
+    {
+      "name": "rebote_2020_2025p_pct",
+      "type": "number",
+      "description": "Variación porcentual post-pandemia entre 2020 y 2025(p)."
+    },
+    {
+      "name": "cagr_2019_2024_pct",
+      "type": "number",
+      "description": "Tasa de crecimiento anual compuesta (CAGR) 2019–2024 en porcentaje."
+    },
+    {
+      "name": "cagr_2019_2025p_pct",
+      "type": "number",
+      "description": "Tasa de crecimiento anual compuesta (CAGR) 2019–2025(p) en porcentaje."
+    },
+    {
+      "name": "theil_sen_anual",
+      "type": "number",
+      "description": "Pendiente robusta no paramétrica de Theil-Sen (denuncias/año)."
+    },
+    {
+      "name": "mann_kendall_tau",
+      "type": "number",
+      "description": "Estadístico tau de Mann-Kendall para tendencia monótona."
+    },
+    {
+      "name": "mann_kendall_p",
+      "type": "number",
+      "description": "Valor p bilateral de la prueba de tendencia de Mann-Kendall."
+    },
+    {
+      "name": "tendencia_mk",
+      "type": "string",
+      "description": "Clasificación cualitativa de tendencia Mann-Kendall."
+    },
+    {
+      "name": "lq_2024",
+      "type": "number",
+      "description": "Cociente de localización (Location Quotient) delictivo departamental en 2024."
+    },
+    {
+      "name": "lq_2025p",
+      "type": "number",
+      "description": "Cociente de localización (Location Quotient) delictivo departamental en 2025(p)."
+    },
+    {
+      "name": "tasa_100k_2019",
+      "type": "number",
+      "description": "Tasa de denuncias por 100.000 habitantes en 2019."
+    },
+    {
+      "name": "tasa_100k_2024",
+      "type": "number",
+      "description": "Tasa de denuncias por 100.000 habitantes en 2024."
+    },
+    {
+      "name": "tasa_100k_2025p",
+      "type": "number",
+      "description": "Tasa de denuncias por 100.000 habitantes en 2025(p)."
+    },
+    {
+      "name": "tasa_100k_fuente",
+      "type": "string",
+      "description": "Origen de la tasa poblacional (oficial o derivada)."
+    },
+    {
+      "name": "prom_diario_2024",
+      "type": "number",
+      "description": "Promedio diario de denuncias en 2024."
+    },
+    {
+      "name": "prom_diario_2025p",
+      "type": "number",
+      "description": "Promedio diario de denuncias en 2025(p)."
+    },
+    {
+      "name": "densidad_territorial_2024",
+      "type": "number",
+      "description": "Densidad territorial de denuncias en 2024."
+    },
+    {
+      "name": "densidad_territorial_2025p",
+      "type": "number",
+      "description": "Densidad territorial de denuncias en 2025(p)."
+    },
+    {
+      "name": "densidad_unidad",
+      "type": "string",
+      "description": "Unidad de densidad territorial (tasa_100_km2 o tasa_1000_km2)."
+    }
+  ],
+  "primaryKey": [
+    "ambito_iso",
+    "serie_id"
+  ]
+}

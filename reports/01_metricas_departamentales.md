@@ -1,7 +1,7 @@
 # Análisis de Métricas Departamentales de Seguridad Ciudadana — OBSCD E-Dossier (2019–2025p)
 
 **Alcance:** Nivel nacional (`BO`), 9 departamentos (`BO-B` a `BO-T`), 11 series delictivas (Alta Connotación Social, apartados 03–11 y Feminicidio), capacidad policial 2024 y comparativo internacional UNODC ALC.  
-**Fuentes primarias:** [`data/processed/obscd_dossier.csv`](../data/processed/obscd_dossier.csv), [`data/processed/dimensiones/dim_cuadros.csv`](../data/processed/dimensiones/dim_cuadros.csv), [`data/processed/dimensiones/dim_territorios.csv`](../data/processed/dimensiones/dim_territorios.csv), [`okf/references/metodologia_fuentes.md`](../okf/references/metodologia_fuentes.md).  
+**Fuentes primarias:** [`data/processed/obscd_dossier.csv`](../data/processed/obscd_dossier.csv), [`data/processed/dimensiones/dim_cuadros.csv`](../data/processed/dimensiones/dim_cuadros.csv), [`data/processed/dimensiones/dim_territorios.csv`](../data/processed/dimensiones/dim_territorios.csv), [`odkn/references/metodologia_fuentes.md`](../odkn/references/metodologia_fuentes.md).  
 **Script reproducible:** [`analysis/compute_dept_metrics.py`](../analysis/compute_dept_metrics.py) (Python 3 estándar, salida verificada con código `0`).  
 **Tablas generadas:**
 - [`reports/tables/metricas_departamentales_resumen.csv`](tables/metricas_departamentales_resumen.csv) (110 filas × 37 columnas)

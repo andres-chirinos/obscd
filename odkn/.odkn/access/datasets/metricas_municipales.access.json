@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/metricas_municipales",
+  "resources": [
+    {
+      "id": "metricas-muni-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/metricas_municipales_completas.csv",
+      "contract_ref": "datasets/metricas_municipales_completas.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 1048576
+    }
+  ]
+}

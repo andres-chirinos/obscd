@@ -1,0 +1,31 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/odrl.jsonld",
+    {
+      "dpv": "https://w3id.org/dpv#"
+    }
+  ],
+  "@type": "Offer",
+  "uid": "https://andres-chirinos.github.io/obscd/odkn/policies/datasets-obscd_dossier-l0",
+  "target": "https://raw.githubusercontent.com/andres-chirinos/obscd/main/data/processed/obscd_dossier.parquet",
+  "assigner": "https://obscd.mingobierno.gob.bo/node/350",
+  "permission": [
+    {
+      "action": "read",
+      "duty": [
+        {
+          "action": "attribute",
+          "attributedParty": "https://obscd.mingobierno.gob.bo/node/350"
+        }
+      ]
+    },
+    {
+      "action": "aggregate"
+    }
+  ],
+  "prohibition": [
+    {
+      "action": "dpv:ReIdentification"
+    }
+  ]
+}

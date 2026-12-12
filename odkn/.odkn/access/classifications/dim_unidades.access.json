@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "classifications/dim_unidades",
+  "resources": [
+    {
+      "id": "dim-unidades-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/dim_unidades.csv",
+      "contract_ref": "classifications/dim_unidades.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 2097152
+    }
+  ]
+}

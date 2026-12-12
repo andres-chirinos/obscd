@@ -10,6 +10,7 @@ from pathlib import Path
 import openpyxl
 
 from obscd.crawler import DossierFile, save_catalog
+from obscd.odkn_builder import build_odkn_bundle
 from obscd.pipeline import run_extract
 from obscd.viewer import ViewerDataStore, create_server
 
@@ -79,8 +80,11 @@ def _build_fixture_corpus(data_dir: Path) -> None:
 
 
 def test_viewer_store_overview_and_sheet_detail(tmp_path: Path) -> None:
-    _build_fixture_corpus(tmp_path)
-    store = ViewerDataStore(tmp_path)
+    data_dir = tmp_path / "data"
+    _build_fixture_corpus(data_dir)
+    store = ViewerDataStore(data_dir)
+
+    assert store.get_odkn_summary() == {"available": False}
 
     overview = store.get_overview()
     assert overview["summary"]["total_files"] == 2
@@ -111,8 +115,11 @@ def test_viewer_store_overview_and_sheet_detail(tmp_path: Path) -> None:
 
 
 def test_viewer_http_server_endpoints(tmp_path: Path) -> None:
-    _build_fixture_corpus(tmp_path)
-    server = create_server(tmp_path, host="127.0.0.1", port=0)
+    data_dir = tmp_path / "data"
+    _build_fixture_corpus(data_dir)
+    build_odkn_bundle(project_root=tmp_path, data_dir=data_dir)
+
+    server = create_server(data_dir, host="127.0.0.1", port=0)
     port = server.server_address[1]
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
@@ -137,11 +144,26 @@ def test_viewer_http_server_endpoints(tmp_path: Path) -> None:
         assert r.status == 200
         assert d0["item"]["cuadro"] == "2.1.1"
 
+        conn.request("GET", "/api/odkn")
+        r = conn.getresponse()
+        odkn_res = json.loads(r.read().decode("utf-8"))
+        assert r.status == 200
+        assert odkn_res["available"] is True
+        assert odkn_res["odkn_profile"] == "0.3/0.4"
+        assert odkn_res["valid"] is True
+        assert odkn_res["strict_valid"] is True
+        assert odkn_res["concept_count"] >= 35
+        assert odkn_res["datapackage"] is True
+        assert odkn_res["llms_txt"] is True
+        assert odkn_res["manifest"] is True
+        assert len(odkn_res["classifications"]) == 6
+
         conn.request("GET", "/api/okf")
         r = conn.getresponse()
-        okf_res = json.loads(r.read().decode("utf-8"))
+        alias_res = json.loads(r.read().decode("utf-8"))
         assert r.status == 200
-        assert "available" in okf_res
+        assert alias_res["available"] is True
+        assert alias_res["odkn_profile"] == "0.3/0.4"
 
         conn.request("GET", "/api/sheet/999")
         r = conn.getresponse()

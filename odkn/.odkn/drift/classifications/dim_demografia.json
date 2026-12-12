@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T18:23:14Z",
+  "concept_id": "classifications/dim_demografia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 6381,
+        "profiled_at": "2026-12-12T18:23:14Z",
+        "row_count": 50
+      },
+      "target_ref": "classifications/dim_demografia.csv",
+      "target_sha256": "09cfbadb12025dfae1b0c3c4026ab2585860c5358acc38e8147f032b588fa97f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T18:23:14Z",
+  "concept_id": "datasets/metricas_municipales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 113305,
+        "profiled_at": "2026-12-12T18:23:14Z",
+        "row_count": 500
+      },
+      "target_ref": "datasets/metricas_municipales_completas.csv",
+      "target_sha256": "00b33810873c954476afcc63357463b33841ba14124c16f8f1cb2f6dfc8b0133"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

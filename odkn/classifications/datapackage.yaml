@@ -1,0 +1,36 @@
+name: obscd-classifications
+title: Clasificaciones y Dimensiones Controladas OBSCD
+version: 1.1.0
+licenses:
+- name: CC-BY-4.0
+resources:
+- name: dim_cuadros
+  path: dim_cuadros.csv
+  format: csv
+  mediatype: text/csv
+  schema: dim_cuadros.schema.json
+- name: dim_territorios
+  path: dim_territorios.csv
+  format: csv
+  mediatype: text/csv
+  schema: dim_territorios.schema.json
+- name: dim_delitos
+  path: dim_delitos.csv
+  format: csv
+  mediatype: text/csv
+  schema: dim_delitos.schema.json
+- name: dim_demografia
+  path: dim_demografia.csv
+  format: csv
+  mediatype: text/csv
+  schema: dim_demografia.schema.json
+- name: dim_tiempo
+  path: dim_tiempo.csv
+  format: csv
+  mediatype: text/csv
+  schema: dim_tiempo.schema.json
+- name: dim_unidades
+  path: dim_unidades.csv
+  format: csv
+  mediatype: text/csv
+  schema: dim_unidades.schema.json

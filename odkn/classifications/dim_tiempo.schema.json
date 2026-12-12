@@ -1,0 +1,37 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "tiempo_concepto_id",
+      "type": "string",
+      "description": "Clave canónica temporal (MES:01, DIA:1_LUN|FRANJA:00_05)."
+    },
+    {
+      "name": "tipo_tiempo",
+      "type": "string",
+      "description": "Granularidad: mes o dia_y_hora."
+    },
+    {
+      "name": "nombre_canonico",
+      "type": "string",
+      "description": "Etiqueta temporal normalizada."
+    },
+    {
+      "name": "codigo_estandar",
+      "type": "string",
+      "description": "Código numérico ISO de mes (01-12) o día (1-7)."
+    },
+    {
+      "name": "concepto_uri",
+      "type": "string",
+      "format": "uri",
+      "description": "URI del concepto temporal."
+    },
+    {
+      "name": "observaciones",
+      "type": "integer",
+      "description": "Cantidad total de observaciones."
+    }
+  ],
+  "primaryKey": "tiempo_concepto_id"
+}

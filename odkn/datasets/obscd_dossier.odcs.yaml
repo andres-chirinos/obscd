@@ -1,0 +1,222 @@
+apiVersion: v3.2.0
+kind: DataContract
+id: obscd-dossier-v1
+name: E-Dossier de Seguridad Ciudadana de Bolivia (OBSCD)
+version: 1.1.0
+status: active
+domain: seguridad-ciudadana
+dataProduct: obscd-e-dossier
+schema:
+- name: obscd_dossier
+  physicalType: parquet
+  description: Tabla de hechos normalizada con denuncias, tasas, densidades e indicadores del E-Dossier OBSCD (2019–2025p)
+    y trazabilidad biyectiva de celdas Excel.
+  properties:
+  - name: valor
+    logicalType: number
+    physicalType: DOUBLE
+    required: false
+    description: Valor numérico observado (conteo absoluto, tasa, densidad, porcentaje o superficie).
+  - name: id
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Identificador único determinista de la serie estadística.
+  - name: fecha
+    logicalType: date
+    physicalType: DATE
+    required: true
+    description: Fecha canónica ISO de referencia del periodo (YYYY-01-01 para series anuales).
+    logicalTypeOptions:
+      format: '%Y-%m-%d'
+  - name: anio
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Año calendario de la observación.
+  - name: periodo
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Periodo textual normalizado (YYYY).
+  - name: preliminar
+    logicalType: boolean
+    physicalType: BOOLEAN
+    required: true
+    description: Indica si la columna origen corresponde a cifras preliminares marcadas con (p).
+  - name: cuadro
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Código del cuadro o gráfico OBSCD; clave foránea hacia dim_cuadros.
+  - name: apartado
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Título del apartado temático principal del E-Dossier.
+  - name: apartado_id
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Slug canónico del apartado temático.
+  - name: subapartado
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Subapartado departamental cuando aplica (vacío en cuadros nacionales).
+  - name: ambito
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Ámbito geográfico textual declarado en el título del cuadro.
+  - name: ambito_id
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Identificador normalizado del ámbito geográfico.
+  - name: ambito_iso
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código estándar ISO 3166-2:BO (BO-H..BO-N), BO o ALC.
+  - name: ambito_ine_depto
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código departamental INE (01–09) o nacional (00).
+  - name: ambito_uri
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: URI ontológica Wikidata del ámbito geográfico.
+    logicalTypeOptions:
+      format: uri
+  - name: dimension
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Encabezado original de la dimensión de desglose en la columna A.
+  - name: dimension_id
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Dimensión analítica normalizada (unifica Municipio y Capitales en 'municipio').
+  - name: sujeto_estadistico
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Sujeto medido por el cuadro (permite cruzar víctima vs sindicado).
+  - name: categoria
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Ruta jerárquica cruda extraída con unpivotr (Padre > Hijo).
+  - name: categoria_padre
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Categoría padre cruda en tablas jerárquicas.
+  - name: categoria_hoja
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Etiqueta cruda de la fila en la hoja Excel.
+  - name: categoria_normalizada
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Etiqueta jerárquica normalizada (Unicode NFC, sin notas al pie ni variantes de mayúsculas).
+  - name: categoria_hoja_normalizada
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Etiqueta hoja normalizada lista para visualización y agrupación.
+  - name: categoria_concepto_id
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Clave categórica canónica cruzable entre tablas e instituciones (ej. BO-S:SANTA_CRUZ_DE_LA_SIERRA, SEXO:F|EDAD:00_17,
+      DELITO:FEMINICIDIO).
+  - name: categoria_codigo_estandar
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código de estándar externo (ISO 3166-2:BO, ISO 3166-1 alpha-3, ISO 5218 M/F/U, mes 01-12, día 1-7).
+  - name: categoria_concepto_uri
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: URI semántica Wikidata o DatosBolivia del concepto categórico.
+    logicalTypeOptions:
+      format: uri
+  - name: nivel
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Profundidad jerárquica en la columna A (0 raíz, 1 subcategoría).
+  - name: es_total
+    logicalType: boolean
+    physicalType: BOOLEAN
+    required: true
+    description: Indica si la fila representa un total agregado (TOTAL, Total o NACIONAL). Filtrar FALSE al sumar.
+  - name: columna_header
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Encabezado textual original de la columna en Excel.
+  - name: unidad
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Unidad de medida declarada en el cuadro.
+  - name: unidad_id
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Identificador canónico de unidad; clave foránea hacia dim_unidades.
+  - name: unidad_uri
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: URI ontológica QUDT o DatosBolivia de la unidad de medida.
+    logicalTypeOptions:
+      format: uri
+  - name: titulo
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Título completo oficial del cuadro o gráfico.
+  - name: fuente
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Institución fuente declarada al pie (Policía Boliviana. / UNODC.).
+  - name: elaboracion
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Institución responsable de la elaboración (OBSCD.).
+  - name: hoja
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Nombre de la hoja en el libro Excel original.
+  - name: archivo
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Nombre del archivo .xlsx fuente.
+  - name: excel_row
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Fila original base-1 en Excel (trazabilidad e invertibilidad).
+  - name: excel_col
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Columna original base-1 en Excel (trazabilidad e invertibilidad).
+slaProperties:
+- property: freshness
+  value: P1Y
+  unit: ISO8601
