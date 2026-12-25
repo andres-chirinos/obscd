@@ -1,0 +1,296 @@
+---
+import EditorialLayout from '../../layouts/EditorialLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import KpiStrip from '../../components/KpiStrip.astro';
+import { DATASETS, DOSSIER } from '../../data/catalog.js';
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const defaultDataset = DATASETS[0];
+
+const kpis = [
+  {
+    label: 'Conjuntos temáticos',
+    value: String(DATASETS.length),
+    note: 'Tablas interactivas descargables',
+    tone: 'accent' as const,
+  },
+  {
+    label: 'Registros de resumen',
+    value: '1.865',
+    note: 'Filas en las nueve tablas abiertas',
+  },
+  {
+    label: 'Dossier histórico',
+    value: '56.434',
+    note: 'Registros consolidados en 556 cuadros',
+  },
+  {
+    label: 'Cobertura temporal',
+    value: DOSSIER.period,
+    note: 'Serie definitiva y cifras preliminares',
+  },
+];
+---
+
+<EditorialLayout
+  title="Datos"
+  description="Explorador interactivo de nueve tablas temáticas y descarga del dossier histórico de seguridad ciudadana en Bolivia (2019–2025)."
+  activeRoute="/datos/"
+>
+  <PageHeader
+    eyebrow="Datos abiertos"
+    title="Datos"
+    subtitle="Explora, filtra, ordena y descarga las nueve tablas temáticas o accede al dossier histórico completo."
+    source="Policía Boliviana y fuentes comparadas (2019–2025)"
+  />
+
+  <KpiStrip items={kpis} ariaLabel="Resumen de datos abiertos" />
+
+  <section
+    id="datos-explorer-root"
+    class="card editorial-section datos-explorer"
+    aria-labelledby="datos-tablas-heading"
+  >
+    <div class="card-header">
+      <h2 id="datos-tablas-heading">Tablas</h2>
+      <p id="datos-dataset-desc" class="card-subtitle">{defaultDataset.subtitle}</p>
+    </div>
+
+    <div
+      id="datos-tablist"
+      class="editorial-tabs datos-tablist"
+      role="tablist"
+      aria-label="Conjuntos de datos"
+    >
+      {DATASETS.map((ds, idx) => (
+        <button
+          type="button"
+          role="tab"
+          id={`tab-${ds.slug}`}
+          class={idx === 0 ? 'tab-btn is-active' : 'tab-btn'}
+          data-dataset-slug={ds.slug}
+          aria-selected={idx === 0 ? 'true' : 'false'}
+          aria-controls="datos-tabpanel"
+          tabindex={idx === 0 ? '0' : '-1'}
+        >
+          {ds.title}
+        </button>
+      ))}
+    </div>
+
+    <div class="controls-bar datos-controls">
+      <div class="control-group datos-search-group">
+        <label for="datos-filter-input">Filtrar registros</label>
+        <div class="datos-input-row">
+          <input
+            id="datos-filter-input"
+            type="search"
+            class="editorial-input datos-search-input"
+            placeholder="Filtrar registros..."
+            autocomplete="off"
+            aria-describedby="datos-count-badge"
+          />
+          <button
+            id="datos-clear-btn"
+            type="button"
+            class="editorial-btn datos-clear-btn"
+            hidden
+          >
+            Limpiar
+          </button>
+        </div>
+      </div>
+
+      <div class="datos-actions">
+        <span
+          id="datos-count-badge"
+          class="editorial-badge is-accent datos-count"
+          aria-live="polite"
+        >
+          Cargando…
+        </span>
+        <a
+          id="datos-download-btn"
+          class="editorial-btn is-primary"
+          href={`${base}data/${defaultDataset.file}`}
+          download={defaultDataset.file}
+        >
+          Descargar CSV
+        </a>
+      </div>
+    </div>
+
+    <div
+      id="datos-tabpanel"
+      class="datos-tabpanel"
+      role="tabpanel"
+      aria-labelledby={`tab-${defaultDataset.slug}`}
+    >
+      <p id="datos-table-status" class="datos-status" hidden></p>
+      <div id="datos-table-mount" class="datos-table-mount"></div>
+    </div>
+
+    <p class="card-footer-note">
+      La vista previa muestra columnas seleccionadas con etiquetas en español; la descarga incluye el archivo CSV completo sin modificaciones.
+    </p>
+  </section>
+
+  <section
+    id="dossier"
+    class="card editorial-section datos-dossier"
+    aria-labelledby="datos-dossier-heading"
+  >
+    <div class="card-header">
+      <h2 id="datos-dossier-heading">{DOSSIER.title}</h2>
+      <p class="card-subtitle">{DOSSIER.label}</p>
+    </div>
+
+    <div class="dossier-layout">
+      <div class="dossier-copy">
+        <p class="dossier-desc">{DOSSIER.description}</p>
+        <div class="dossier-facts">
+          <span class="editorial-badge">56.434 registros</span>
+          <span class="editorial-badge">556 cuadros oficiales</span>
+          <span class="editorial-badge">Serie {DOSSIER.period}</span>
+        </div>
+      </div>
+
+      <div class="dossier-downloads">
+        {DOSSIER.formats.map((item) => (
+          <a
+            class={item.format === 'CSV' ? 'editorial-btn is-primary' : 'editorial-btn'}
+            href={item.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Descargar {item.format} ({item.size})
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</EditorialLayout>
+
+<script>
+  import { mountDatosOjs } from '../../ojs/datos.ojs.js';
+
+  mountDatosOjs();
+</script>
+
+<style>
+  .datos-controls {
+    justify-content: space-between;
+    align-items: flex-end;
+    background: var(--bg);
+    margin-bottom: 16px;
+  }
+
+  .datos-search-group {
+    flex: 1 1 280px;
+  }
+
+  .datos-input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .datos-search-input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .datos-clear-btn {
+    flex-shrink: 0;
+  }
+
+  .datos-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .datos-count {
+    padding: 6px 10px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+
+  .datos-tabpanel {
+    min-width: 0;
+  }
+
+  .datos-status {
+    margin: 0 0 12px;
+    padding: 12px 14px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink-muted);
+    font-size: 0.875rem;
+  }
+
+  .datos-status.is-error {
+    border-color: rgba(184, 74, 57, 0.35);
+    background: var(--danger-soft);
+    color: var(--danger);
+  }
+
+  .datos-dossier {
+    scroll-margin-top: calc(var(--nav-height) + 18px);
+  }
+
+  .dossier-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+  }
+
+  .dossier-copy {
+    flex: 1 1 380px;
+    min-width: 0;
+  }
+
+  .dossier-desc {
+    margin: 0 0 12px;
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+    max-width: 68ch;
+  }
+
+  .dossier-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .dossier-downloads {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  @media (max-width: 780px) {
+    .datos-controls {
+      align-items: stretch;
+    }
+
+    .datos-actions {
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    .dossier-downloads {
+      width: 100%;
+    }
+
+    .dossier-downloads .editorial-btn {
+      flex: 1 1 180px;
+    }
+  }
+</style>

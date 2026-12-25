@@ -2,12 +2,7 @@
 import '../styles/editorial.css';
 import SearchDialog from '../components/SearchDialog.astro';
 
-export type EditorialRoute =
-  | '/'
-  | '/departamentos/'
-  | '/municipios/'
-  | '/datos/'
-  | '/documentos/';
+export type EditorialRoute = '/' | '/departamentos/' | '/municipios/' | '/datos/' | '/documentos/';
 
 interface Props {
   title: string;
