@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from .crawler import DEFAULT_START_URL
+from .dashboard import run_dashboard
 from .odkn_builder import build_odkn_bundle
 from .odkn_validator import validate_odkn_bundle
 from .pipeline import run_crawl, run_download, run_extract
@@ -46,6 +47,59 @@ def build_parser() -> argparse.ArgumentParser:
     p_view.add_argument("--host", default="127.0.0.1", help="Bind host (default: 127.0.0.1).")
     p_view.add_argument("--port", type=int, default=8080, help="Bind port (default: 8080).")
     p_view.add_argument("--open", action="store_true", help="Open browser automatically.")
+
+    p_dash = subparsers.add_parser(
+        "dashboard",
+        help="Launch local preview server for the OBSCD editorial web explorer.",
+    )
+    p_dash.add_argument(
+        "--project-root",
+        type=Path,
+        default=None,
+        help="Project root containing dashboard/ (default: auto-detect from cwd or package).",
+    )
+    p_dash.add_argument(
+        "--host",
+        default="127.0.0.1",
+        help="Bind host (default: 127.0.0.1).",
+    )
+    p_dash.add_argument(
+        "--port",
+        type=int,
+        default=4321,
+        help="Bind port (default: 4321).",
+    )
+    p_dash.add_argument(
+        "--mode",
+        choices=("dev", "preview"),
+        default="dev",
+        help="Server mode: 'dev' (Astro dev with auto-sync) or 'preview' (built static bundle).",
+    )
+    p_dash.add_argument(
+        "--build",
+        action="store_true",
+        help="Run Astro build before starting preview (implies --mode preview).",
+    )
+    p_dash.add_argument(
+        "--no-sync",
+        action="store_true",
+        help="Skip reports/tables CSV sync before starting dev or build.",
+    )
+    p_dash.add_argument(
+        "--base-path",
+        default=None,
+        help="Override Astro BASE_PATH for local preview (default: '/').",
+    )
+    p_dash.add_argument(
+        "--install",
+        action="store_true",
+        help="Automatically run 'npm ci' (or 'npm install') if dashboard/node_modules is missing.",
+    )
+    p_dash.add_argument(
+        "--open",
+        action="store_true",
+        help="Open browser automatically.",
+    )
 
     p_bodkn = subparsers.add_parser(
         "build-odkn",
@@ -124,5 +178,18 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "viewer":
         run_viewer(data_dir=data_dir, host=args.host, port=args.port, open_browser=args.open)
         return 0
+
+    if args.command == "dashboard":
+        return run_dashboard(
+            project_root=args.project_root,
+            host=args.host,
+            port=args.port,
+            mode=args.mode,
+            build=args.build,
+            no_sync=args.no_sync,
+            base_path=args.base_path,
+            install=args.install,
+            open_browser=args.open,
+        )
 
     return 1
