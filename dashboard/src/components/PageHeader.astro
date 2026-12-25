@@ -1,0 +1,24 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  subtitle: string;
+  source?: string;
+}
+
+const { eyebrow, title, subtitle, source } = Astro.props;
+---
+
+<header class="page-header">
+  <div class="page-header-copy">
+    {eyebrow && <p class="page-eyebrow">{eyebrow}</p>}
+    <h1 class="page-title">{title}</h1>
+    <p class="page-subtitle">{subtitle}</p>
+  </div>
+  {source && (
+    <p class="source-pill">
+      <strong>Fuente:</strong>
+      <span>{source}</span>
+    </p>
+  )}
+</header>

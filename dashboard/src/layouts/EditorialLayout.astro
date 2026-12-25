@@ -1,0 +1,122 @@
+---
+import '../styles/editorial.css';
+import SearchDialog from '../components/SearchDialog.astro';
+
+export type EditorialRoute =
+  | '/'
+  | '/departamentos/'
+  | '/municipios/'
+  | '/datos/'
+  | '/documentos/';
+
+interface Props {
+  title: string;
+  description?: string;
+  activeRoute?: EditorialRoute;
+}
+
+const {
+  title,
+  description = 'Explorador editorial de estadísticas de seguridad ciudadana en Bolivia (2019–2025).',
+  activeRoute,
+} = Astro.props;
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+const primaryNav = [
+  { route: '/' as const, href: `${base}`, label: 'Resumen' },
+  { route: '/departamentos/' as const, href: `${base}departamentos/`, label: 'Departamentos' },
+  { route: '/municipios/' as const, href: `${base}municipios/`, label: 'Municipios' },
+];
+
+const secondaryNav = [
+  { route: '/datos/' as const, href: `${base}datos/`, label: 'Datos' },
+  { route: '/documentos/' as const, href: `${base}documentos/`, label: 'Documentos' },
+];
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231D4E6E'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23FAFAF8'%3ES%3C/text%3E%3C/svg%3E"
+    />
+    <title>{title} · Seguridad</title>
+    <slot name="head" />
+  </head>
+  <body data-base={base}>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href={base}>Seguridad</a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          <div class="nav-group">
+            {primaryNav.map((item) => (
+              <a
+                href={item.href}
+                aria-current={activeRoute === item.route ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))}
+          </div>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <div class="nav-group">
+            {secondaryNav.map((item) => (
+              <a
+                href={item.href}
+                aria-current={activeRoute === item.route ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))}
+          </div>
+        </nav>
+
+        <button
+          type="button"
+          class="search-trigger"
+          data-search-open
+          aria-haspopup="dialog"
+          aria-controls="editorial-search-dialog"
+        >
+          <svg
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <circle cx="7" cy="7" r="4.8"></circle>
+            <path d="M10.7 10.7L14 14" stroke-linecap="round"></path>
+          </svg>
+          <span>Buscar</span>
+          <kbd class="search-kbd" aria-hidden="true">⌘K</kbd>
+        </button>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>
+          Observatorio Boliviano de Seguridad Ciudadana · Policía Boliviana (2019–2025)
+        </span>
+        <span>
+          <a href={`${base}datos/`}>Datos</a> · <a href={`${base}documentos/`}>Documentos</a>
+        </span>
+      </div>
+    </footer>
+
+    <SearchDialog />
+  </body>
+</html>
