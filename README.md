@@ -29,9 +29,31 @@ uv run obscd-etl validate-odkn --strict
 # 6. Abrir visor web local de verificación lado a lado
 uv run obscd-etl viewer --host 127.0.0.1 --port 8080
 
+# 7. Levantar vista previa local del explorador web editorial (Astro 5 + Observable JS)
+uv run obscd-etl dashboard --host 127.0.0.1 --port 4321
+# Modo compilado (producción local) con instalación automática de dependencias Node:
+uv run obscd-etl dashboard --build --install --open
+
 # O ejecutar todo el flujo completo (crawl -> download -> extract -> build-odkn):
 uv run obscd-etl run
 ```
+
+## Explorador web editorial (`dashboard/`)
+
+El repositorio incluye un explorador web estático de datos cívicos construido con **Astro 5 + Observable JS (`@observablehq/runtime`, `@observablehq/plot`, `@observablehq/inputs`) + D3 v7**, con estética editorial minimalista inspirada en `portales.mp.gob.bo`:
+
+- **100 % offline-first:** tipografías empaquetadas localmente vía npm (`@fontsource/source-serif-4` y `@fontsource/inter`), mapa coroplético verificado de los 9 departamentos de Bolivia vendored en `dashboard/src/data/bolivia-departamentos.json`, cero CDNs externos, cero servidores de tiles y cero rastreadores.
+- **Separación estricta entre interfaz pública y capa técnica ODKN:** el sitio público utiliza español editorial llano y títulos de una sola palabra, sin exponer jerga técnica ODKN ni siglas estadísticas en la UI visible. El script `dashboard/scripts/sync-data.mjs` lee `reports/tables/*.csv` en modo estrictamente de solo lectura hacia `dashboard/public/data/` (ignorado por Git) y nunca modifica `odkn/` ni `data/`.
+- **Rutas públicas y búsqueda instantánea offline:**
+  - `/` (`Resumen`), `/departamentos/` (`Departamentos`), `/municipios/` (`Municipios`), `/datos/` (`Datos`) y `/documentos/` (`Documentos`), además de la redirección estática `/metodologia/` → `/documentos/`.
+  - Buscador global offline mediante `<dialog>` nativo (`⌘K` / `/`) sobre departamentos, municipios, delitos, conjuntos de datos, informes, observatorios comparados y bibliografía.
+- **Vista previa local (`obscd-etl dashboard`):** valida `npm`/`dashboard/node_modules`, normaliza `BASE_PATH` (por defecto `/` para pruebas locales) y soporta `--host`, `--port`, `--mode dev|preview`, `--build`, `--base-path`, `--install`, `--open`, `--no-sync` y `--project-root`.
+- **Verificación automatizada (Playwright en Chromium headless):**
+  ```bash
+  cd dashboard && npm run test:e2e
+  ```
+  Verifica HTTP 200 en las 6 rutas, 0 errores de consola/página/red externa, encabezados y enlaces de navegación de una sola palabra, ausencia de términos técnicos prohibidos, 0 desbordamiento horizontal en escritorio (`1440×900`) y móvil (`390×844`), e interactividad real del buscador `<dialog>`, mapa coroplético de 9 departamentos y tablas de `/datos/`.
+- **Despliegue en GitHub Pages (`.github/workflows/deploy-pages.yml`):** se ejecuta en `main` ante cambios en `dashboard/**`, `reports/tables/**`, `odkn/**` o el workflow (y manualmente vía `workflow_dispatch`). Utiliza `actions/configure-pages@v5` con `SITE_URL: ${{ steps.pages.outputs.origin }}` (compatible con dominio personalizado) y `BASE_PATH: /${{ github.event.repository.name }}/` y publica la capa `odkn/` en `dashboard/dist/odkn` (conservando `.odkn/` y `.nojekyll`) para que `base_uri` resuelva en vivo en `<origin>/<repo>/odkn/`.
 
 ## Paquete de Datos ODKN v0.3/v0.4 y Grafo de Conocimiento
 
@@ -106,6 +128,7 @@ También puede ejecutarse como módulo: `uv run python -m obscd --help`.
 
 ```bash
 uv run pytest -v
-uv run ruff check .
-uv run ruff format --check .
+uv run ruff check src tests
+uv run ruff format --check src tests
+cd dashboard && npm run test:e2e
 ```

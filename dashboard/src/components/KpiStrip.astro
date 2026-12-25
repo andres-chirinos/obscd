@@ -1,0 +1,25 @@
+---
+export interface KpiItem {
+  label: string;
+  value: string;
+  note?: string;
+  tone?: 'default' | 'accent' | 'danger' | 'warn';
+}
+
+interface Props {
+  items: KpiItem[];
+  ariaLabel?: string;
+}
+
+const { items, ariaLabel = 'Indicadores' } = Astro.props;
+---
+
+<section class="kpi-strip" data-cols={String(items.length)} aria-label={ariaLabel}>
+  {items.map((item) => (
+    <div class="kpi-item" data-tone={item.tone || 'default'}>
+      <p class="kpi-label">{item.label}</p>
+      <p class="kpi-value">{item.value}</p>
+      {item.note && <p class="kpi-note">{item.note}</p>}
+    </div>
+  ))}
+</section>

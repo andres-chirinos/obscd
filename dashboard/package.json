@@ -4,13 +4,17 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "sync": "node scripts/sync-data.mjs",
     "predev": "node scripts/sync-data.mjs",
     "dev": "astro dev",
     "prebuild": "node scripts/sync-data.mjs",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/source-serif-4": "^5.2.5",
     "@observablehq/inputs": "^1.0.1",
     "@observablehq/inspector": "^5.0.1",
     "@observablehq/plot": "^0.6.19",
@@ -18,5 +22,8 @@
     "@observablehq/stdlib": "^5.8.8",
     "astro": "^5.16.0",
     "d3": "^7.9.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
   }
 }

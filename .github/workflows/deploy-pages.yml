@@ -1,4 +1,4 @@
-name: Deploy OBSCD Dashboard to GitHub Pages
+name: Deploy OBSCD Editorial Explorer to GitHub Pages
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
     paths:
       - 'dashboard/**'
       - 'reports/tables/**'
+      - 'odkn/**'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -41,12 +42,20 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Build Astro + Observable JS dashboard
+      - name: Build Astro + Observable JS editorial explorer
         working-directory: dashboard
         env:
-          SITE_URL: https://${{ github.repository_owner }}.github.io
-          BASE_PATH: /${{ github.event.repository.name }}
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: /${{ github.event.repository.name }}/
         run: npm run build
+
+      - name: Stage ODKN knowledge package in Pages artifact
+        run: |
+          rm -rf dashboard/dist/odkn
+          cp -R odkn dashboard/dist/odkn
+          touch dashboard/dist/.nojekyll
+          test -f dashboard/dist/odkn/index.md
+          test -f dashboard/dist/odkn/.odkn/manifest.json
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
