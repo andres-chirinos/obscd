@@ -1,117 +1,207 @@
 ---
-import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
-import KpiGrid from '../../components/KpiGrid.astro';
-import AlertBanner from '../../components/AlertBanner.astro';
+import EditorialLayout from '../../layouts/EditorialLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import KpiStrip from '../../components/KpiStrip.astro';
+import type { KpiItem } from '../../components/KpiStrip.astro';
 
-const kpis = [
+const kpis: KpiItem[] = [
   {
-    label: 'Líder nacional (2025p)',
-    value: 'Santa Cruz 36.51%',
-    note: '28,112 denuncias (-3.86 pp desde 2019)',
+    label: 'Mayor volumen (2025 preliminar)',
+    value: 'Santa Cruz',
+    note: '28.112 denuncias (36,5% del total)',
   },
   {
-    label: 'Mayor ganancia estructural',
-    value: 'La Paz +4.53 pp',
-    note: 'Tendencia significativa (p = 0.0355)',
-    tone: 'ok',
+    label: 'Mayor tasa por 100 mil hab.',
+    value: 'Tarija (921,1)',
+    note: 'Seguido de Pando (885,3) en 2025',
+    tone: 'accent',
   },
   {
-    label: 'Mayor tasa ACS (2025p)',
-    value: 'Tarija 921.05',
-    note: 'Por 100k hab. · Pando 885.28',
+    label: 'Mayor ganancia de participación',
+    value: 'La Paz (+4,5 pp)',
+    note: 'Alza sostenida entre 2019 y 2025',
   },
   {
-    label: 'Carga policial (2024)',
-    value: '5.80 den./pol.',
-    note: 'Santa Cruz vs. Oruro (0.58)',
+    label: 'Mayor carga por efectivo (2024)',
+    value: '5,8 denuncias',
+    note: 'Santa Cruz frente a 0,6 en Oruro',
     tone: 'warn',
   },
 ];
 ---
 
-<InstitutionalLayout
-  title="Métricas Departamentales"
+<EditorialLayout
+  title="Departamentos"
+  description="Análisis departamental de seguridad ciudadana en Bolivia (2019–2025): mapa interactivo, trayectorias, especialización y capacidad policial."
   activeRoute="/departamentos/"
 >
-  <div class="page-intro">
-    <h2>Análisis Departamental (2019–2025p)</h2>
-    <p>
-      Trayectorias por delito, especialización relativa (LQ), diagnóstico de la anomalía 2025(p) en delitos contra la vida y capacidad policial 2024.
-    </p>
-  </div>
+  <PageHeader
+    eyebrow="Escala departamental · 2019–2025"
+    title="Departamentos"
+    subtitle="Mapa interactivo, trayectorias por delito, especialización territorial, perfil de delitos contra la vida y capacidad policial."
+    source="Policía Boliviana (2019–2025)"
+  />
 
-  <KpiGrid items={kpis} />
+  <KpiStrip items={kpis} ariaLabel="Indicadores" />
 
   <div id="ojs-dept-root">
-    <section class="panel">
-      <div class="panel-header">
-        <h3>Trayectorias por departamento</h3>
-      </div>
-      <p class="panel-desc">
-        <code>*</code> indica tendencia Mann-Kendall significativa (<code>p &lt; 0.05</code>) sobre 2019–2025(p); el punto ámbar resalta el año preliminar <code>2025(p)</code>.
-      </p>
-      <div class="ojs-controls">
-        <div id="ctrl-dept-serie" class="ojs-control-slot wide"></div>
-        <div id="ctrl-dept-scale" class="ojs-control-slot"></div>
-      </div>
-      <div id="chart-dept-facets" class="ojs-chart"></div>
-    </section>
+    <div class="controls-bar" role="region" aria-label="Filtros">
+      <div id="ctrl-dept-serie" class="ojs-control"></div>
+      <div id="ctrl-dept-metric" class="ojs-control"></div>
+      <div id="ctrl-dept-year" class="ojs-control"></div>
+      <div id="ctrl-dept-selected" class="dept-active-wrap"></div>
+    </div>
 
-    <section class="panel">
-      <div class="panel-header">
-        <h3>Especialización relativa — Location Quotient (LQ)</h3>
-      </div>
-      <p class="panel-desc">
-        <code>LQ &gt; 1.0</code> refleja sobre-representación relativa frente a la composición nacional, independiente del tamaño poblacional.
-      </p>
-      <div class="ojs-controls">
-        <div id="ctrl-dept-lq-year" class="ojs-control-slot"></div>
-      </div>
-      <div id="chart-dept-lq" class="ojs-chart"></div>
-    </section>
-
-    <section class="panel">
-      <div class="panel-header">
-        <h3>Diagnóstico de Delitos contra la vida en 2025(p)</h3>
-      </div>
-      <AlertBanner title="Anomalía +112.80% concentrada en Homicidio (Ene–Ago 2025p)" tone="warn" collapsible={true}>
-        <p>
-          El salto nacional (<code>453 → 964</code>) responde en <strong>91.98%</strong> a <em>Homicidio</em> (<code>269 → 739</code>) entre enero y agosto en Santa Cruz (<code>136 → 435</code>) y Oruro (<code>30 → 128</code>), volviendo al nivel base en noviembre–diciembre.
-        </p>
-      </AlertBanner>
-      <div class="ojs-controls">
-        <div id="ctrl-dept-vida-scope" class="ojs-control-slot"></div>
-      </div>
-      <div class="grid-2">
-        <div id="chart-dept-vida-mes" class="ojs-chart"></div>
-        <div id="chart-dept-vida-delito" class="ojs-chart"></div>
-      </div>
-    </section>
-
-    <section class="panel">
-      <div class="panel-header">
-        <h3>Capacidad policial (2024) y quiebre poblacional (2023→2024)</h3>
-      </div>
-      <p class="panel-desc">
-        Efectivos (<code>31,468</code>) e infraestructuras (<code>1,106</code>) recuperados desde superficie exacta y recalculados sobre INE REV 2025 (<code>11,916,453</code> hab.).
-      </p>
-      <div class="grid-2">
-        <div id="chart-dept-police" class="ojs-chart"></div>
-        <div id="chart-dept-popbreak" class="ojs-chart"></div>
-      </div>
-    </section>
-
-    <details class="table-drawer">
-      <summary>Explorar tabla completa departamental (110 series)</summary>
-      <div class="table-drawer-body">
-        <div class="ojs-controls">
-          <div id="ctrl-dept-search" class="ojs-control-slot wide"></div>
+    <div class="editorial-grid">
+      <section class="card span-5">
+        <div class="card-header">
+          <h2>Mapa</h2>
+          <p class="card-subtitle">Haga clic en un departamento para resaltarlo en toda la vista.</p>
         </div>
-        <div id="table-dept-summary" class="ojs-table-wrap"></div>
-      </div>
-    </details>
+        <div id="chart-dept-map" class="ojs-chart"></div>
+        <p id="note-dept-map" class="card-footer-note"></p>
+      </section>
+
+      <section class="card span-7">
+        <div class="card-header">
+          <h2>Trayectorias</h2>
+          <p class="card-subtitle">Evolución anual (2019–2025) por departamento según delito e indicador.</p>
+        </div>
+        <div id="chart-dept-facets" class="ojs-chart"></div>
+        <p class="card-footer-note">
+          El punto ocre señala el registro preliminar de 2025.
+        </p>
+      </section>
+
+      <section class="card span-12">
+        <div class="card-header">
+          <h2>Especialización</h2>
+          <p class="card-subtitle">Concentración relativa frente al promedio nacional (1,0 equivale al promedio).</p>
+        </div>
+        <div class="dept-inline-controls">
+          <div id="ctrl-dept-spec-year" class="ojs-control"></div>
+          <p class="card-note">Valores superiores a 1,0 indican mayor peso relativo del delito en ese departamento.</p>
+        </div>
+        <div id="chart-dept-spec" class="ojs-chart"></div>
+      </section>
+
+      <section class="card span-12">
+        <div class="card-header">
+          <h2>Vida</h2>
+          <p id="sub-dept-vida" class="card-subtitle">Comportamiento mensual y por subtipo penal en delitos contra la vida.</p>
+        </div>
+
+        <details class="editorial-details">
+          <summary>Nota sobre el incremento observado en 2025 preliminar</summary>
+          <div class="editorial-details-body">
+            El salto nacional de 453 a 964 denuncias en delitos contra la vida durante 2025 preliminar se concentra principalmente en homicidio entre enero y agosto (con especial peso en Santa Cruz y Oruro), retornando a niveles habituales en noviembre y diciembre.
+          </div>
+        </details>
+
+        <div class="dept-subgrid">
+          <div class="dept-subpanel">
+            <h3>Mensual</h3>
+            <div id="chart-dept-vida-mes" class="ojs-chart"></div>
+          </div>
+          <div class="dept-subpanel">
+            <h3>Subtipos</h3>
+            <div id="chart-dept-vida-delito" class="ojs-chart"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card span-12">
+        <div class="card-header">
+          <h2>Capacidad</h2>
+          <p class="card-subtitle">Dotación policial (31.468 efectivos y 1.106 unidades en 2024) y ajuste demográfico.</p>
+        </div>
+        <div class="dept-subgrid">
+          <div class="dept-subpanel">
+            <h3>Dotación</h3>
+            <div id="chart-dept-police" class="ojs-chart"></div>
+          </div>
+          <div class="dept-subpanel">
+            <h3>Población</h3>
+            <div id="chart-dept-popbreak" class="ojs-chart"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card span-12">
+        <div class="card-header">
+          <h2>Tabla</h2>
+          <p class="card-subtitle">Resumen departamental completo; ordene por columna o filtre por texto.</p>
+        </div>
+        <div class="dept-inline-controls">
+          <div id="ctrl-dept-search" class="ojs-control"></div>
+          <p id="status-dept-table" class="card-note"></p>
+        </div>
+        <div id="table-dept-summary"></div>
+      </section>
+    </div>
   </div>
-</InstitutionalLayout>
+</EditorialLayout>
+
+<style>
+  .dept-active-wrap {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-self: flex-end;
+  }
+
+  .dept-inline-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px 16px;
+    margin-bottom: 14px;
+  }
+
+  .dept-subgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 12px;
+  }
+
+  .dept-subpanel {
+    min-width: 0;
+  }
+
+  .dept-subpanel h3 {
+    margin: 0 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .ojs-chart :global(figure) {
+    margin: 0;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .ojs-chart :global(svg) {
+    max-width: 100%;
+    height: auto;
+  }
+
+  @media (max-width: 960px) {
+    .dept-subgrid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 780px) {
+    .dept-active-wrap {
+      margin-left: 0;
+      width: 100%;
+    }
+  }
+</style>
 
 <script>
   import { mountDepartamentalOjs } from '../../ojs/departamental.ojs.js';
